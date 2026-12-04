@@ -1,61 +1,63 @@
-<footer class="seller-footer" lang="en">
+{% assign founder_url = local_paths['/founder/'] | default: '/founder/' %}
+{% assign contact_url = local_paths['/contact/'] | default: '/contact/' %}
+{% assign review_copy = site.professional_review %}
+<footer class="seller-footer">
   <div class="seller-shell">
     <div class="seller-footer-grid">
       <div class="seller-footer-brand">
-        <a href="{{ '/founder/' | relative_url }}">{{ site.professional_name | escape }}</a>
+        <a href="{{ founder_url | relative_url }}">{{ site.professional_name | escape }}</a>
         {% if professional_review %}
-          <p>{{ site.professional_review.credentials | escape }}</p>
-          <p>{{ site.professional_review.affiliation | escape }}</p>
-          <p>{{ site.professional_review.focus | escape }}</p>
+          {% if language == 'es' %}
+            <p>{{ review_copy.credentials_es | escape }}</p>
+            <p>{{ review_copy.affiliation_es | escape }}</p>
+            <p>{{ review_copy.focus_es | escape }}</p>
+          {% else %}
+            <p>{{ review_copy.credentials | escape }}</p>
+            <p>{{ review_copy.affiliation | escape }}</p>
+            <p>{{ review_copy.focus | escape }}</p>
+          {% endif %}
         {% else %}
-          <p>{{ site.descriptor | escape }}</p>
-          <p>Focused on complex privately held businesses, founder succession and preparing for ownership transitions.</p>
+          <p>{% if language == 'es' %}{{ site.descriptor_es | escape }}{% else %}{{ site.descriptor | escape }}{% endif %}</p>
+          <p>{{ ui.focus | escape }}</p>
         {% endif %}
       </div>
-      <nav aria-label="Business Owners">
-        <h2>Business Owners</h2>
+      <nav aria-label="{{ ui.owners | escape }}">
+        <h2>{{ ui.owners | escape }}</h2>
         <ul>
-          <li><a href="{{ '/sell/' | relative_url }}">Sell Your Business</a></li>
-          <li><a href="{{ '/valuation/' | relative_url }}">Business Valuation</a></li>
-          <li><a href="{{ '/exit-readiness/' | relative_url }}">Exit Readiness</a></li>
-          <li><a href="{{ '/succession/' | relative_url }}">Succession</a></li>
-          <li><a href="{{ '/process/' | relative_url }}">Transaction Process</a></li>
+          {% assign owner_routes = '/sell/|/valuation/|/exit-readiness/|/succession/|/process/' | split: '|' %}
+          {% for route in owner_routes %}
+            <li><a href="{{ local_paths[route] | default: route | relative_url }}">{{ ui.routes[route] | escape }}</a></li>
+          {% endfor %}
         </ul>
       </nav>
-      <nav aria-label="Specializations">
-        <h2>Specializations</h2>
+      <nav aria-label="{{ ui.specializations | escape }}">
+        <h2>{{ ui.specializations | escape }}</h2>
         <ul>
           {% for industry in site.data.industries %}
-            <li><a href="{{ industry.url | relative_url }}">{{ industry.name | escape }}</a></li>
+            <li><a href="{{ local_paths[industry.url] | default: industry.url | relative_url }}">{% if language == 'es' %}{{ industry.name_es | escape }}{% else %}{{ industry.name | escape }}{% endif %}</a></li>
           {% endfor %}
-          <li><a href="{{ '/real-estate/' | relative_url }}">Commercial Real Estate</a></li>
+          <li><a href="{{ local_paths['/real-estate/'] | default: '/real-estate/' | relative_url }}">{{ ui.commercial_real_estate | escape }}</a></li>
         </ul>
       </nav>
-      <nav aria-label="Resources">
-        <h2>Resources</h2>
+      <nav aria-label="{{ ui.resources | escape }}">
+        <h2>{{ ui.resources | escape }}</h2>
         <ul>
-          {% if page.lang == 'es' %}
-            <li><a href="{{ '/es/estudios-de-caso/' | relative_url }}" lang="es">Estudios de caso</a></li>
-            <li><a href="{{ '/es/resultados/' | relative_url }}" lang="es">Resultados</a></li>
-            <li><a href="{{ '/es/fundador/' | relative_url }}" lang="es">Fundador</a></li>
-            <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
-          {% else %}
-            <li><a href="{{ '/insights/' | relative_url }}">Insights</a></li>
-            <li><a href="{{ '/case-studies/' | relative_url }}">Operational Case Studies</a></li>
-            <li><a href="{{ '/results/' | relative_url }}">Documented Outcomes</a></li>
-            <li><a href="{{ '/founder/' | relative_url }}">About David Molina</a></li>
-            <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
-          {% endif %}
+          {% assign resource_routes = '/insights/|/case-studies/|/results/' | split: '|' %}
+          {% for route in resource_routes %}
+            <li><a href="{{ local_paths[route] | default: route | relative_url }}">{{ ui.routes[route] | escape }}</a></li>
+          {% endfor %}
+          <li><a href="{{ founder_url | relative_url }}">{{ ui.bio | escape }}</a></li>
+          <li><a href="{{ contact_url | relative_url }}">{{ ui.routes['/contact/'] | escape }}</a></li>
         </ul>
       </nav>
-      <nav aria-label="Buyers">
-        <h2>Buyers</h2>
-        <ul><li><a href="{{ '/buyers/' | relative_url }}">Acquisition Interests</a></li></ul>
+      <nav aria-label="{{ ui.buyers | escape }}">
+        <h2>{{ ui.buyers | escape }}</h2>
+        <ul><li><a href="{{ local_paths['/buyers/'] | default: '/buyers/' | relative_url }}">{{ ui.routes['/buyers/'] | escape }}</a></li></ul>
       </nav>
     </div>
     <div class="seller-footer-bottom">
-      <p>© {{ 'now' | date: '%Y' }} molinas.consulting. All rights reserved.</p>
-      <a href="{{ '/contact/' | relative_url }}#privacy">Inquiry Privacy</a>
+      <p>© {{ 'now' | date: '%Y' }} molinas.consulting. {{ ui.rights | escape }}</p>
+      <a href="{{ contact_url | relative_url }}#privacy">{{ ui.privacy | escape }}</a>
     </div>
   </div>
 </footer>

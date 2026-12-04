@@ -1,0 +1,60 @@
+{% assign form_locale = page.lang | default: 'en' %}
+{% assign form_text = site.data.forms[form_locale].intake %}
+{% assign success_path = '/contact/thanks/' %}
+{% if form_locale == 'es' %}{% assign success_path = site.data.localized_paths[success_path] %}{% endif %}
+{% comment %}Netlify registers the English form. Both languages submit the same form name and field values.{% endcomment %}
+<p class="seller-form-notice">{{ form_text.notice | escape }}</p>
+<p>{{ form_text.required_fields | escape }}</p>
+
+<form name="meslo-intake" method="POST" action="{{ success_path | relative_url }}"{% unless form_locale == 'es' %} data-netlify="true" netlify-honeypot="bot-field"{% endunless %} class="seller-form">
+  <input type="hidden" name="form-name" value="meslo-intake">
+  <div hidden><label for="seller-bot-field">{{ form_text.honeypot | escape }}</label><input id="seller-bot-field" name="bot-field" tabindex="-1" autocomplete="off"></div>
+
+  <fieldset>
+    <legend>{{ form_text.contact_heading | escape }}</legend>
+    <div class="seller-form-grid">
+      <div><label for="full-name">{{ form_text.name | escape }}</label><input id="full-name" name="Full Name" autocomplete="name" required></div>
+      <div><label for="email">{{ form_text.email | escape }}</label><input id="email" name="Email" type="email" autocomplete="email" required></div>
+      <div><label for="phone-number">{{ form_text.phone | escape }}</label><input id="phone-number" name="Phone Number" type="tel" autocomplete="tel"></div>
+      <div><label for="company-name">{{ form_text.company | escape }}</label><input id="company-name" name="Company Name" autocomplete="organization" required></div>
+      <div><label for="company-website">{{ form_text.website | escape }}</label><input id="company-website" name="company-website" type="url" autocomplete="url" placeholder="https://example.com"></div>
+      <div><label for="city-state">{{ form_text.location | escape }}</label><input id="city-state" name="city-state"></div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ form_text.profile | escape }}</legend>
+    {% include intake-selects.html fields=site.data.seller_intake.profile %}
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ form_text.ownership | escape }}</legend>
+    {% include intake-selects.html fields=site.data.seller_intake.objectives %}
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ form_text.property | escape }}</legend>
+    {% include intake-selects.html fields=site.data.seller_intake.property %}
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ form_text.additional | escape }}</legend>
+    <label for="ownership-context">{{ form_text.context | escape }}</label>
+    <textarea id="ownership-context" name="ownership-context" rows="5"></textarea>
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ form_text.consent | escape }}</legend>
+    <div id="privacy">
+      <p>{{ form_text.privacy | escape }}</p>
+    </div>
+    <label class="seller-checkbox" for="seller-contact-consent"><input id="seller-contact-consent" type="checkbox" name="contact-consent" value="yes" aria-describedby="privacy" required><span>{% if form_locale == 'es' %}Autorizo a {{ site.professional_name | escape }} a contactarme sobre esta consulta (obligatorio).{% else %}I authorize {{ site.professional_name | escape }} to contact me regarding this inquiry (required).{% endif %}</span></label>
+  </fieldset>
+
+  <button type="submit" class="seller-button">{{ form_text.submit | escape }}</button>
+</form>
+
+<div class="seller-section">
+  <h2>{{ form_text.schedule | escape }}</h2>
+  <p><a href="{{ site.cta.scheduling }}">{{ form_text.calendar | escape }}</a>.</p>
+</div>

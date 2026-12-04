@@ -11,7 +11,7 @@ lang_alt_url: /es/fundador/
   <div>
     <p>David Molina brings experience across government contracting, construction operations, military leadership, entrepreneurship and business advisory to the evaluation of complex privately held enterprises.</p>
     <p>His work is informed by firsthand experience with the operational, contractual and financial considerations that influence enterprise value, particularly within government contracting, construction and other asset-intensive industries.</p>
-    <p>As a former U.S. Army Captain and author of <a href="{{ site.cta.book }}"><em>The Principles of MESLO</em></a>, David brings a disciplined, systems-oriented perspective to operational maturity, enterprise value and ownership transitions. His historical business and operational advisory work spans estimating, contractor workflows and organizational systems.</p>
+    <p>David is an entrepreneur, former U.S. Army Captain and author of <a href="{{ site.cta.book }}"><cite>{{ site.book_title | escape }}</cite></a>. His historical business and operational advisory work spans estimating, contractor workflows and organizational systems.</p>
   </div>
   <figure>
     <img src="{{ '/assets/img/founder-david-molina-cat-mini.jpeg' | relative_url }}" alt="David Molina onsite with a CAT mini excavator">

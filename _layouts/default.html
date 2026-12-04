@@ -1,14 +1,36 @@
 <!doctype html>
 {% assign professional_review = false %}
 {% assign website_name = site.title %}
+{% assign language = page.lang | default: 'en' %}
+{% assign ui = site.data.site_text[language] %}
+{% assign translated_paths = site.data.localized_paths %}
+{% assign alternate_url = nil %}
+{% assign local_paths = nil %}
+{% assign home_url_local = '/' %}
+{% assign alternate_language = 'es' %}
+{% if language == 'es' %}
+  {% assign local_paths = translated_paths %}
+  {% assign home_url_local = '/es/' %}
+  {% assign alternate_language = 'en' %}
+  {% for route in translated_paths %}
+    {% if route[1] == page.url %}
+      {% assign alternate_url = route[0] %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+  {% assign language_switch_url = alternate_url | default: '/' %}
+{% else %}
+  {% assign alternate_url = translated_paths[page.url] %}
+  {% assign language_switch_url = alternate_url | default: '/es/' %}
+{% endif %}
 {% if jekyll.environment == 'professional_review' %}
   {% assign professional_review = true %}
   {% assign website_name = site.professional_review.site_name %}
 {% endif %}
-<html lang="{{ page.lang | default: 'en' }}">
+<html lang="{{ language }}">
   {% include head.html %}
-  <body{% if page.lang != 'es' %} class="seller-site{% if page.url == '/' %} seller-home-page{% endif %}"{% endif %}>
-    <a class="skip-link" href="#main-content">{% if page.lang == 'es' %}Ir al contenido{% else %}Skip to content{% endif %}</a>
+  <body class="seller-site{% if page.url == home_url_local %} seller-home-page{% endif %}">
+    <a class="skip-link" href="#main-content">{{ ui.skip | escape }}</a>
     {% include header.html %}
     <main id="main-content" class="content" tabindex="-1">
       <div class="container">

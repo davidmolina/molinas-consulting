@@ -1,6 +1,10 @@
-<nav class="seller-breadcrumbs" aria-label="{% if page.lang == 'es' %}Ruta de navegación{% else %}Breadcrumb{% endif %}">
+{% assign breadcrumb_locale = page.lang | default: 'en' %}
+{% assign breadcrumb_text = site.data.site_text[breadcrumb_locale] %}
+{% assign breadcrumb_home = '/' %}
+{% if breadcrumb_locale == 'es' %}{% assign breadcrumb_home = '/es/' %}{% endif %}
+<nav class="seller-breadcrumbs" aria-label="{{ breadcrumb_text.breadcrumb | escape }}">
   <ol>
-    <li><a href="{{ page.breadcrumb_home_url | default: '/' | relative_url }}">{{ page.breadcrumb_home | default: 'Home' | escape }}</a></li>
+    <li><a href="{{ page.breadcrumb_home_url | default: breadcrumb_home | relative_url }}">{{ page.breadcrumb_home | default: breadcrumb_text.home | escape }}</a></li>
     {% if page.parent_url %}
       <li><a href="{{ page.parent_url | relative_url }}">{{ page.parent_title | escape }}</a></li>
     {% endif %}

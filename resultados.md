@@ -1,71 +1,43 @@
 ---
-layout: default
-title: Resultados
+layout: seller
+title: Resultados documentados
+h1: Experiencia operativa y resultados documentados
 permalink: /es/resultados/
 lang: es
+description: Resultados de proyectos históricos de asesoría en estimación, despacho, procesos y madurez operativa.
+lead: Estos ejemplos provienen de proyectos históricos de asesoría operativa en estimación, sistemas empresariales, flujos de trabajo y organización.
 ---
 
-<div class="container" style="padding: 72px 0;">
-  <h1 class="pageTitle">Resultados Reales en Campo</h1>
-  <p class="lead">Casos reales. Resultados medibles.<br>Mejor control de costos, operaciones más claras y sistemas que sí funcionan.</p>
+<p>Los proyectos ilustran factores que pueden influir en el valor empresarial y en la preparación para una venta. Corresponden a trabajos operativos previos.</p>
 
-  <h2>Resultados Destacados</h2>
-  <div class="posts">
-    <article>
-      <h3>Despacho automatizado → respuestas en minutos, no horas</h3>
-      <p>Contratista residencial ahora atiende clientes en tiempo real.</p>
-      <p><strong>Automatización / Operaciones</strong><br>
-      → <a href="{{ '/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Ver caso</a></p>
-    </article>
+<h2>Resultados destacados</h2>
+{% include operational-cases.html %}
 
-    <article>
-      <h3>Estimación estructurada → más claridad, mejores márgenes</h3>
-      <p>Propuestas más rápidas y consistentes para contratista general.</p>
-      <p><strong>Estimación / Control de costos</strong><br>
-      → <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Ver caso</a></p>
-    </article>
+<h2>Comentarios de clientes</h2>
+<div class="seller-quotes">
+  <figure>
+    <blockquote><p>Estimaciones lentas y desorden → implementamos sistema → ahora cotiza más rápido y con menos errores.</p></blockquote>
+    <figcaption>Propietario, construcción residencial · <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Ver caso</a></figcaption>
+  </figure>
+  <figure>
+    <blockquote><p>Sin estructura ni métricas → definimos operación → ahora el equipo avanza claro y alineado.</p></blockquote>
+    <figcaption>Gerente de oficina, construcción</figcaption>
+  </figure>
+  <figure>
+    <blockquote><p>Más leads + mejor coordinación interna en HVAC → sitio optimizado, despacho automatizado, SOPs claros → flujo constante de clientes y equipo alineado.</p></blockquote>
+    <figcaption>Propietario/Operador, HVAC · <a href="{{ '/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Ver caso</a></figcaption>
+  </figure>
+  <figure>
+    <blockquote><p>Operación desordenada → configuramos sistema en horas → ahora tienen claridad y plan para ejecutar.</p></blockquote>
+    <figcaption>Propietario, landscaping</figcaption>
+  </figure>
+  <figure>
+    <blockquote><p>Equipo sin métricas → implementamos medición → todos alineados en objetivos y resultados.</p></blockquote>
+    <figcaption>Propietario, limpieza</figcaption>
+  </figure>
+</div>
 
-    <article>
-      <h3>Operación en la nube → todo conectado, sin pérdidas</h3>
-      <p>Equipo inmobiliario con acceso claro, sin retrasos ni duplicidad.</p>
-      <p><strong>Infraestructura digital</strong><br>
-      → <a href="{{ '/casos-de-estudio/sistema-nube-inmobiliaria/' | relative_url }}">Ver caso</a></p>
-    </article>
-  </div>
-
-  <h2>🟢 Estimación y Operaciones</h2>
-  <div class="posts">
-    <article>
-      <p>Estimaciones lentas y desorden → implementamos sistema → ahora cotiza más rápido y con menos errores.</p>
-      <p><em>— Propietario, construcción residencial</em><br>
-      → <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Ver caso</a></p>
-    </article>
-    <article>
-      <p>Sin estructura ni métricas → definimos operación → ahora el equipo avanza claro y alineado.</p>
-      <p><em>— Gerente de oficina, construcción</em></p>
-    </article>
-  </div>
-
-  <h2>🟢 Infraestructura Digital</h2>
-  <div class="posts">
-    <article>
-      <p>Más leads + mejor coordinación interna en HVAC → sitio optimizado, despacho automatizado, SOPs claros → flujo constante de clientes y equipo alineado.</p>
-      <p><em>— Propietario/Operador, HVAC</em><br>
-      → <a href="{{ '/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Ver caso</a></p>
-    </article>
-  </div>
-
-  <h2>🟢 Flujo de Trabajo y Automatización</h2>
-  <div class="posts">
-    <article>
-      <p>Operación desordenada → configuramos sistema en horas → ahora tienen claridad y plan para ejecutar.</p>
-      <p><em>— Propietario, landscaping</em></p>
-    </article>
-    <article>
-      <p>Equipo sin métricas → implementamos medición → todos alineados en objetivos y resultados.</p>
-      <p><em>— Propietario, limpieza</em></p>
-    </article>
-  </div>
-
-  <p><a class="button button-primary" href="{{ '/exit-readiness/' | relative_url }}" hreflang="en">Preparación para la venta (en inglés)</a></p>
+<div class="seller-actions">
+  <a class="seller-button" href="{{ '/es/preparacion/' | relative_url }}">Explore la preparación para vender</a>
+  <a class="seller-button seller-button-outline" href="{{ '/es/contacto/' | relative_url }}">Consulta confidencial</a>
 </div>

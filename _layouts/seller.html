@@ -5,7 +5,15 @@ layout: default
   {% include breadcrumbs.html %}
   <header class="seller-page-header">
     <h1>{{ page.h1 | default: page.title | escape }}</h1>
-    {% if page.url == '/founder/' %}
+    {% if page.url == '/es/fundador/' %}
+      <p class="seller-professional-title">
+        {% if jekyll.environment == 'professional_review' %}
+          {{ site.professional_review.credentials_es | escape }}
+        {% else %}
+          {{ site.descriptor_es | escape }}
+        {% endif %}
+      </p>
+    {% elsif page.url == '/founder/' %}
       <p class="seller-professional-title">
         {% if jekyll.environment == 'professional_review' %}
           {{ site.professional_review.credentials | escape }}

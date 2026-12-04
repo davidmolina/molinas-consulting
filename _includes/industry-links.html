@@ -1,6 +1,14 @@
 <ul class="industry-list">
   {% for industry in site.data.industries %}
-    <li><a href="{{ industry.url | relative_url }}">{{ industry.name | escape }}</a><p>{{ industry.summary | escape }}</p></li>
+    {% if page.lang == 'es' %}
+      <li><a href="{{ site.data.localized_paths[industry.url] | relative_url }}">{{ industry.name_es | escape }}</a><p>{{ industry.summary_es | escape }}</p></li>
+    {% else %}
+      <li><a href="{{ industry.url | relative_url }}">{{ industry.name | escape }}</a><p>{{ industry.summary | escape }}</p></li>
+    {% endif %}
   {% endfor %}
-  <li><a href="{{ '/real-estate/' | relative_url }}">Commercial Real Estate</a><p>Operating businesses tied to industrial properties, yards, facilities and commercial leases.</p></li>
+  {% if page.lang == 'es' %}
+    <li><a href="{{ site.data.localized_paths['/real-estate/'] | relative_url }}">Bienes raíces comerciales</a><p>Empresas que operan en inmuebles industriales, patios, instalaciones y propiedades en arrendamiento comercial.</p></li>
+  {% else %}
+    <li><a href="{{ '/real-estate/' | relative_url }}">Commercial Real Estate</a><p>Operating businesses tied to industrial properties, yards, facilities and commercial leases.</p></li>
+  {% endif %}
 </ul>

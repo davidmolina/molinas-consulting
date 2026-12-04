@@ -1,12 +1,20 @@
 - name: Government Contracting
+  name_es: Contratación pública
   url: /industries/government-contracting/
   summary: Contract backlog, past performance, eligibility and continuity after a change of ownership.
+  summary_es: Cartera de contratos, historial de desempeño, elegibilidad y continuidad tras un cambio de propiedad.
 - name: Construction & Infrastructure
+  name_es: Construcción e infraestructura
   url: /industries/construction/
   summary: Work in progress, job margins, bonding, equipment and project delivery.
+  summary_es: Obras en curso, márgenes por proyecto, fianzas, equipos y ejecución de contratos.
 - name: Environmental & Technical Services
+  name_es: Servicios ambientales y técnicos
   url: /industries/environmental-services/
   summary: Recurring client work, technical credentials, professional liability and regulatory obligations.
+  summary_es: Servicios recurrentes, acreditaciones técnicas, responsabilidad profesional y obligaciones regulatorias.
 - name: Manufacturing & Industrial
+  name_es: Manufactura e industria
   url: /industries/manufacturing/
   summary: Production capacity, facilities, equipment and the people who keep them running.
+  summary_es: Capacidad productiva, instalaciones, equipos y las personas que los mantienen en funcionamiento.

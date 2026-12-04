@@ -315,6 +315,11 @@ body.seller-site {
   padding-block: clamp(3rem, 7vw, 5.75rem);
 }
 
+.seller-home .seller-qualification {
+  border-top: 1px solid var(--seller-line);
+  padding-block-start: clamp(2rem, 5vw, 4rem);
+}
+
 .seller-page .seller-section {
   margin-block: 2.5rem 0;
 }

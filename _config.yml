@@ -1,8 +1,10 @@
 title: David Molina – Sell-Side M&A & Commercial Real Estate
 description: David Molina focuses on founders and privately held business owners preparing for business sales, succession and complex ownership transitions.
 descriptor: Sell-Side M&A & Commercial Real Estate
+descriptor_es: Venta de empresas y bienes raíces comerciales
 professional_name: David Molina
 logo: /assets/img/molinas_logo.jpeg
+book_title: "The Principles of MESLO: The Art & Science of an Estimate"
 
 # Proposed advertising copy for the local professional_review build.
 professional_review:
@@ -10,11 +12,15 @@ professional_review:
     homepage_title: David Molina | Business Broker & M&A Advisor
     homepage_description: David Molina is a business broker and M&A advisor focused on sell-side representation, complex business sales, government contractors and commercial real estate in Washington State.
     designation: Business Broker & M&A Advisor
+    designation_es: Intermediario en la venta de empresas y asesor de fusiones y adquisiciones
     credentials: Business Broker | M&A Advisor | Washington Real Estate Broker
     brokerage_name: Iconic
     brokerage_url: https://iconic.co/
     affiliation: Affiliated with Iconic.
     focus: Focused on sell-side representation, complex privately held businesses, founder succession and commercial real estate transactions.
+    credentials_es: Intermediario en la venta de empresas | Asesor de fusiones y adquisiciones | Corredor inmobiliario del estado de Washington
+    affiliation_es: Afiliado a Iconic.
+    focus_es: Especializado en representar a vendedores de empresas privadas complejas, en la sucesión de fundadores y en operaciones de bienes raíces comerciales.
 
 cta:
     seller: https://app.iconic.co/signup/seller?ref=david.molina

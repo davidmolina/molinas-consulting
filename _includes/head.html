@@ -21,6 +21,10 @@
   <title>{{ seo_title | escape }}</title>
   <meta name="description" content="{{ description | escape }}">
   <link rel="canonical" href="{{ canonical }}">
+  {% if alternate_url %}
+    <link rel="alternate" hreflang="{{ language }}" href="{{ canonical }}">
+    <link rel="alternate" hreflang="{{ alternate_language }}" href="{{ alternate_url | absolute_url }}">
+  {% endif %}
   {% if professional_review or page.noindex or page.url == '/404.html' %}<meta name="robots" content="noindex">{% endif %}
 
   <meta property="og:site_name" content="{{ website_name | escape }}">

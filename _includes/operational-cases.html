@@ -1,8 +1,13 @@
 <div class="seller-grid">
   {% for case in site.data.operational_cases %}
     <article>
-      <h3><a href="{{ case.url | relative_url }}">{{ case.title | escape }}</a></h3>
-      <p>{{ case.summary | escape }}</p>
+      {% if page.lang == 'es' %}
+        <h3><a href="{{ site.data.localized_paths[case.url] | relative_url }}">{{ case.title_es | escape }}</a></h3>
+        <p>{{ case.summary_es | escape }}</p>
+      {% else %}
+        <h3><a href="{{ case.url | relative_url }}">{{ case.title | escape }}</a></h3>
+        <p>{{ case.summary | escape }}</p>
+      {% endif %}
     </article>
   {% endfor %}
 </div>

@@ -1,0 +1,133 @@
+{% assign home_locale = page.lang | default: 'en' %}
+{% assign home = site.data.home[home_locale] %}
+{% assign home_paths = nil %}
+{% assign home_descriptor = site.descriptor %}
+{% assign home_designation = site.professional_review.designation %}
+{% if home_locale == 'es' %}
+  {% assign home_paths = site.data.localized_paths %}
+  {% assign home_descriptor = site.descriptor_es %}
+  {% assign home_designation = site.professional_review.designation_es %}
+{% endif %}
+<div class="seller-home">
+  <section class="seller-hero">
+    <div class="seller-shell">
+      <div class="seller-hero-copy">
+        <p class="seller-eyebrow">{{ home_descriptor | escape }}</p>
+        <h1>{{ home.hero_headline_first | escape }}<br> {{ home.hero_headline_second | escape }}</h1>
+        <p class="seller-professional-title">
+          {{ site.professional_name | escape }}{% if jekyll.environment == 'professional_review' %} <span>{{ home_designation | escape }}</span>{% endif %}
+        </p>
+        <p class="seller-hero-lead">{{ home.hero_lead | escape }}</p>
+        <p>{{ home.hero_clients | escape }}</p>
+        <p>{{ home.hero_approach | escape }}</p>
+        {% include seller-actions.html %}
+      </div>
+      <div class="seller-hero-market">
+        <p>{{ home.hero_market | escape }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seller-section seller-shell seller-split">
+    <h2>{{ home.life_work_heading | escape }}</h2>
+    <div>
+      <p>{{ home.life_work_decision | escape }}</p>
+      <p>{{ home.life_work_assets | escape }}</p>
+      <p>{{ home.life_work_value | escape }}</p>
+    </div>
+  </section>
+
+  <section class="seller-band">
+    <div class="seller-section seller-shell">
+      <h2>{{ home.next_chapter_heading | escape }}</h2>
+      <p class="seller-measure">{{ home.next_chapter_lead | escape }}</p>
+      <div class="seller-grid seller-grid-four">
+        <article><h3>{{ home.retirement_heading | escape }}</h3><p>{{ home.retirement_text | escape }}</p></article>
+        <article><h3>{{ home.succession_heading | escape }}</h3><p>{{ home.succession_text | escape }}</p></article>
+        <article><h3>{{ home.exit_heading | escape }}</h3><p>{{ home.exit_text | escape }}</p></article>
+        <article><h3>{{ home.independence_heading | escape }}</h3><p>{{ home.independence_text | escape }}</p></article>
+      </div>
+      <a class="seller-text-link" href="{{ home_paths['/sell/'] | default: '/sell/' | relative_url }}">{{ home.explore_selling | escape }}</a>
+    </div>
+  </section>
+
+  <section class="seller-section seller-shell seller-split">
+    <div>
+      <h2>{{ home.industries_heading | escape }}</h2>
+      <p>{{ home.industries_assets | escape }}</p>
+      <p>{{ home.industries_focus | escape }}</p>
+      <p>{{ home.industries_buyers | escape }}</p>
+    </div>
+    {% include industry-links.html %}
+  </section>
+
+  <section class="seller-section seller-shell seller-split seller-qualification" aria-labelledby="businesses-of-interest">
+    <div>
+      <h2 id="businesses-of-interest">{{ home.qualification_heading | escape }}</h2>
+      <p>{{ home.qualification_lead | escape }}</p>
+      <a class="seller-text-link" href="{{ home_paths['/contact/'] | default: '/contact/' | relative_url }}">{{ home.qualification_contact | escape }}</a>
+    </div>
+    <ul class="seller-checklist">
+      <li>{{ home.qualification_history | escape }}</li>
+      <li>{{ home.qualification_revenue | escape }}</li>
+      <li>{{ home.qualification_people | escape }}</li>
+      <li>{{ home.qualification_assets | escape }}</li>
+      <li>{{ home.qualification_owner | escape }}</li>
+    </ul>
+  </section>
+
+  <section class="seller-band">
+    <div class="seller-section seller-shell">
+      <h2>{{ home.signals_heading | escape }}</h2>
+      <p class="seller-measure">{{ home.signals_lead | escape }}</p>
+      <div class="seller-grid seller-grid-four">
+        <article><p class="seller-eyebrow">{{ home.human | escape }}</p><h3>{{ home.management | escape }}</h3><p>{{ home.management_text | escape }}</p></article>
+        <article><p class="seller-eyebrow">{{ home.sales | escape }}</p><h3>{{ home.revenue | escape }}</h3><p>{{ home.revenue_text | escape }}</p></article>
+        <article><p class="seller-eyebrow">{{ home.structure | escape }}</p><h3>{{ home.maturity | escape }}</h3><p>{{ home.maturity_text | escape }}</p></article>
+        <article><p class="seller-eyebrow">{{ home.footprint | escape }}</p><h3>{{ home.credibility | escape }}</h3><p>{{ home.credibility_text | escape }}</p></article>
+      </div>
+      <a class="seller-text-link" href="{{ home_paths['/exit-readiness/'] | default: '/exit-readiness/' | relative_url }}">{{ home.explore_readiness | escape }}</a>
+    </div>
+  </section>
+
+  <section class="seller-section seller-shell seller-split">
+    <div>
+      <h2>{{ home.diligence_heading | escape }}</h2>
+      <p>{{ home.diligence_risk | escape }}</p>
+      <p>{{ home.diligence_preparation | escape }}</p>
+      <a class="seller-text-link" href="{{ home_paths['/complex-transactions/'] | default: '/complex-transactions/' | relative_url }}">{{ home.explore_complex | escape }}</a>
+    </div>
+    <ul class="seller-checklist">
+      <li>{{ home.diligence_owner | escape }}</li><li>{{ home.diligence_customers | escape }}</li><li>{{ home.diligence_revenue | escape }}</li><li>{{ home.diligence_government | escape }}</li><li>{{ home.diligence_regulations | escape }}</li><li>{{ home.diligence_capital | escape }}</li><li>{{ home.diligence_investments | escape }}</li><li>{{ home.diligence_environment | escape }}</li><li>{{ home.diligence_real_estate | escape }}</li><li>{{ home.diligence_continuity | escape }}</li>
+    </ul>
+  </section>
+
+  <section class="seller-band">
+    <div class="seller-section seller-shell">
+      <h2>{{ home.operations_heading | escape }}</h2>
+      <p class="seller-measure">{{ home.operations_lead | escape }}</p>
+      <p class="seller-eyebrow">{{ home.operations_historical | escape }}</p>
+      {% include operational-cases.html %}
+      <a class="seller-text-link" href="{{ home_paths['/case-studies/'] | default: '/case-studies/' | relative_url }}">{{ home.explore_experience | escape }}</a>
+    </div>
+  </section>
+
+  <section class="seller-section seller-shell seller-split seller-founder">
+    <img src="{{ '/assets/img/founder-david-molina-cat-mini.jpeg' | relative_url }}" alt="{{ home.founder_photo | escape }}" loading="lazy">
+    <div>
+      <h2>{{ home.founder_heading | escape }}</h2>
+      <p><a href="{{ site.cta.founder }}">David Molina</a> {{ home.founder_intro | escape }} <a href="{{ site.cta.book }}"><cite>{{ site.book_title | escape }}</cite></a>.</p>
+      <p>{{ home.founder_experience | escape }}</p>
+      <p>{{ home.founder_perspective | escape }}</p>
+      <a class="seller-text-link" href="{{ home_paths['/founder/'] | default: '/founder/' | relative_url }}">{{ home.about_founder | escape }}</a>
+    </div>
+  </section>
+
+  <section class="seller-band seller-band-dark">
+    <div class="seller-section seller-shell">
+      <h2>{{ home.protect_heading | escape }}</h2>
+      <p class="seller-measure">{{ home.protect_text | escape }}</p>
+      {% include seller-actions.html %}
+    </div>
+  </section>
+</div>

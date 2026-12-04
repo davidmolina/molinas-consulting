@@ -1,0 +1,62 @@
+en:
+  skip: Skip to content
+  nav: Primary
+  breadcrumb: Breadcrumb
+  home: Home
+  prepare: Prepare to Sell
+  consultation: Confidential Consultation
+  alternate_language: Español
+  owners: Business Owners
+  specializations: Specializations
+  resources: Resources
+  buyers: Buyers
+  rights: All rights reserved.
+  privacy: Inquiry Privacy
+  focus: Focused on complex privately held businesses, founder succession and preparing for ownership transitions.
+  routes:
+    /sell/: Sell Your Business
+    /industries/: Industries
+    /real-estate/: Real Estate
+    /insights/: Insights
+    /founder/: About
+    /valuation/: Business Valuation
+    /exit-readiness/: Exit Readiness
+    /succession/: Succession
+    /process/: Transaction Process
+    /case-studies/: Operational Case Studies
+    /results/: Documented Outcomes
+    /contact/: Contact
+    /buyers/: Acquisition Interests
+  bio: About David Molina
+  commercial_real_estate: Commercial Real Estate
+es:
+  skip: Ir al contenido
+  nav: Navegación principal
+  breadcrumb: Ruta de navegación
+  home: Inicio
+  prepare: Prepárese para vender
+  consultation: Consulta confidencial
+  alternate_language: English
+  owners: Propietarios de empresas
+  specializations: Especialidades
+  resources: Recursos
+  buyers: Compradores
+  rights: Todos los derechos reservados.
+  privacy: Privacidad de la consulta
+  focus: Enfoque en empresas privadas complejas, sucesión de fundadores y preparación para cambios de propiedad.
+  routes:
+    /sell/: Venda su empresa
+    /industries/: Sectores
+    /real-estate/: Bienes raíces
+    /insights/: Recursos
+    /founder/: Perfil
+    /valuation/: Valoración de empresas
+    /exit-readiness/: Preparación para la venta
+    /succession/: Sucesión
+    /process/: Proceso de venta
+    /case-studies/: Casos de estudio operativos
+    /results/: Resultados documentados
+    /contact/: Contacto
+    /buyers/: Intereses de adquisición
+  bio: Sobre David Molina
+  commercial_real_estate: Bienes raíces comerciales

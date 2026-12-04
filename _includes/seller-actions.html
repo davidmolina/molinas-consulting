@@ -1,4 +1,8 @@
+{% assign action_locale = page.lang | default: 'en' %}
+{% assign action_text = site.data.site_text[action_locale] %}
+{% assign action_contact = '/contact/' %}
+{% if action_locale == 'es' %}{% assign action_contact = site.data.localized_paths[action_contact] %}{% endif %}
 <div class="seller-actions">
-  <a class="seller-button" href="{{ site.cta.seller }}">{{ include.primary | default: 'Prepare to Sell' }}</a>
-  <a class="seller-button seller-button-outline" href="{{ '/contact/' | relative_url }}">Confidential Consultation</a>
+  <a class="seller-button" href="{{ site.cta.seller }}">{{ include.primary | default: action_text.prepare | escape }}</a>
+  <a class="seller-button seller-button-outline" href="{{ action_contact | relative_url }}">{{ action_text.consultation | escape }}</a>
 </div>

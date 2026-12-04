@@ -1,0 +1,35 @@
+{% assign form_locale = page.lang | default: 'en' %}
+{% assign form_text = site.data.forms[form_locale].buyers %}
+{% assign success_path = '/buyers/thanks/' %}
+{% if form_locale == 'es' %}{% assign success_path = site.data.localized_paths[success_path] %}{% endif %}
+{% comment %}Netlify registers the English form. Both languages submit the same form name and field values.{% endcomment %}
+<p>{{ form_text.notice | escape }}</p>
+
+<form name="buyer-inquiry" method="POST" action="{{ success_path | relative_url }}"{% unless form_locale == 'es' %} data-netlify="true" netlify-honeypot="bot-field"{% endunless %} class="seller-form">
+  <input type="hidden" name="form-name" value="buyer-inquiry">
+  <div hidden><label for="buyer-bot-field">{{ form_text.honeypot | escape }}</label><input id="buyer-bot-field" name="bot-field" tabindex="-1" autocomplete="off"></div>
+  <fieldset>
+    <legend>{{ form_text.contact_heading | escape }}</legend>
+    <div class="seller-form-grid">
+      <div><label for="buyer-name">{{ form_text.name | escape }}</label><input id="buyer-name" name="full-name" autocomplete="name" required></div>
+      <div><label for="buyer-email">{{ form_text.email | escape }}</label><input id="buyer-email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="buyer-company">{{ form_text.company | escape }}</label><input id="buyer-company" name="organization" autocomplete="organization"></div>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>{{ form_text.criteria | escape }}</legend>
+    <div class="seller-form-grid">
+      <div><label for="buyer-industry">{{ form_text.industry | escape }}</label><input id="buyer-industry" name="industry"></div>
+      <div><label for="buyer-geography">{{ form_text.geography | escape }}</label><input id="buyer-geography" name="geography"></div>
+      <div><label for="buyer-ebitda">{{ form_text.ebitda | escape }}</label><input id="buyer-ebitda" name="target-ebitda"></div>
+      <div><label for="buyer-ev">{{ form_text.value | escape }}</label><input id="buyer-ev" name="enterprise-value"></div>
+      <div><label for="buyer-structure">{{ form_text.structure | escape }}</label><input id="buyer-structure" name="acquisition-structure"></div>
+      <div><label for="buyer-timeline">{{ form_text.timeline | escape }}</label><input id="buyer-timeline" name="timeline"></div>
+    </div>
+    <label for="buyer-property">{{ form_text.real_estate | escape }}</label>
+    <textarea id="buyer-property" name="real-estate-requirements" rows="3"></textarea>
+  </fieldset>
+  <p id="buyer-privacy">{% if form_locale == 'es' %}Consulte el <a href="{{ site.data.localized_paths['/contact/'] | relative_url }}#privacy">aviso de privacidad</a> para saber cómo uso los datos de la consulta.{% else %}See <a href="{{ '/contact/' | relative_url }}#privacy">Inquiry Privacy</a> for how I use submissions.{% endif %}</p>
+  <label class="seller-checkbox" for="buyer-contact-consent"><input id="buyer-contact-consent" type="checkbox" name="contact-consent" value="yes" aria-describedby="buyer-privacy" required><span>{% if form_locale == 'es' %}Autorizo a {{ site.professional_name | escape }} a contactarme sobre esta consulta (obligatorio).{% else %}I authorize {{ site.professional_name | escape }} to contact me regarding this inquiry (required).{% endif %}</span></label>
+  <button type="submit" class="seller-button">{{ form_text.submit | escape }}</button>
+</form>

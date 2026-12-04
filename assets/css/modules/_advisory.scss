@@ -69,14 +69,10 @@
 
 .founder-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 1.5rem;
   align-items: center;
   margin: 1rem 0 2rem;
-}
-
-.founder-grid.reverse {
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 }
 
 @media (min-width: 900px) {

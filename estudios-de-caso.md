@@ -1,43 +1,18 @@
 ---
-layout: default
-title: Estudios de Caso
+layout: seller
+title: Casos de estudio operativos
 permalink: /es/estudios-de-caso/
 lang: es
+description: Proyectos operativos históricos de despacho, estimación, informes, documentación y continuidad directiva.
+lead: Proyectos históricos que ilustran cómo las finanzas, las operaciones y la organización influyen en el desempeño, el valor empresarial y la preparación para una venta.
 ---
 
-<div class="home case-studies">
-  <h1 class="pageTitle">Estudios de Caso</h1>
-  {%- assign all_posts = paginator.posts | default: site.posts -%}
-  {%- assign case_studies = all_posts | where: "lang", "es" -%}
-  <div class="posts noList">
-    {%- for post in case_studies -%}
-    <article>
-      <span class="date">{{ post.date | date: '%B %d, %Y' }}</span>
-      <h3>
-        <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      </h3>
-      <p>
-        {%- if post.description -%}
-          {{ post.description }}
-        {%- else -%}
-          {{ post.excerpt | strip_html }}
-        {%- endif -%}
-      </p>
-    </article>
-    {%- endfor -%}
-    {%- if case_studies.size == 0 -%}
-    <article>
-      <h3>Proximamente</h3>
-      <p>Estamos publicando estudios de caso en espanol.</p>
-    </article>
-    {%- endif -%}
-  </div>
-  <div class="pagination">
-    {%- if paginator and paginator.previous_page -%}
-    <a href="{{ paginator.previous_page_path | relative_url }}" class="previous button__outline">Publicaciones nuevas</a>
-    {%- endif -%}
-    {%- if paginator and paginator.next_page -%}
-    <a href="{{ paginator.next_page_path | relative_url }}" class="next button__outline">Publicaciones anteriores</a>
-    {%- endif -%}
-  </div>
-</div>
+<h2>Casos destacados</h2>
+{% include operational-cases.html %}
+
+<h2>Casos de estudio y artículos históricos</h2>
+{% assign featured = '/casos-de-estudio/automatizacion-despacho-hvac/|/casos-de-estudio/sistema-estimacion/|/casos-de-estudio/sistema-nube-inmobiliaria/' | split: '|' %}
+{% assign archive = site.posts | where: 'lang', 'es' | where_exp: 'post', "post.editorial != 'insight'" %}
+{% include article-list.html posts=archive exclude=featured %}
+
+<p>Explore los <a href="{{ '/es/resultados/' | relative_url }}">resultados documentados</a> o el <a href="{{ '/es/articulos/' | relative_url }}">archivo de artículos en español</a>.</p>

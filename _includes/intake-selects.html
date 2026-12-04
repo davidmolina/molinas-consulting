@@ -1,11 +1,11 @@
 <div class="seller-form-grid">
   {% for field in include.fields %}
     <div>
-      <label for="{{ field.id }}">{{ field.label | escape }}</label>
+      <label for="{{ field.id }}">{% if form_locale == 'es' %}{{ site.data.forms.field_labels_es[field.label] | escape }}{% else %}{{ field.label | escape }}{% endif %}</label>
       <select id="{{ field.id }}" name="{{ field.id }}">
-        <option value="">Select an option</option>
+        <option value="">{% if form_locale == 'es' %}Seleccione una opción{% else %}Select an option{% endif %}</option>
         {% for option in field.options %}
-          <option value="{{ option | escape }}">{{ option | escape }}</option>
+          <option value="{{ option | escape }}">{% if form_locale == 'es' %}{{ site.data.forms.options_es[option] | escape }}{% else %}{{ option | escape }}{% endif %}</option>
         {% endfor %}
       </select>
     </div>

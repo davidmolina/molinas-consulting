@@ -1,0 +1,27 @@
+---
+layout: seller
+lang: es
+title: Valoración de empresas
+h1: Entienda el valor de lo que ha construido.
+permalink: /es/valoracion/
+parent_url: /es/vender/
+parent_title: Venda su empresa
+description: Explore cómo los ingresos, el capital de trabajo, las operaciones y los activos influyen en el valor de una empresa privada.
+lead: Una valoración preliminar comienza por entender cómo gana dinero el negocio, qué necesita para sostener sus ganancias y qué puede transferir a un comprador.
+---
+
+## Ganancias e ingresos
+
+El historial financiero sirve de punto de partida. Las ganancias normalizadas ayudan a explicar partidas extraordinarias si los registros respaldan los ajustes. Según el tamaño y la estructura de la empresa, pueden ser relevantes el EBITDA o las ganancias discrecionales del vendedor. La concentración de clientes, la demanda repetida y los contratos recurrentes ayudan a evaluar la estabilidad de los ingresos.
+
+## Operaciones y necesidades de capital
+
+Los compradores pueden considerar la capacidad directiva, la dependencia del dueño, el capital de trabajo, el estado de los equipos y las futuras inversiones. La propiedad inmobiliaria, los alquileres y el costo de ocupación pueden influir en las ganancias y en los activos incluidos. Considere [evaluar por separado el inmueble y la empresa operativa]({{ '/es/bienes-raices/' | relative_url }}).
+
+## Crecimiento y riesgo
+
+Las condiciones del sector, las oportunidades de crecimiento y los riesgos operativos o regulatorios influyen en la interpretación de los resultados financieros. La documentación permite distinguir una oportunidad de una suposición.
+
+Una evaluación preliminar sirve de punto de partida. No constituye una tasación formal, una valoración certificada ni una garantía de precio de venta o valor de mercado.
+
+{% include seller-actions.html primary="Solicite una valoración preliminar" %}

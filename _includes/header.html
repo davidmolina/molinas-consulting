@@ -1,39 +1,21 @@
-{% if page.lang == 'es' %}
-<header class="header">
-  <div class="container">
-    <div class="logo">
-      <a href="{{ '/es/' | relative_url }}"><img src="{{ site.logo | relative_url }}" alt="Molinas" class="logo-mark"></a>
-    </div>
-    <nav class="nav-collapse" aria-label="Navegación principal">
-      <ul class="noList">
-        {% assign nav_es = "Inicio|/es/,Estudios de caso|/es/estudios-de-caso/,Resultados|/es/resultados/,Fundador|/es/fundador/,English|/" | split: "," %}
-        {% for item in nav_es %}
-          {% assign parts = item | split: "|" %}
-          <li><a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
-        {% endfor %}
-      </ul>
-    </nav>
-  </div>
-</header>
-{% else %}
 <header class="seller-header">
   <div class="seller-shell">
-    <a class="seller-brand" href="{{ '/' | relative_url }}">
+    <a class="seller-brand" href="{{ home_url_local | relative_url }}">
       <img src="{{ site.logo | relative_url }}" width="965" height="131" alt="Molinas">
       <span>{{ site.professional_name | escape }}</span>
     </a>
-    <nav aria-label="Primary">
+    <nav aria-label="{{ ui.nav | escape }}">
       <ul>
         {% for item in site.navigation %}
-          {% assign prefix = page.url | slice: 0, item.url.size %}
-          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif prefix == item.url %} class="active"{% endif %}>{{ item.title }}</a></li>
+          {% assign nav_url = local_paths[item.url] | default: item.url %}
+          {% assign prefix = page.url | slice: 0, nav_url.size %}
+          <li><a href="{{ nav_url | relative_url }}"{% if page.url == nav_url %} aria-current="page"{% elsif prefix == nav_url %} class="active"{% endif %}>{{ ui.routes[item.url] | escape }}</a></li>
         {% endfor %}
       </ul>
     </nav>
     <div class="seller-header-actions">
-      <a class="seller-language" lang="es" href="{{ page.lang_alt_url | default: '/es/' | relative_url }}" aria-label="Español">ES</a>
-      <a class="seller-button" href="{{ site.cta.seller }}">Prepare to Sell</a>
+      <a class="seller-language" lang="{{ alternate_language }}" hreflang="{{ alternate_language }}" href="{{ language_switch_url | relative_url }}" aria-label="{{ ui.alternate_language | escape }}">{{ alternate_language | upcase }}</a>
+      <a class="seller-button" href="{{ site.cta.seller }}">{{ ui.prepare | escape }}</a>
     </div>
   </div>
 </header>
-{% endif %}

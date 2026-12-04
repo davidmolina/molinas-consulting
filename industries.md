@@ -9,6 +9,6 @@ lead: For complex businesses, the details of contracts, equipment, credentials a
 
 {% include industry-links.html %}
 
-We focus on privately held lower-middle-market businesses, particularly enterprises with $1 million to $5 million in EBITDA. Government contracting is an area of specialization, and the fit of any prospective transaction depends on the facts of the business and the owner's objectives.
+I focus on privately held lower-middle-market businesses, particularly enterprises generating $1 million to $5 million in annual EBITDA. I specialize in government contracting and consider the circumstances of each business and its owner's objectives.
 
 {% include seller-actions.html %}
