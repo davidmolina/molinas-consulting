@@ -1,34 +1,39 @@
-<div class="header {% if site.header == 'large' %}header--large{% endif %}">
+{% if page.lang == 'es' %}
+<header class="header">
   <div class="container">
-    <h1 class="logo">
-      <a href="{% if page.lang == 'es' %}{{ '/es/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
-        <img src="{{ '/assets/img/molinas_logo.jpeg' | relative_url }}" alt="Molinas" class="logo-mark" />
-      </a>
-    </h1>
-    <nav class="nav-collapse" aria-label="Main navigation">
+    <div class="logo">
+      <a href="{{ '/es/' | relative_url }}"><img src="{{ site.logo | relative_url }}" alt="Molinas" class="logo-mark"></a>
+    </div>
+    <nav class="nav-collapse" aria-label="Navegación principal">
       <ul class="noList">
-        {%- if page.lang == 'es' -%}
-          {%- assign nav_es = "Español|/es/,Consultivo|/es/asesoria/,Estudios de Caso|/es/estudios-de-caso/,Resultados|/es/resultados/,Precios|/es/precios/,Fundador|/es/fundador/,en|/english/" | split: "," -%}
-          {%- for item in nav_es -%}
-            {%- assign parts = item | split: "|" -%}
-            {%- assign title = parts[0] -%}
-            {%- assign url = parts[1] -%}
-            {%- assign current = nil -%}
-            {%- if page.url == url or page.url contains url -%}
-              {%- assign current = 'current' -%}
-            {%- endif -%}
-            <li class="element{% if current %} {{ current }}{% endif %}">
-              <a href="{{ url | relative_url }}">{{ title }}</a>
-            </li>
-          {%- endfor -%}
-        {%- else -%}
-        {%- endif -%}
+        {% assign nav_es = "Inicio|/es/,Estudios de caso|/es/estudios-de-caso/,Resultados|/es/resultados/,Fundador|/es/fundador/,English|/" | split: "," %}
+        {% for item in nav_es %}
+          {% assign parts = item | split: "|" %}
+          <li><a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
+        {% endfor %}
       </ul>
     </nav>
-    {%- if page.lang != 'es' -%}
-      <div class="lang-switch">
-        <a href="{{ page.lang_alt_url | default: '/es/' | relative_url }}">ES</a>
-      </div>
-    {%- endif -%}
   </div>
-</div>
+</header>
+{% else %}
+<header class="seller-header">
+  <div class="seller-shell">
+    <a class="seller-brand" href="{{ '/' | relative_url }}">
+      <img src="{{ site.logo | relative_url }}" width="965" height="131" alt="Molinas">
+      <span>{{ site.professional_name | escape }}</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        {% for item in site.navigation %}
+          {% assign prefix = page.url | slice: 0, item.url.size %}
+          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif prefix == item.url %} class="active"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <div class="seller-header-actions">
+      <a class="seller-language" lang="es" href="{{ page.lang_alt_url | default: '/es/' | relative_url }}" aria-label="Español">ES</a>
+      <a class="seller-button" href="{{ site.cta.seller }}">Prepare to Sell</a>
+    </div>
+  </div>
+</header>
+{% endif %}

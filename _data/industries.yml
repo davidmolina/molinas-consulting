@@ -1,0 +1,12 @@
+- name: Government Contracting
+  url: /industries/government-contracting/
+  summary: Contract backlog, past performance, eligibility and continuity after a change of ownership.
+- name: Construction & Infrastructure
+  url: /industries/construction/
+  summary: Work in progress, job margins, bonding, equipment and project delivery.
+- name: Environmental & Technical Services
+  url: /industries/environmental-services/
+  summary: Recurring client work, technical credentials, professional liability and regulatory obligations.
+- name: Manufacturing & Industrial
+  url: /industries/manufacturing/
+  summary: Production capacity, facilities, equipment and the people who keep them running.

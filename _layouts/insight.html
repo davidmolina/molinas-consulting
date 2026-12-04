@@ -1,0 +1,9 @@
+---
+layout: post
+---
+<nav class="seller-breadcrumbs" aria-label="Editorial section">
+  <a href="{{ '/insights/' | relative_url }}">Insights</a>
+  {% if page.topic %}<span> / {{ page.topic | escape }}</span>{% endif %}
+</nav>
+
+{{ content }}

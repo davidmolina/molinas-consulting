@@ -1,45 +1,27 @@
 ---
 layout: default
-title: Advisory
+title: Historical Operational Advisory
 permalink: /advisory/
+description: Historical operational advisory work in estimating, workflows and business systems.
 ---
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Molinas Systems Consulting",
-  "url": "https://molinas.consulting",
-  "review": [
-    {
-      "@type": "Review",
-      "author": { "@type": "Person", "name": "HVAC Owner" },
-      "reviewBody": "Improved lead generation and dispatch coordination through website and workflow systems.",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-    }
-  ]
-}
-</script>
 
 <section class="advisory-hero">
     <div class="container">
-      <h1>Build systems that remove you as the bottleneck.</h1>
+      <h1>Historical Operational Advisory</h1>
       <p>
-        We help contractors and operators structure pricing, workflow, and execution so the business runs with clarity—not constant intervention.
+        This archive describes earlier work with contractors and operators on pricing, workflows and day-to-day execution.
       </p>
-      <p class="eyebrow" style="margin-top:8px;">Built on the MESLO framework.</p>
+      <p class="eyebrow" style="margin-top:8px;">These engagements drew on the MESLO framework.</p>
 
     <div class="cta-row">
-      <a href="https://stan.store/principlesofmeslo" class="button button-primary">Modernize Estimates</a>
-      <a href="/contact/" class="button button-secondary">Contact</a>
-      <a href="/pricing/" class="text-link">View MESLO Options</a>
+      <a href="{{ '/case-studies/' | relative_url }}" class="button button-primary">Explore Operational Case Studies</a>
     </div>
   </div>
 </section>
 
 <section class="advisory-problems">
   <div class="container">
-    <h2>What We Help Solve</h2>
+    <h2>Operating Challenges</h2>
     <ul>
       <li>Inconsistent estimating and pricing</li>
       <li>Unclear overhead and profit targets</li>
@@ -97,8 +79,8 @@ permalink: /advisory/
     <h2>Selected Outcomes</h2>
     <ul>
       <li>Standardized estimating frameworks improving margin consistency and control</li>
-      <li>~33% average profit improvement across 150+ contractors</li>
-      <li>Dispatch and routing systems reducing manual scheduling by ~90%</li>
+      <li>Faster, more consistent estimates with fewer revisions</li>
+      <li>Dispatch response time reduced from hours to minutes</li>
     </ul>
 
     <p>
@@ -110,11 +92,9 @@ permalink: /advisory/
 
 <section class="advisory-process">
   <div class="container">
-    <h2>How Engagements Work</h2>
+    <h2>How the Work Was Conducted</h2>
     <p>
-      Engagements begin with a focused diagnostic to identify margin leakage, workflow friction,
-      and reporting gaps. From there, we define a small set of high-impact priorities and implement
-      systems alongside your team.
+      Engagements began with a review of margin, workflows and reporting. That review set the priorities for implementing systems with the operating team.
     </p>
 
     <div class="process-steps">
@@ -149,26 +129,10 @@ permalink: /advisory/
   <div class="container">
     <h2>The MESLO Framework</h2>
     <p>
-      The MESLO framework is often the starting point. It aligns pricing, operations, and execution
+      The MESLO framework served as a starting point for this work. It aligns pricing, operations, and execution
       into a single system that is easier to manage, measure, and improve.
     </p>
 
-    <a href="/pricing/" class="text-link">View MESLO Options</a>
-  </div>
-</section>
-
-<section class="advisory-cta">
-  <div class="container">
-    <h2>Next Step</h2>
-    <p>
-      Schedule a review or submit your needs through the contact form. If you want to see how these
-      systems perform in practice, explore results and case studies first.
-    </p>
-
-    <div class="cta-row">
-      <a href="/pricing/" class="button button-primary">Modernize Estimates</a>
-      <a href="/contact/" class="button button-secondary">Contact</a>
-      <a href="/case-studies/" class="text-link">Browse Case Studies</a>
-    </div>
+    <a href="{{ '/pricing/' | relative_url }}" class="text-link">View Historical Service Options</a>
   </div>
 </section>

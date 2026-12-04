@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Precios
+title: Servicios históricos de MESLO
 permalink: /es/precios/
 lang: es
 ---
@@ -8,11 +8,9 @@ lang: es
 <div class="landing-page pricing-page">
   <section class="hero">
     <div class="container">
-      <p class="eyebrow">FORMAS DE TRABAJAR JUNTOS</p>
-      <h1>Elige el nivel de apoyo que corresponde a tu etapa.</h1>
-      <p class="subhead">
-        Empieza con un sistema, revisa un trabajo real, o avanza hacia una implementación más profunda en estimación, operaciones y flujos de trabajo con inteligencia artificial.
-      </p>
+      <h1>Servicios históricos de MESLO</h1>
+      <p class="subhead">Archivo de servicios y precios anteriores en estimación, operaciones y automatización.</p>
+      <p><a href="{{ site.cta.book }}">Recursos educativos de The Principles of MESLO</a></p>
     </div>
   </section>
 
@@ -37,7 +35,6 @@ lang: es
             <li>Guía del sistema</li>
             <li>Llamada de configuración de 15 minutos</li>
           </ul>
-          <a class="text-link" href="https://stan.store/principlesofmeslo/p/the-master-takeoff--meslo-system-starter-kit">Obtener el sistema</a>
         </article>
 
         <article class="card featured">
@@ -53,7 +50,6 @@ lang: es
             <li>Sesion profunda de 45 minutos</li>
             <li>Revision de costos en vivo</li>
           </ul>
-          <a class="text-link" href="https://stan.store/principlesofmeslo/p/meslo-job-review">Agenda tu revision MESLO</a>
         </article>
 
         <article class="card">
@@ -69,7 +65,6 @@ lang: es
             <li>Modelacion de gastos y ganancia</li>
             <li>Estandarizacion de procesos</li>
           </ul>
-          <a class="text-link" href="{{ '/formulario/' | relative_url }}">Solicita una revision de sistemas</a>
         </article>
 
         <article class="card">
@@ -86,7 +81,6 @@ lang: es
             <li>Automatizaciones con Zapier</li>
             <li>Sistemas de conocimiento interno</li>
           </ul>
-          <a class="text-link" href="{{ '/formulario/' | relative_url }}">Hablar sobre implementacion</a>
         </article>
       </div>
     </div>
@@ -94,9 +88,9 @@ lang: es
 
   <section class="proof">
     <div class="container narrow">
-      <h2>Necesitas mas informacion antes de decidir?</h2>
+      <h2>Explore el trabajo anterior</h2>
       <div class="cta-group">
-        <a class="btn btn-secondary" href="{{ '/consultivo/' | relative_url }}">Ver Servicios de Asesoria</a>
+        <a class="btn btn-secondary" href="{{ '/es/asesoria/' | relative_url }}">Asesoría operativa histórica</a>
         <a class="btn btn-secondary" href="{{ '/estudios-de-caso/' | relative_url }}">Ver Casos de Estudio</a>
       </div>
     </div>

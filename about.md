@@ -1,60 +1,46 @@
 ---
-layout: default
-title: Founder
+layout: seller
+title: David Molina
 permalink: /founder/
+description: David Molina brings government contracting, construction operations, military leadership and business advisory experience to complex ownership transitions.
+image: founder-david-molina-cat-mini.jpeg
+lang_alt_url: /es/fundador/
 ---
 
-<div class="post">
-	<h1 class="pageTitle">Founder</h1>
-
-	<div class="founder-grid">
-		<div class="founder-text">
-			<p class="intro">
-				David Molina is the founder and principal of Molinas Systems Consulting and author of <em>The Principles of MESLO</em>. He works with contractors, inspectors, and service operators to build structured systems across pricing, operations, and day-to-day execution.
-			</p>
-			<p>
-				His work focuses on helping owner-operators move from reactive work to controlled systems—improving cost visibility, reducing operational friction, and creating businesses that run without constant intervention.
-			</p>
-			<p>
-				Across 150+ engagements, the objective has remained consistent: remove ambiguity, formalize decision-making, and build repeatable operating systems that teams can run independently over time.
-			</p>
-		</div>
-		<div class="founder-photo">
-			<img src="{{ '/assets/img/founder-david-molina-cat-mini.jpeg' | relative_url }}" alt="David Molina onsite with CAT mini excavator" />
-			<p class="caption">Field operations at scale—where production, logistics, and margin are decided daily.</p>
-		</div>
-	</div>
-
-	<div class="founder-grid reverse">
-		<div class="founder-photo">
-			<img src="{{ '/assets/img/founder-david-molina-field.jpeg' | relative_url }}" alt="David Molina in the field with contractor team vehicle" />
-			<p class="caption">Field visits with contractor teams to review execution, production, and cost control.</p>
-		</div>
-		<div class="founder-text">
-			<h2>Operational Focus</h2>
-			<ul>
-				<li>Construction operations and estimating systems</li>
-				<li>Agriculture workflow and execution structure</li>
-				<li>Service operations for distributed contractor teams</li>
-				<li>Cross-functional governance and performance reporting</li>
-			</ul>
-		</div>
-	</div>
-
-	<h2>Execution Approach</h2>
-	<ul>
-		<li>Lead-to-dispatch routing systems and operating playbooks</li>
-		<li>Executive dashboards for margin, velocity, and risk visibility</li>
-		<li>Structured data and document workflows (Python-based where needed)</li>
-		<li>Practical automation with clear ownership and maintenance standards</li>
-	</ul>
-
-	<h2>Background</h2>
-	<p>
-		David’s experience spans military service, public sector operations, and private-sector advisory work.
-	</p>
-	<p>
-		He previously served as a U.S. Army officer and has led operational and infrastructure efforts across construction, government, and small business environments—bringing a consistent focus on disciplined execution, documentation, and systems-based thinking.
-	</p>
-
+<div class="seller-bio">
+  <div>
+    <p>David Molina brings experience across government contracting, construction operations, military leadership, entrepreneurship and business advisory to the evaluation of complex privately held enterprises.</p>
+    <p>His work is informed by firsthand experience with the operational, contractual and financial considerations that influence enterprise value, particularly within government contracting, construction and other asset-intensive industries.</p>
+    <p>As a former U.S. Army Captain and author of <a href="{{ site.cta.book }}"><em>The Principles of MESLO</em></a>, David brings a disciplined, systems-oriented perspective to operational maturity, enterprise value and ownership transitions. His historical business and operational advisory work spans estimating, contractor workflows and organizational systems.</p>
+  </div>
+  <figure>
+    <img src="{{ '/assets/img/founder-david-molina-cat-mini.jpeg' | relative_url }}" alt="David Molina onsite with a CAT mini excavator">
+    <figcaption>Field operations at scale, where production, logistics and margin are decided daily.</figcaption>
+  </figure>
 </div>
+
+<div class="seller-bio">
+  <figure>
+    <img src="{{ '/assets/img/founder-david-molina-field.jpeg' | relative_url }}" alt="David Molina onsite beside a contractor team vehicle" loading="lazy">
+    <figcaption>Field visits with contractor teams to review execution, production and cost control.</figcaption>
+  </figure>
+  <div>
+    <h2>Industry and Operational Experience</h2>
+    <ul>
+      <li>Government contracting and procurement</li>
+      <li>Construction and infrastructure</li>
+      <li>Estimating and financial controls</li>
+      <li>Business systems and operational maturity</li>
+      <li>Commercial real estate-related operations</li>
+      <li>Enterprise documentation and reporting</li>
+    </ul>
+  </div>
+</div>
+
+## Perspective on Ownership Transitions
+
+Working inside businesses informs how David assesses founder dependence, revenue quality and the ability of managers, records and systems to support a handoff. His [operational case studies]({{ '/case-studies/' | relative_url }}) show how documentation, reporting and clear responsibilities can make an enterprise easier to understand.
+
+## Background
+
+David's background includes U.S. Army service, public-sector operations and private-sector work across construction and small business. He has led operational and infrastructure efforts involving distributed teams, performance reporting and field execution. Read more about his [professional background and writing]({{ site.cta.founder }}).

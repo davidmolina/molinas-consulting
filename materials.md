@@ -103,7 +103,7 @@ lang: en
   <h2>Next Step</h2>
   <p>Apply a structured materials system to your estimating process and eliminate hidden cost risk at the source.</p>
   <p style="margin-top:16px;">
-    <a class="button button-primary" href="/pricing/">Modernize Estimates</a>
+    <a class="button button-primary" href="{{ site.cta.book }}">Explore MESLO Education</a>
   </p>
 </div>
 

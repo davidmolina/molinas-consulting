@@ -106,6 +106,6 @@ lang: es
   <h2>Siguiente paso</h2>
   <p>Alinea tu mano de obra con la producción y elimina la improvisación en tus estimados.</p>
   <p style="margin-top:16px;">
-    <a class="button button-primary" href="/es/precios/">Modernizar estimación</a>
+    <a class="button button-primary" href="{{ site.cta.book }}">Recursos educativos de MESLO</a>
   </p>
 </div>

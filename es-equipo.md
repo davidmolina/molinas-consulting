@@ -103,6 +103,6 @@ lang: es
   <h2>Siguiente paso</h2>
   <p>Alinea tu equipo con la producción real y elimina pérdidas ocultas.</p>
   <p style="margin-top:16px;">
-    <a class="button button-primary" href="/es/precios/">Modernizar estimación</a>
+    <a class="button button-primary" href="{{ site.cta.book }}">Recursos educativos de MESLO</a>
   </p>
 </div>

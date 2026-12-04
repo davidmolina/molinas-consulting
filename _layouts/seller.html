@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="seller-page">
+  {% include breadcrumbs.html %}
+  <header class="seller-page-header">
+    <h1>{{ page.h1 | default: page.title | escape }}</h1>
+    {% if page.url == '/founder/' %}
+      <p class="seller-professional-title">
+        {% if jekyll.environment == 'professional_review' %}
+          {{ site.professional_review.credentials | escape }}
+        {% else %}
+          {{ site.descriptor | escape }}
+        {% endif %}
+      </p>
+    {% endif %}
+    {% if page.lead %}<p class="seller-lead">{{ page.lead | escape }}</p>{% endif %}
+  </header>
+  <div class="seller-page-body">
+    {{ content }}
+  </div>
+</article>

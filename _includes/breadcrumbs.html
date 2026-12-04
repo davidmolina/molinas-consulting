@@ -1,0 +1,9 @@
+<nav class="seller-breadcrumbs" aria-label="{% if page.lang == 'es' %}Ruta de navegación{% else %}Breadcrumb{% endif %}">
+  <ol>
+    <li><a href="{{ page.breadcrumb_home_url | default: '/' | relative_url }}">{{ page.breadcrumb_home | default: 'Home' | escape }}</a></li>
+    {% if page.parent_url %}
+      <li><a href="{{ page.parent_url | relative_url }}">{{ page.parent_title | escape }}</a></li>
+    {% endif %}
+    <li aria-current="page">{{ page.title | escape }}</li>
+  </ol>
+</nav>

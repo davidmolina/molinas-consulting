@@ -1,23 +1,18 @@
 ---
 layout: default
-title: Asesoría
+title: Asesoría operativa histórica
 permalink: /es/asesoria/
 lang: es
 ---
 
 <article class="post">
-  <h1 class="pageTitle">Construye sistemas más claros en estimación, operaciones e infraestructura digital</h1>
+  <h1 class="pageTitle">Asesoría operativa histórica</h1>
   <p class="intro">
-    Molinas Systems Consulting ayuda a contratistas y operadores a reducir fricción, mejorar el control de costos e implementar flujos de trabajo que permitan una ejecución consistente y estabilidad en los márgenes.
+    Este archivo describe el trabajo anterior con contratistas y operadores en control de costos, estimación y flujos de trabajo.
   </p>
 
-  <p>
-    <a class="button button-primary" href="{{ '/es/precios/' | relative_url }}">Modernizar Estimación</a>
-    <a class="button button-secondary" href="{{ '/es/iniciar/' | relative_url }}">Iniciar proceso</a>
-    <a class="text-link" href="{{ '/es/meslo-sistema-estimacion/' | relative_url }}">Ver opciones MESLO</a>
-  </p>
 
-  <h2>Qué resolvemos</h2>
+  <h2>Retos operativos</h2>
   <ul>
     <li>Estimaciones y precios inconsistentes</li>
     <li>Falta de claridad en gastos generales y utilidad</li>
@@ -26,18 +21,18 @@ lang: es
     <li>Herramientas, equipos y decisiones desconectadas</li>
   </ul>
 
-  <h2>Líneas de servicio</h2>
+  <h2>Áreas de trabajo</h2>
   <h3>Sistemas de estimación</h3>
-  <p>Construye o mejora precios, overhead y takeoffs para cotizar más rápido y con control de márgenes.<br>→ <a href="{{ '/es/casos-de-estudio/sistema-estimacion/' | relative_url }}">Explorar estimación</a></p>
+  <p>Construye o mejora precios, overhead y takeoffs para cotizar más rápido y con control de márgenes.<br>→ <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Explorar estimación</a></p>
 
   <h3>Sitio web e infraestructura digital</h3>
-  <p>Mejora sitio, dominios, hosting y correo para asegurar captación y enrutamiento confiable.<br>→ <a href="{{ '/es/casos-de-estudio/sistema-nube-inmobiliaria/' | relative_url }}">Explorar infraestructura digital</a></p>
+  <p>Mejora sitio, dominios, hosting y correo para asegurar captación y enrutamiento confiable.<br>→ <a href="{{ '/casos-de-estudio/sistema-nube-inmobiliaria/' | relative_url }}">Explorar infraestructura digital</a></p>
 
   <h3>Flujo de trabajo y automatización</h3>
-  <p>Automatiza despacho, entregas y reportes con flujos estructurados y uso práctico de IA.<br>→ <a href="{{ '/es/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Explorar automatización</a></p>
+  <p>Automatiza despacho, entregas y reportes con flujos estructurados y uso práctico de IA.<br>→ <a href="{{ '/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Explorar automatización</a></p>
 
   <h3>Operaciones y reportes</h3>
-  <p>Define roles, métricas y ritmos para mantener alineados campo y oficina.<br>→ <a href="{{ '/es/casos-de-estudio/sistema-estimacion/' | relative_url }}">Explorar operaciones</a></p>
+  <p>Define roles, métricas y ritmos para mantener alineados campo y oficina.<br>→ <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Explorar operaciones</a></p>
 
   <h2>Resultados seleccionados</h2>
   <ul>
@@ -47,7 +42,7 @@ lang: es
   </ul>
   <p><a href="{{ '/es/resultados/' | relative_url }}">Ver resultados</a> · <a href="{{ '/es/estudios-de-caso/' | relative_url }}">Explorar casos de estudio</a></p>
 
-  <h2>Cómo trabajamos</h2>
+  <h2>Cómo se desarrollaba el trabajo</h2>
   <p>
     Los proyectos inician con un diagnóstico enfocado para identificar fugas de margen, fricción operativa y brechas en reportes. A partir de ahí, definimos prioridades de alto impacto e implementamos sistemas junto con tu equipo.
   </p>
@@ -61,15 +56,5 @@ lang: es
   <p>
     El marco MESLO suele ser el punto de partida. Alinea precios, operaciones y ejecución en un solo sistema más fácil de gestionar, medir y mejorar.
   </p>
-  <p><a class="text-link" href="{{ '/es/meslo-sistema-estimacion/' | relative_url }}">Ver opciones MESLO</a></p>
-
-  <h2>Siguiente paso</h2>
-  <p>
-    Agenda una revisión o envía tu información a través del formulario. Si prefieres ver cómo funcionan estos sistemas en la práctica, explora primero los resultados y casos de estudio.
-  </p>
-  <p>
-    <a class="button button-primary" href="{{ '/es/precios/' | relative_url }}">Modernizar Estimación</a>
-    <a class="button button-secondary" href="{{ '/es/iniciar/' | relative_url }}">Iniciar proceso</a>
-    <a class="text-link" href="{{ '/es/estudios-de-caso/' | relative_url }}">Explorar casos de estudio</a>
-  </p>
+  <p><a class="text-link" href="{{ '/es/meslo-sistema-estimacion/' | relative_url }}">Consultar el marco MESLO</a></p>
 </article>

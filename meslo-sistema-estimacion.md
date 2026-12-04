@@ -14,7 +14,7 @@ lang: es
   </p>
   <div class="meslo-cta-row" style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;">
     <a class="button button-primary" href="{{ '/estudios-de-caso/' | relative_url }}">Ver casos de estudio</a>
-    <a class="button button-secondary" href="{{ '/precios/' | relative_url }}">Iniciar proceso</a>
+    <a class="button button-secondary" href="{{ site.cta.book }}">Recursos educativos de MESLO</a>
   </div>
 
   <h2>Qué significa MESLO</h2>
@@ -77,10 +77,10 @@ lang: es
 
   <h2>Aplica el marco a tu operación.</h2>
   <p>
-    Explora casos de estudio o comienza con una revisión enfocada en tus sistemas de estimación, operaciones y reportes.
+    Explora casos de estudio y recursos educativos sobre estimación, operaciones y reportes.
   </p>
   <div class="meslo-cta-row" style="display:flex; gap:12px; flex-wrap:wrap; margin-top:8px;">
     <a class="button button-primary" href="{{ '/estudios-de-caso/' | relative_url }}">Ver casos de estudio</a>
-    <a class="button button-secondary" href="{{ '/precios/' | relative_url }}">Iniciar proceso</a>
+    <a class="button button-secondary" href="{{ site.cta.book }}">Recursos educativos de MESLO</a>
   </div>
 </div>

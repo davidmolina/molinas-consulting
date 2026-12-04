@@ -17,7 +17,6 @@ bodyClass: "page-meslo"
 
     <div class="meslo-cta-row">
       <a href="/case-studies/" class="button button-primary">View Case Studies</a>
-      <a href="/contact/" class="button button-secondary">Contact</a>
     </div>
   </div>
 </section>
@@ -124,10 +123,10 @@ bodyClass: "page-meslo"
     <div class="meslo-cta-inner">
       <h2>Apply the framework to your operation.</h2>
       <p>
-        Explore case studies or begin with a focused review of estimating, operations, and reporting systems.
+        Explore case studies and educational resources on estimating, operations and reporting systems.
       </p>
       <div class="meslo-cta-row">
-        <a href="/pricing/" class="button button-primary">Modernize Estimates</a>
+        <a href="{{ site.cta.book }}" class="button button-primary">Explore MESLO Education</a>
         <a href="/case-studies/" class="button button-secondary">View Case Studies</a>
       </div>
     </div>

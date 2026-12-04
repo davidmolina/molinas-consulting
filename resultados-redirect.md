@@ -1,13 +1,7 @@
 ---
-layout: default
+layout: redirect
 title: Resultados
 permalink: /resultados/
+redirect_to: /es/resultados/
+lang: es
 ---
-
-<div class="post">
-  <h1 class="pageTitle">Resultados → Resultados (ES)</h1>
-  <p>Esta página se movió. Redirigiendo a la versión en español.</p>
-  <p><a href="/es/resultados/">Ir a Resultados</a></p>
-</div>
-
-<meta http-equiv="refresh" content="0; url=/es/resultados/" />

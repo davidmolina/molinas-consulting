@@ -42,8 +42,7 @@ lang: es
     </article>
     <article>
       <p>Sin estructura ni métricas → definimos operación → ahora el equipo avanza claro y alineado.</p>
-      <p><em>— Gerente de oficina, construcción</em><br>
-      → <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Ver caso</a></p>
+      <p><em>— Gerente de oficina, construcción</em></p>
     </article>
   </div>
 
@@ -60,16 +59,13 @@ lang: es
   <div class="posts">
     <article>
       <p>Operación desordenada → configuramos sistema en horas → ahora tienen claridad y plan para ejecutar.</p>
-      <p><em>— Propietario, landscaping</em><br>
-      → <a href="{{ '/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Ver caso</a></p>
+      <p><em>— Propietario, landscaping</em></p>
     </article>
     <article>
       <p>Equipo sin métricas → implementamos medición → todos alineados en objetivos y resultados.</p>
-      <p><em>— Propietario, limpieza</em><br>
-      → <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Ver caso</a></p>
+      <p><em>— Propietario, limpieza</em></p>
     </article>
   </div>
 
-  <h2>¿Dónde estás perdiendo tiempo o dinero?</h2>
-  <p><a class="button button-primary" href="{{ '/precios/' | relative_url }}">Agenda tu revisión →</a></p>
+  <p><a class="button button-primary" href="{{ '/exit-readiness/' | relative_url }}" hreflang="en">Preparación para la venta (en inglés)</a></p>
 </div>

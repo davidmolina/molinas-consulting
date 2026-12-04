@@ -1,52 +1,61 @@
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-col footer-brand">
-        <h3 class="footer-title">Molinas</h3>
-        <p class="footer-text">
-          {% if page.lang == 'es' %}
-            Asesoría M&A y sistemas MESLO para dueños que necesitan mejores números antes de vender, financiar o cotizar trabajo.
-          {% else %}
-            M&A advisory and MESLO systems for owner-led businesses that need clearer numbers before they sell, finance, or bid work.
-          {% endif %}
-        </p>
-      </div>
-
-      <div class="footer-col">
-        <h4 class="footer-heading">{% if page.lang == 'es' %}Asesoría{% else %}Advisory{% endif %}</h4>
-        <ul class="footer-links">
-          <li><a href="https://app.iconic.co/signup?ref=david.molina">{% if page.lang == 'es' %}Prepararse para vender{% else %}Preliminary Valuation{% endif %}</a></li>
-          <li><a href="{% if page.lang == 'es' %}/es/fundador/{% else %}/founder/{% endif %}">{% if page.lang == 'es' %}David Molina{% else %}About David{% endif %}</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4 class="footer-heading">{% if page.lang == 'es' %}MESLO{% else %}MESLO{% endif %}</h4>
-        <ul class="footer-links">
-          <li><a href="https://stan.store/principlesofmeslo">{% if page.lang == 'es' %}Comprar Master Takeoff{% else %}The MESLO Starter Kit{% endif %}</a></li>
-          <li><a href="https://principlesofmeslo.com">{% if page.lang == 'es' %}Comprar el libro{% else %}The Principles of MESLO{% endif %}</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4 class="footer-heading">{% if page.lang == 'es' %}Recursos{% else %}Resources{% endif %}</h4>
-        <ul class="footer-links">
-          <li><a href="{% if page.lang == 'es' %}/es/resultados/{% else %}/results/{% endif %}">{% if page.lang == 'es' %}Resultados{% else %}Results{% endif %}</a></li>
-          <li><a href="{% if page.lang == 'es' %}/es/estudios-de-caso/{% else %}/case-studies/{% endif %}">{% if page.lang == 'es' %}Casos de estudio{% else %}Case Studies{% endif %}</a></li>
-          <li><a href="{% if page.lang == 'es' %}/es/iniciar/{% else %}/contact/{% endif %}">{% if page.lang == 'es' %}Iniciar proceso{% else %}Contact{% endif %}</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <p>
-        {% if page.lang == 'es' %}
-          © 2026 molinas.consulting. Asesoría dirigida por
+<footer class="seller-footer" lang="en">
+  <div class="seller-shell">
+    <div class="seller-footer-grid">
+      <div class="seller-footer-brand">
+        <a href="{{ '/founder/' | relative_url }}">{{ site.professional_name | escape }}</a>
+        {% if professional_review %}
+          <p>{{ site.professional_review.credentials | escape }}</p>
+          <p>{{ site.professional_review.affiliation | escape }}</p>
+          <p>{{ site.professional_review.focus | escape }}</p>
         {% else %}
-          © 2026 molinas.consulting. Advisory led by
+          <p>{{ site.descriptor | escape }}</p>
+          <p>Focused on complex privately held businesses, founder succession and preparing for ownership transitions.</p>
         {% endif %}
-        <a href="{% if page.lang == 'es' %}/es/fundador/{% else %}/founder/{% endif %}">David Molina</a>. {% if page.lang == 'es' %}Todos los derechos reservados.{% else %}All rights reserved.{% endif %}
-      </p>
+      </div>
+      <nav aria-label="Business Owners">
+        <h2>Business Owners</h2>
+        <ul>
+          <li><a href="{{ '/sell/' | relative_url }}">Sell Your Business</a></li>
+          <li><a href="{{ '/valuation/' | relative_url }}">Business Valuation</a></li>
+          <li><a href="{{ '/exit-readiness/' | relative_url }}">Exit Readiness</a></li>
+          <li><a href="{{ '/succession/' | relative_url }}">Succession</a></li>
+          <li><a href="{{ '/process/' | relative_url }}">Transaction Process</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Specializations">
+        <h2>Specializations</h2>
+        <ul>
+          {% for industry in site.data.industries %}
+            <li><a href="{{ industry.url | relative_url }}">{{ industry.name | escape }}</a></li>
+          {% endfor %}
+          <li><a href="{{ '/real-estate/' | relative_url }}">Commercial Real Estate</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Resources">
+        <h2>Resources</h2>
+        <ul>
+          {% if page.lang == 'es' %}
+            <li><a href="{{ '/es/estudios-de-caso/' | relative_url }}" lang="es">Estudios de caso</a></li>
+            <li><a href="{{ '/es/resultados/' | relative_url }}" lang="es">Resultados</a></li>
+            <li><a href="{{ '/es/fundador/' | relative_url }}" lang="es">Fundador</a></li>
+            <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+          {% else %}
+            <li><a href="{{ '/insights/' | relative_url }}">Insights</a></li>
+            <li><a href="{{ '/case-studies/' | relative_url }}">Operational Case Studies</a></li>
+            <li><a href="{{ '/results/' | relative_url }}">Documented Outcomes</a></li>
+            <li><a href="{{ '/founder/' | relative_url }}">About David Molina</a></li>
+            <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+          {% endif %}
+        </ul>
+      </nav>
+      <nav aria-label="Buyers">
+        <h2>Buyers</h2>
+        <ul><li><a href="{{ '/buyers/' | relative_url }}">Acquisition Interests</a></li></ul>
+      </nav>
+    </div>
+    <div class="seller-footer-bottom">
+      <p>© {{ 'now' | date: '%Y' }} molinas.consulting. All rights reserved.</p>
+      <a href="{{ '/contact/' | relative_url }}#privacy">Inquiry Privacy</a>
     </div>
   </div>
 </footer>

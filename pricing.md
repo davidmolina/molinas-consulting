@@ -1,21 +1,15 @@
 ---
 layout: default
-title: Pricing
+title: Historical MESLO Service Options
 permalink: /pricing/
+description: Archived descriptions and pricing of earlier MESLO operational advisory offerings.
 ---
 
 <div class="landing-page pricing-page">
   <section class="hero">
     <div class="container">
-      <p class="eyebrow">WAYS TO WORK TOGETHER</p>
-      <h1>Choose the level of support that matches your stage.</h1>
-      <p class="subhead">
-        Start with a system, review a real job, or move into deeper
-        implementation across estimating, operations, and AI-enabled workflows.
-      </p>
-      <p class="subhead">
-        This is not just an estimating tool—it’s a system to run your business.
-      </p>
+      <h1>Historical MESLO Service Options</h1>
+      <p class="subhead">Archived descriptions and pricing from earlier work in estimating, operations and automation.</p>
     </div>
   </section>
 
@@ -40,7 +34,6 @@ permalink: /pricing/
             <li>System guide</li>
             <li>15-minute setup call</li>
           </ul>
-          <a class="text-link" href="https://stan.store/principlesofmeslo/p/the-master-takeoff--meslo-system-starter-kit">Get the system</a>
         </article>
 
         <article class="card featured">
@@ -56,7 +49,6 @@ permalink: /pricing/
             <li>45-minute deep dive</li>
             <li>Live cost review</li>
           </ul>
-          <a class="text-link" href="https://stan.store/principlesofmeslo/p/meslo-job-review">Book your MESLO job review</a>
         </article>
 
         <article class="card">
@@ -72,7 +64,6 @@ permalink: /pricing/
             <li>Overhead and profit modeling</li>
             <li>Workflow standardization</li>
           </ul>
-          <a class="text-link" href="{{ '/contact/' | relative_url }}">Request a systems review</a>
         </article>
 
         <article class="card">
@@ -88,7 +79,6 @@ permalink: /pricing/
             <li>Zapier automations</li>
             <li>Knowledge systems</li>
           </ul>
-          <a class="text-link" href="{{ '/contact/' | relative_url }}">Discuss implementation</a>
         </article>
       </div>
     </div>
@@ -96,9 +86,9 @@ permalink: /pricing/
 
   <section class="proof">
     <div class="container narrow">
-      <h2>Need more context before you choose?</h2>
+      <h2>Explore the Work</h2>
       <div class="cta-group">
-        <a class="btn btn-secondary" href="{{ '/advisory/' | relative_url }}">View Advisory Services</a>
+        <a class="btn btn-secondary" href="{{ '/advisory/' | relative_url }}">Historical Operational Advisory</a>
         <a class="btn btn-secondary" href="{{ '/case-studies/' | relative_url }}">Read Case Studies</a>
       </div>
     </div>

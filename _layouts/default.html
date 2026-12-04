@@ -1,24 +1,21 @@
-<!DOCTYPE html>
-<!--[if lt IE 7]><html class="no-js lt-ie9 lt-ie8 lt-ie7"><![endif]-->
-<!--[if IE 7]><html class="no-js lt-ie9 lt-ie8" <![endif]-->
-<!--[if IE 8]><html class="no-js lt-ie9" <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
-
-{%- include head.html -%}
-
-<body>
-
-   {%- include header.html -%}
-
-   <div class="content">
+<!doctype html>
+{% assign professional_review = false %}
+{% assign website_name = site.title %}
+{% if jekyll.environment == 'professional_review' %}
+  {% assign professional_review = true %}
+  {% assign website_name = site.professional_review.site_name %}
+{% endif %}
+<html lang="{{ page.lang | default: 'en' }}">
+  {% include head.html %}
+  <body{% if page.lang != 'es' %} class="seller-site{% if page.url == '/' %} seller-home-page{% endif %}"{% endif %}>
+    <a class="skip-link" href="#main-content">{% if page.lang == 'es' %}Ir al contenido{% else %}Skip to content{% endif %}</a>
+    {% include header.html %}
+    <main id="main-content" class="content" tabindex="-1">
       <div class="container">
-         {{ content }}
+        {{ content }}
       </div>
-   </div><!-- end .content -->
-
-   {%- include footer.html -%}
-   {%- include scripts.html -%}
-
-</body>
-
+    </main>
+    {% include footer.html %}
+    {% include scripts.html %}
+  </body>
 </html>

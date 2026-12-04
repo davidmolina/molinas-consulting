@@ -104,7 +104,7 @@ lang: es
   <h2>Siguiente paso</h2>
   <p>Aplica un sistema estructurado de materiales y elimina el riesgo oculto desde el origen.</p>
   <p style="margin-top:16px;">
-    <a class="button button-primary" href="/es/precios/">Modernizar estimación</a>
+    <a class="button button-primary" href="{{ site.cta.book }}">Recursos educativos de MESLO</a>
   </p>
 </div>
 

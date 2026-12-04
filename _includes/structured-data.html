@@ -1,0 +1,75 @@
+{% assign home_url = '/' | absolute_url %}
+{% assign person_id = '/founder/' | absolute_url | append: '#david-molina' %}
+{% assign website_id = home_url | append: '#website' %}
+{% assign webpage_id = canonical | append: '#webpage' %}
+{% assign breadcrumb_id = canonical | append: '#breadcrumb' %}
+{% assign breadcrumb_position = 2 %}
+{% assign has_breadcrumb = false %}
+{% if page.layout == 'seller' or page.layout == 'industry' or page.parent_url %}
+  {% assign has_breadcrumb = true %}
+{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.professional_name | jsonify }},
+      "url": {{ '/founder/' | absolute_url | jsonify }},
+      "image": {{ '/assets/img/founder-david-molina-cat-mini.jpeg' | absolute_url | jsonify }},
+      "sameAs": [{{ site.cta.founder | jsonify }}]{% if professional_review %},
+      "jobTitle": {{ site.professional_review.designation | jsonify }},
+      "affiliation": {
+        "@type": "Organization",
+        "name": {{ site.professional_review.brokerage_name | jsonify }},
+        "url": {{ site.professional_review.brokerage_url | jsonify }}
+      }{% endif %}
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | jsonify }},
+      "name": {{ website_name | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "image": {{ site.logo | absolute_url | jsonify }},
+      "inLanguage": ["en", "es"],
+      "publisher": { "@id": {{ person_id | jsonify }} }
+    },
+    {
+      "@type": "WebPage",
+      "@id": {{ webpage_id | jsonify }},
+      "url": {{ canonical | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ description | jsonify }},
+      "inLanguage": {{ language | jsonify }},
+      "isPartOf": { "@id": {{ website_id | jsonify }} }{% if page.url == '/' or page.url == '/founder/' %},
+      "mainEntity": { "@id": {{ person_id | jsonify }} }{% endif %}{% if has_breadcrumb %},
+      "breadcrumb": { "@id": {{ breadcrumb_id | jsonify }} }{% endif %}
+    }{% if has_breadcrumb %},
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ breadcrumb_id | jsonify }},
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": {{ page.breadcrumb_home | default: 'Home' | jsonify }}, "item": {{ page.breadcrumb_home_url | default: '/' | absolute_url | jsonify }} },
+        {% if page.parent_url %}
+          { "@type": "ListItem", "position": 2, "name": {{ page.parent_title | jsonify }}, "item": {{ page.parent_url | absolute_url | jsonify }} },
+          {% assign breadcrumb_position = 3 %}
+        {% endif %}
+        { "@type": "ListItem", "position": {{ breadcrumb_position }}, "name": {{ page_title | jsonify }}, "item": {{ canonical | jsonify }} }
+      ]
+    }{% endif %}{% if page.collection == 'posts' %},
+    {
+      "@type": "Article",
+      "@id": {{ canonical | append: '#article' | jsonify }},
+      "headline": {{ page.h1 | default: page_title | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "description": {{ description | jsonify }},
+      "inLanguage": {{ language | jsonify }},
+      "image": {{ social_image | jsonify }},
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ person_id | jsonify }} },
+      "mainEntityOfPage": { "@id": {{ webpage_id | jsonify }} }
+    }{% endif %}
+  ]
+}
+</script>

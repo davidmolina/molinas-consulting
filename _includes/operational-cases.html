@@ -1,0 +1,8 @@
+<div class="seller-grid">
+  {% for case in site.data.operational_cases %}
+    <article>
+      <h3><a href="{{ case.url | relative_url }}">{{ case.title | escape }}</a></h3>
+      <p>{{ case.summary | escape }}</p>
+    </article>
+  {% endfor %}
+</div>

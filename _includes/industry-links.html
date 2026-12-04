@@ -1,0 +1,6 @@
+<ul class="industry-list">
+  {% for industry in site.data.industries %}
+    <li><a href="{{ industry.url | relative_url }}">{{ industry.name | escape }}</a><p>{{ industry.summary | escape }}</p></li>
+  {% endfor %}
+  <li><a href="{{ '/real-estate/' | relative_url }}">Commercial Real Estate</a><p>Operating businesses tied to industrial properties, yards, facilities and commercial leases.</p></li>
+</ul>

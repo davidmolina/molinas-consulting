@@ -2,6 +2,6 @@
 layout: redirect
 title: Contacto
 permalink: /contacto/
-redirect_to: /precios/
+redirect_to: /contact/
 lang: es
 ---

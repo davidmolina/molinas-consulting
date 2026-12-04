@@ -1,25 +1,23 @@
 ---
 layout: default
-title: Fundador
+title: David Molina
 permalink: /es/fundador/
 lang: es
 ---
 
 <div class="post">
-  <h1 class="pageTitle">Fundador</h1>
+  <h1 class="pageTitle">David Molina</h1>
   <div class="founder-grid">
     <div class="founder-text">
       <p class="intro">
-        David Molina es el fundador y principal de Molinas Systems Consulting, donde trabaja con contratistas y operadores
-        en industrias reguladas para implementar sistemas estructurados en estimación, operaciones e infraestructura digital.
+        David Molina aporta experiencia en contratación pública, construcción, liderazgo militar y asesoría empresarial
+        a la evaluación de empresas privadas que consideran un cambio de propiedad.
       </p>
       <p>
-        Su enfoque está en mejorar el control de costos, reducir la fricción operativa y establecer sistemas que permitan
-        una ejecución consistente y estabilidad en los márgenes.
+        Su trabajo anterior con contratistas y operadores incluyó estimación, operaciones e infraestructura digital.
       </p>
       <p>
-        A lo largo de más de 150 proyectos, el objetivo ha sido claro: reducir la ambigüedad, formalizar la toma de decisiones
-        y construir sistemas operativos repetibles que las empresas puedan mantener por sí mismas.
+        Esa experiencia le ayuda a evaluar la dependencia del dueño, la continuidad del equipo y la documentación del negocio.
       </p>
     </div>
     <div class="founder-photo">
@@ -35,7 +33,7 @@ lang: es
     </div>
     <div class="founder-text">
       <p>
-        El trabajo incluye pasar tiempo con los equipos en sitio para entender cómo se ejecuta, se reporta y se controla el costo real.
+        Las visitas con equipos en obra permitieron documentar cómo se ejecuta, se reporta y se controla el costo real.
       </p>
     </div>
   </div>
@@ -65,9 +63,7 @@ lang: es
     gobierno y pequeñas empresas—manteniendo un enfoque constante en ejecución disciplinada, documentación y sistemas operativos.
   </p>
 
-  <h2>Siguiente Paso</h2>
   <p>
-    Explora sistemas, revisiones y opciones de implementación, o comienza con un diagnóstico enfocado para identificar brechas
-    en estimación, operaciones y reportes.
+    <a href="{{ '/founder/' | relative_url }}" hreflang="en">Lea el perfil profesional completo (en inglés)</a>.
   </p>
 </div>

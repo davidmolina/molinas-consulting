@@ -1,114 +1,129 @@
 ---
 layout: default
-title: Home
-description: Molinas Systems Consulting is an operational advisory practice led by David Molina, author of The Principles of MESLO, helping businesses improve operational clarity, scalable systems, and long-term enterprise value.
-image: og-home.jpg
+title: "Complex Businesses. Strategic Exits."
+seo_title: "David Molina | Sell-Side M&A & Commercial Real Estate"
+image: founder-david-molina-cat-mini.jpeg
 ---
 
-<div class="landing-page" id="home">
-
-  <section class="hero">
-    <div class="container">
-      <p class="eyebrow">M&A ADVISORY + MESLO SYSTEMS</p>
-
-      <h1>Know your numbers before you sell — or before you bid.</h1>
-
-      <p class="subhead">
-        Molinas helps owner-led businesses prepare for valuation, exit, and better operating control.
-      </p>
-
-      <p class="subhead">
-        For lower-market businesses with $1M-$5M EBITDA, government contractors or not, the first step is simple:
-        get control of your numbers.
-      </p>
-
-      <div class="cta-group">
-        <a class="btn btn-primary" href="https://app.iconic.co/signup?ref=david.molina">
-          Prepare to Sell
-        </a>
-        <a class="btn btn-secondary" href="https://calendly.com/davidcmolina">
-          Book a Call
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="featured-case-studies">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-kicker">Start Here</p>
-        <h2>Four signals buyers look for.</h2>
-        <p class="section-intro">
-          A business is easier to value when people, sales, structure, and market proof are clear.
+{% if paginator.page > 1 %}
+  <article class="seller-page">
+    <header class="seller-page-header">
+      <h1>Historical Article Archive</h1>
+      <p>Page {{ paginator.page }} of {{ paginator.total_pages }}. Explore past writing and operational case studies.</p>
+    </header>
+    {% include article-list.html posts=paginator.posts %}
+    <nav class="seller-actions" aria-label="Archive pages">
+      {% if paginator.page > 2 %}<a href="{{ paginator.previous_page_path | relative_url }}">Newer articles</a>{% else %}<a href="{{ '/articles/' | relative_url }}">All articles</a>{% endif %}
+      {% if paginator.next_page %}<a href="{{ paginator.next_page_path | relative_url }}">Older articles</a>{% endif %}
+    </nav>
+  </article>
+{% else %}
+<div class="seller-home">
+  <section class="seller-hero">
+    <div class="seller-shell">
+      <div class="seller-hero-copy">
+        <p class="seller-eyebrow">{{ site.descriptor | escape }}</p>
+        <h1>Complex Businesses.<br> Strategic Exits.</h1>
+        <p class="seller-professional-title">
+          {{ site.professional_name | escape }}{% if jekyll.environment == 'professional_review' %} <span>{{ site.professional_review.designation | escape }}</span>{% endif %}
         </p>
+        <p class="seller-hero-lead">You've spent years building your business. Preparing for its next chapter deserves the same discipline, attention and commitment.</p>
+        <p>David Molina focuses on founders, owner-operators and privately held business owners preparing for the eventual sale of their enterprises.</p>
+        <p>His approach is grounded in enterprise value, operational maturity, exit readiness and an understanding of the complexities that can influence a transaction.</p>
+        {% include seller-actions.html %}
       </div>
-
-      <div class="result-cards">
-        <div class="result-card">
-          <p class="section-kicker">Pillar 1</p>
-          <h3>Human</h3>
-          <p>
-            Show who runs the work, where judgment lives, and how much depends on the owner.
-          </p>
-        </div>
-
-        <div class="result-card">
-          <p class="section-kicker">Pillar 2</p>
-          <h3>Sales</h3>
-          <p>
-            Prove where demand comes from, how revenue repeats, and what keeps the pipeline moving.
-          </p>
-        </div>
-
-        <div class="result-card">
-          <p class="section-kicker">Pillar 3</p>
-          <h3>Structure</h3>
-          <p>
-            Make pricing, delivery, reporting, files, and handoffs visible enough to inspect.
-          </p>
-        </div>
-
-        <div class="result-card">
-          <p class="section-kicker">Pillar 4</p>
-          <h3>Social Footprint</h3>
-          <p>
-            Build a public presence that customers, lenders, advisors, and buyers can verify.
-          </p>
-        </div>
-      </div>
-
-      <div class="case-cta">
-        <a class="btn btn-primary" href="https://app.iconic.co/signup?ref=david.molina">
-          Prepare to Sell
-        </a>
+      <div class="seller-hero-market">
+        <p>Focused on lower-middle-market businesses, particularly enterprises with $1 million to $5 million in EBITDA, including government contractors and other complex operating businesses.</p>
       </div>
     </div>
   </section>
 
-  <section class="results-preview">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-kicker">Why It Matters</p>
-        <h2>Reduce the discount before diligence begins.</h2>
-        <p class="section-intro">
-          When these four signals are unclear, buyers see owner dependence, fragile revenue,
-          messy operations, or weak market proof. Each gap becomes a reason to lower value.
-        </p>
-      </div>
-
-      <ul class="bullet-list">
-        <li>Human: reduce owner dependence</li>
-        <li>Sales: show repeatable demand</li>
-        <li>Structure: make operations inspectable</li>
-        <li>Social footprint: give the market something real to verify</li>
-      </ul>
-
-      <div class="case-cta">
-        <a class="btn btn-secondary" href="https://app.iconic.co/signup?ref=david.molina">
-          Preliminary Valuation
-        </a>
-      </div>
+  <section class="seller-section seller-shell seller-split">
+    <h2>Your Life's Work Deserves More Than a Listing</h2>
+    <div>
+      <p>Selling a business is one of the most consequential financial decisions an entrepreneur will make.</p>
+      <p>Years of sacrifice, accumulated knowledge, customer relationships, intellectual property, equipment and real estate represent more than what appears on a balance sheet.</p>
+      <p>Understanding, articulating and communicating that value to qualified buyers is fundamental to a successful ownership transition.</p>
     </div>
   </section>
 
+  <section class="seller-band">
+    <div class="seller-section seller-shell">
+      <h2>From Founder to the Next Chapter</h2>
+      <p class="seller-measure">Whether you are considering retirement, family succession, a strategic exit or pursuing your next venture, preparing your business for a transition begins well before going to market. We approach that process with discretion, clarity and an appreciation for the complexities of business ownership.</p>
+      <div class="seller-grid seller-grid-four">
+        <article><h3>Retirement</h3><p>Prepare for the transition from active business ownership to the next chapter of your life.</p></article>
+        <article><h3>Family Succession</h3><p>Evaluate ownership transition options while preserving the enterprise and its legacy.</p></article>
+        <article><h3>Strategic Exit</h3><p>Position the business for a potential acquisition by a qualified strategic or financial buyer.</p></article>
+        <article><h3>Founder Independence</h3><p>Understand how owner dependence, management depth and operational maturity influence enterprise value.</p></article>
+      </div>
+      <a class="seller-text-link" href="{{ '/sell/' | relative_url }}">Explore Selling Your Business</a>
+    </div>
+  </section>
+
+  <section class="seller-section seller-shell seller-split">
+    <div>
+      <h2>Specialized Businesses. Sophisticated Buyers.</h2>
+      <p>Some enterprises require more than a traditional brokerage approach. Government contracts, regulatory obligations, specialized equipment, commercial real estate, intellectual property and key personnel can materially influence the value and transferability of a business.</p>
+      <p>Our focus includes industries where understanding the underlying operations is fundamental to understanding the enterprise.</p>
+      <p>Potential buyers may include family offices, private equity firms, independent sponsors, strategic acquirers and qualified individual buyers, depending on the characteristics of the enterprise.</p>
+    </div>
+    {% include industry-links.html %}
+  </section>
+
+  <section class="seller-band">
+    <div class="seller-section seller-shell">
+      <h2>Four Signals That Influence Enterprise Value</h2>
+      <p class="seller-measure">A business is easier to understand and evaluate when its people, revenue, operating structure and market presence are clearly documented.</p>
+      <div class="seller-grid seller-grid-four">
+        <article><p class="seller-eyebrow">Human</p><h3>Management &amp; People</h3><p>Who runs the business? Where does institutional knowledge reside? How dependent is the enterprise on its founder?</p></article>
+        <article><p class="seller-eyebrow">Sales</p><h3>Revenue Quality</h3><p>Where does revenue originate? How repeatable is demand? How concentrated are customer relationships and contracts?</p></article>
+        <article><p class="seller-eyebrow">Structure</p><h3>Operational Maturity</h3><p>Are financial records, pricing, reporting, internal controls, workflows and responsibilities sufficiently documented and transferable?</p></article>
+        <article><p class="seller-eyebrow">Social Footprint</p><h3>Market Credibility</h3><p>Can customers, lenders, advisors and prospective buyers independently verify the company's reputation, market presence and operating history?</p></article>
+      </div>
+      <a class="seller-text-link" href="{{ '/exit-readiness/' | relative_url }}">Explore Exit Readiness</a>
+    </div>
+  </section>
+
+  <section class="seller-section seller-shell seller-split">
+    <div>
+      <h2>Reduce Uncertainty Before Due Diligence</h2>
+      <p>Material issues discovered late in a transaction can lead to revised valuations, unfavorable deal terms, extended negotiations or a failed closing.</p>
+      <p>Understanding these considerations before going to market helps business owners communicate the value of their enterprises and prepare for informed discussions with prospective buyers.</p>
+      <a class="seller-text-link" href="{{ '/complex-transactions/' | relative_url }}">Explore Complex Transactions</a>
+    </div>
+    <ul class="seller-checklist">
+      <li>Owner dependence</li><li>Customer concentration</li><li>Revenue sustainability</li><li>Government contract transferability</li><li>Regulatory and certification requirements</li><li>Working capital</li><li>Deferred capital expenditures</li><li>Environmental exposure</li><li>Commercial real estate obligations</li><li>Management continuity</li>
+    </ul>
+  </section>
+
+  <section class="seller-band">
+    <div class="seller-section seller-shell">
+      <h2>An Operator's Perspective on Enterprise Value</h2>
+      <p class="seller-measure">Understanding how a business actually operates is fundamental to understanding its value. Our background spans government contracting, construction, estimating, operational systems, procurement and private-sector business development.</p>
+      <p class="seller-eyebrow">Historical Operational Advisory Engagements</p>
+      {% include operational-cases.html %}
+      <a class="seller-text-link" href="{{ '/case-studies/' | relative_url }}">Explore Our Experience</a>
+    </div>
+  </section>
+
+  <section class="seller-section seller-shell seller-split seller-founder">
+    <img src="{{ '/assets/img/founder-david-molina-cat-mini.jpeg' | relative_url }}" alt="David Molina in the field beside a CAT mini excavator" loading="lazy">
+    <div>
+      <p class="seller-eyebrow">{{ site.professional_name | escape }}</p>
+      <h2>Experience Beyond the Balance Sheet</h2>
+      <p>David brings experience across military leadership, government contracting, construction operations, business systems and entrepreneurship to the evaluation of complex privately held enterprises.</p>
+      <p>His background informs an approach centered on operational maturity, enterprise value and eventual exit readiness.</p>
+      <a class="seller-text-link" href="{{ '/founder/' | relative_url }}">About David Molina</a>
+    </div>
+  </section>
+
+  <section class="seller-band seller-band-dark">
+    <div class="seller-section seller-shell">
+      <h2>Protect What You've Built.</h2>
+      <p class="seller-measure">Whether you are ready to sell or beginning to consider your options, the first step is a confidential conversation about your business, ownership objectives and potential timeline.</p>
+      {% include seller-actions.html %}
+    </div>
+  </section>
 </div>
+{% endif %}

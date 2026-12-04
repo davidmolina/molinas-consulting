@@ -1,5 +1,26 @@
-title: Molinas
-description: Molinas Systems Consulting is an operational advisory practice led by David Molina, author of The Principles of MESLO, helping businesses improve operational clarity, scalable systems, and long-term enterprise value.
+title: David Molina – Sell-Side M&A & Commercial Real Estate
+description: David Molina focuses on founders and privately held business owners preparing for business sales, succession and complex ownership transitions.
+descriptor: Sell-Side M&A & Commercial Real Estate
+professional_name: David Molina
+logo: /assets/img/molinas_logo.jpeg
+
+# Proposed advertising copy for the local professional_review build.
+professional_review:
+    site_name: David Molina – M&A & Business Brokerage
+    homepage_title: David Molina | Business Broker & M&A Advisor
+    homepage_description: David Molina is a business broker and M&A advisor focused on sell-side representation, complex business sales, government contractors and commercial real estate in Washington State.
+    designation: Business Broker & M&A Advisor
+    credentials: Business Broker | M&A Advisor | Washington Real Estate Broker
+    brokerage_name: Iconic
+    brokerage_url: https://iconic.co/
+    affiliation: Affiliated with Iconic.
+    focus: Focused on sell-side representation, complex privately held businesses, founder succession and commercial real estate transactions.
+
+cta:
+    seller: https://app.iconic.co/signup/seller?ref=david.molina
+    scheduling: https://calendly.com/davidcmolina
+    founder: https://davidcmolina.com/
+    book: https://principlesofmeslo.com/
 
 url: https://molinas.consulting
 # Only necessary when hosting your site in a sub-directory. Project sites hosted on GitHub Pages are the common use-case of this variable.
@@ -22,15 +43,22 @@ paginate: 5
 include:
   - "_redirects"
 
+# These legacy redirect sources share destinations with the published content pages.
+exclude:
+  - es-estudios-de-caso.md
+  - hogar-redirect.md
+
 navigation:
-    - title: Home
-      url: /
-    - title: Case Studies
-      url: /case-studies/
-    - title: Results
-      url: /results/
-    - title: Advisory
-      url: /advisory/
+    - title: Sell Your Business
+      url: /sell/
+    - title: Industries
+      url: /industries/
+    - title: Real Estate
+      url: /real-estate/
+    - title: Insights
+      url: /insights/
+    - title: About
+      url: /founder/
 
 social:
     github: davidmolina
@@ -41,7 +69,7 @@ social:
     youtube:
     tumblr: davidcmolina
 
-google_analytics: "..."
+google_analytics:
 
 disqus:
     shortname:

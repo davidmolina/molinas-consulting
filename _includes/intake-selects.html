@@ -1,0 +1,13 @@
+<div class="seller-form-grid">
+  {% for field in include.fields %}
+    <div>
+      <label for="{{ field.id }}">{{ field.label | escape }}</label>
+      <select id="{{ field.id }}" name="{{ field.id }}">
+        <option value="">Select an option</option>
+        {% for option in field.options %}
+          <option value="{{ option | escape }}">{{ option | escape }}</option>
+        {% endfor %}
+      </select>
+    </div>
+  {% endfor %}
+</div>

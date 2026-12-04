@@ -1,0 +1,77 @@
+profile:
+  - id: primary-industry
+    label: Primary industry
+    options:
+      - Government contracting
+      - Construction and infrastructure
+      - Environmental and technical services
+      - Manufacturing and industrial
+      - Professional services
+      - Commercial services
+      - Distribution and logistics
+      - Other
+  - id: annual-revenue
+    label: Annual revenue
+    options:
+      - Under $1 million
+      - $1 million–$5 million
+      - $5 million–$10 million
+      - $10 million–$25 million
+      - $25 million–$50 million
+      - $50 million+
+      - Prefer to discuss privately
+  - id: annual-ebitda
+    label: Approximate annual EBITDA
+    options:
+      - Under $500,000
+      - $500,000–$1 million
+      - $1 million–$2 million
+      - $2 million–$5 million
+      - $5 million–$10 million
+      - $10 million+
+      - Unsure
+      - Prefer to discuss privately
+  - id: years-in-business
+    label: Years in business
+    options:
+      - Under 5 years
+      - 5–10 years
+      - 11–20 years
+      - 21–30 years
+      - Over 30 years
+objectives:
+  - id: ownership-objective
+    label: What are you considering?
+    options:
+      - Selling my business
+      - Retirement
+      - Family succession
+      - Strategic ownership transition
+      - Preliminary valuation
+      - Selling a business and associated real estate
+      - Evaluating future exit options
+      - Other
+  - id: anticipated-timeline
+    label: Anticipated timeline
+    options:
+      - As soon as practical
+      - Within 6 months
+      - 6–12 months
+      - 12–24 months
+      - More than 24 months
+      - Exploring my options
+property:
+  - id: government-contracts
+    label: Does the business perform government contracts?
+    options:
+      - "Yes"
+      - "No"
+      - Prefer to discuss privately
+  - id: commercial-real-estate
+    label: Does the business own or occupy commercial real estate?
+    options:
+      - Owns commercial real estate
+      - Leases commercial real estate
+      - Real estate is held in a separate ownership entity
+      - No significant real estate
+      - Prefer to discuss privately

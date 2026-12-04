@@ -1,0 +1,22 @@
+---
+layout: seller
+title: Commercial Real Estate
+h1: Where Business Ownership and Real Estate Intersect.
+permalink: /real-estate/
+description: Evaluate commercial real estate connected to a business sale, including industrial facilities, contractor yards, leases and separately held property.
+lead: When a privately held business operates from property the owners control, the operating company and the real estate may require separate evaluation.
+---
+
+## Understand what the operation needs
+
+Owner-occupied industrial properties, warehouses, distribution and manufacturing facilities, commercial buildings, contractor yards and equipment storage can be essential to the business. Document the space, equipment access, utilities, use constraints and any environmental matters that affect occupancy.
+
+## Identify which assets are part of a sale
+
+The operating company and the property may be held by different entities. Establish ownership, existing leases, related-party rent, financing and liens before deciding whether to sell the real estate with the business, retain it and lease it to the buyer or pursue a separate property transaction. Sale-leaseback considerations include cash proceeds, future rent, occupancy security and the operating business's ability to support the lease.
+
+## Prepare for a coordinated review
+
+Collect leases, ownership records, property expenses and available maintenance and environmental records. A separate review of each asset can clarify what a buyer needs, what the seller wishes to retain and how the transaction economics would work.
+
+{% include seller-actions.html %}

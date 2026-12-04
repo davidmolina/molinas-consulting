@@ -2,12 +2,12 @@
 layout: none
 ---
 <!doctype html>
-<html lang="en">
+<html lang="{{ page.lang | default: 'en' }}">
 <head>
   <meta charset="utf-8">
   <meta http-equiv="refresh" content="0; url={{ page.redirect_to | default: '/' }}">
   <title>Redirecting…</title>
-  <link rel="canonical" href="{{ page.redirect_to | default: '/' }}">
+  <link rel="canonical" href="{{ page.redirect_to | default: '/' | absolute_url }}">
 </head>
 <body>
   <p>Redirecting to <a href="{{ page.redirect_to | default: '/' }}">{{ page.redirect_to | default: '/' }}</a></p>
