@@ -7,7 +7,7 @@ layout: default
     <div class="seller-page-inner">
       {% include breadcrumbs.html %}
       <div class="seller-page-heading">
-        {% if professional_review %}
+        {% if professional_branding %}
           {% assign privacy_url = '/privacy-policy/' %}
           {% if page.lang == 'es' %}{% assign privacy_url = site.data.localized_paths[privacy_url] %}{% endif %}
           {% if page.url == privacy_url %}
