@@ -14,14 +14,11 @@
   {% assign seo_title = site.professional_name | append: ' | ' | append: review_designation %}
   {% assign description = site.professional_review.homepage_description %}
 {% endif %}
-{% assign tab_title = seo_title %}
-{% if page.tab_title or page.seo_title == nil %}
-  {% assign tab_label = page.tab_title | default: page_title %}
-  {% assign tab_suffix = website_name %}
-  {% if professional_review %}
-    {% assign tab_suffix = review_designation %}
-  {% endif %}
-  {% assign tab_title = tab_label | append: ' | ' | append: tab_suffix %}
+{% assign tab_title = page.tab_title | default: page_title %}
+{% if page.tab_title_with_designation and professional_review %}
+  {% assign tab_title = tab_title | append: ' | ' | append: review_designation %}
+{% elsif page.tab_title == nil and tab_title != site.professional_name %}
+  {% assign tab_title = tab_title | append: ' | ' | append: site.professional_name %}
 {% endif %}
 {% assign social_image = page.image | default: site.data.professional.portrait.filename | prepend: '/assets/img/' | absolute_url %}
 <head>

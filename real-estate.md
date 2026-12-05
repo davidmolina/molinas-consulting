@@ -1,6 +1,7 @@
 ---
 layout: seller
 title: Commercial Real Estate
+tab_title: Real Estate | David Molina
 h1: Where Business Ownership and Real Estate Intersect.
 permalink: /real-estate/
 description: Evaluate commercial real estate connected to a business sale, including industrial facilities, contractor yards, leases and separately held property.

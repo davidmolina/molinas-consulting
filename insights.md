@@ -14,7 +14,7 @@ lead: Resources for owners evaluating a sale, preparing for diligence or decidin
   <article><h2><a href="{{ '/industries/government-contracting/' | relative_url }}">Government Contracting</a></h2><p>Backlog, eligibility, contract continuity and transfer considerations.</p></article>
   <article><h2><a href="{{ '/complex-transactions/' | relative_url }}">Transaction Risk</a></h2><p>Issues that can affect terms, timing and post-close operations.</p></article>
   <article><h2><a href="{{ '/real-estate/' | relative_url }}">Commercial Real Estate</a></h2><p>Evaluating the business and its property when ownership changes.</p></article>
-  <article><h2><a href="{{ '/capital/' | relative_url }}">Capital Introductions</a></h2><p>When a transaction may call for a conversation with a financing provider.</p></article>
+  <article><h2><a href="{{ '/business-capital/' | relative_url }}">Business Capital</a></h2><p>When a transaction may call for a conversation with a financing provider.</p></article>
 </div>
 
 {% assign insights = site.posts | where: 'editorial', 'insight' %}

@@ -36,4 +36,20 @@ Find more on valuation, exit readiness and transaction risks in the [seller reso
 </div>
 </section>
 
+{% include professional-review.html %}
+<section class="seller-detail" aria-labelledby="beyond-the-transaction">
+  <header>
+    <p class="seller-eyebrow">BEYOND THE TRANSACTION</p>
+    <h2 id="beyond-the-transaction">Preparing for life after business ownership.</h2>
+  </header>
+  <div class="seller-detail-copy">
+    <p>Selling a business is about more than completing a transaction. It is an opportunity to consider your financial future, family, legacy and next chapter.</p>
+    <p>From tax considerations and estate planning to succession and wealth preservation, preparing early can make a meaningful difference.</p>
+    {% if professional_review or site.professional_review.seller_introductions_approved == true %}
+      <p>Where appropriate, I can help coordinate introductions to qualified legal, tax, financial and estate planning professionals as part of the ownership transition process.</p>
+    {% endif %}
+    <p><strong>Let's discuss your next chapter.</strong></p>
+  </div>
+</section>
+
 {% include seller-actions.html %}

@@ -24,6 +24,8 @@ professional_review:
     # Fill in only after designated broker approval.
     disclosures:
     disclosures_es:
+    # Enable public seller-page copy only after designated broker approval.
+    seller_introductions_approved: false
     credentials_es: Intermediario en la venta de empresas | Asesor de fusiones y adquisiciones | Corredor inmobiliario del estado de Washington
 
 cta:

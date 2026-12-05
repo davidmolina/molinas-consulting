@@ -2,6 +2,7 @@
 layout: seller
 title: David Molina
 tab_title: About David Molina
+tab_title_with_designation: true
 h1: An operator's experience. A strategic perspective.
 eyebrow: About David
 professional_intro: I help business owners understand the value of what they've built, explore their options and prepare for their next chapter.

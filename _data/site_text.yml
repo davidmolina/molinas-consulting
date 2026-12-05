@@ -10,7 +10,7 @@ en:
   routes:
     /: Home
     /sell-your-business/: Sell Your Business
-    /capital/: Capital
+    /business-capital/: Capital
     /real-estate/: Real Estate
     /about-david/: About David
     /contact/: Contact
@@ -26,7 +26,7 @@ es:
   routes:
     /: Inicio
     /sell-your-business/: Venda su empresa
-    /capital/: Capital
+    /business-capital/: Capital
     /real-estate/: Bienes raíces
     /about-david/: Sobre David
     /contact/: Contacto

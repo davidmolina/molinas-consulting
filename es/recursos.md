@@ -15,7 +15,7 @@ lead: Información para propietarios que evalúan una venta, se preparan para la
   <article><h2><a href="{{ '/es/sectores/contratacion-publica/' | relative_url }}">Contratación pública</a></h2><p>Cartera, elegibilidad, continuidad y transferencia de contratos.</p></article>
   <article><h2><a href="{{ '/es/transacciones-complejas/' | relative_url }}">Riesgos de la operación</a></h2><p>Factores que afectan condiciones, calendario y continuidad operativa.</p></article>
   <article><h2><a href="{{ '/es/bienes-raices/' | relative_url }}">Bienes raíces comerciales</a></h2><p>Evaluación de la empresa y el inmueble cuando cambia la propiedad.</p></article>
-  <article><h2><a href="{{ '/es/capital/' | relative_url }}">Contactos con proveedores de financiamiento</a></h2><p>Cuándo puede ser útil conversar con un proveedor de financiamiento.</p></article>
+  <article><h2><a href="{{ '/es/capital-empresarial/' | relative_url }}">Capital Empresarial</a></h2><p>Cuándo puede ser útil conversar con un proveedor de financiamiento.</p></article>
 </div>
 
 {% assign insights = site.posts | where: 'editorial', 'insight' | where: 'lang', 'es' %}

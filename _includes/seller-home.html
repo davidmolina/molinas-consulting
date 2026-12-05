@@ -4,7 +4,7 @@
 {% if home_locale == 'es' %}
   {% assign home_paths = site.data.localized_paths %}
 {% endif %}
-{% assign capital_url = home_paths['/capital/'] | default: '/capital/' %}
+{% assign capital_url = home_paths['/business-capital/'] | default: '/business-capital/' %}
 {% assign contact_url = home_paths['/contact/'] | default: '/contact/' %}
 <div class="seller-home">
   <section class="seller-hero">
@@ -65,6 +65,7 @@
       <h2 id="industries-heading">{{ home.industries_heading | escape }}</h2>
       <p>{{ home.industries_lead | escape }}</p>
       <p>{{ home.industries_fit | escape }}</p>
+      <p>{{ home.industries_continuity | escape }}</p>
       <a class="seller-text-link" href="{{ home_paths['/industries/'] | default: '/industries/' | relative_url }}">{{ home.industries_link | escape }}</a>
     </div>
     {% include industry-links.html compact=true %}

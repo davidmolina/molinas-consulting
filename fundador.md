@@ -2,6 +2,7 @@
 layout: seller
 title: David Molina
 tab_title: Sobre David Molina
+tab_title_with_designation: true
 permalink: /es/sobre-david/
 lang: es
 description: David Molina aporta experiencia en contratación pública, construcción y liderazgo a la evaluación de empresas privadas que consideran un cambio de propiedad.

@@ -1,7 +1,7 @@
 ---
 layout: seller
-title: Capital Introductions
-permalink: /capital/
+title: Business Capital
+permalink: /business-capital/
 description: Discuss the financing needs of a business transaction and potential introductions to appropriate financing providers, subject to authorization and agreements.
 lead: I start by understanding the business, the proposed transaction and what the capital would need to accomplish.
 ---

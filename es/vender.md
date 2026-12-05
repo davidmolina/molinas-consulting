@@ -37,4 +37,20 @@ Consulte los [recursos para vendedores]({{ '/es/recursos/' | relative_url }}) so
 </div>
 </section>
 
+{% include professional-review.html %}
+<section class="seller-detail" aria-labelledby="mas-alla-de-la-transaccion">
+  <header>
+    <p class="seller-eyebrow">MÁS ALLÁ DE LA TRANSACCIÓN</p>
+    <h2 id="mas-alla-de-la-transaccion">Preparándose para la vida después de ser propietario de una empresa.</h2>
+  </header>
+  <div class="seller-detail-copy">
+    <p>Vender una empresa implica mucho más que concretar una transacción. Es una oportunidad para reflexionar sobre su futuro financiero, su familia, su legado y la próxima etapa de su vida.</p>
+    <p>Desde las consideraciones fiscales y la planificación patrimonial hasta la sucesión empresarial y la preservación del patrimonio, prepararse con anticipación puede marcar una diferencia significativa.</p>
+    {% if professional_review or site.professional_review.seller_introductions_approved == true %}
+      <p>Cuando corresponda, puedo facilitar el contacto con profesionales calificados en asuntos legales, fiscales, financieros y de planificación patrimonial como parte del proceso de transición empresarial.</p>
+    {% endif %}
+    <p><strong>Conversemos sobre su próxima etapa.</strong></p>
+  </div>
+</section>
+
 {% include seller-actions.html %}

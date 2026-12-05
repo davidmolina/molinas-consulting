@@ -1,8 +1,8 @@
 ---
 layout: seller
 lang: es
-title: Contactos con proveedores de financiamiento
-permalink: /es/capital/
+title: Capital Empresarial
+permalink: /es/capital-empresarial/
 description: Converse sobre el financiamiento de una transacción y posibles presentaciones a proveedores adecuados, sujetas a autorización y acuerdos.
 lead: Empiezo por entender la empresa, la operación propuesta y qué necesita lograr con el capital.
 ---
