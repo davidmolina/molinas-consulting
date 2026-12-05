@@ -6,12 +6,11 @@ professional_name: David Molina
 logo: /assets/img/molinas_logo.jpeg
 book_title: "The Principles of MESLO: The Art & Science of an Estimate"
 
-# Proposed advertising copy for the local professional_review build.
+# Proposed advertising copy for localhost and the professional_review build.
 professional_review:
     site_name: David Molina – M&A & Business Brokerage
-    homepage_title: David Molina | Business Broker & M&A Advisor
     homepage_description: David Molina is a business broker and M&A advisor focused on sell-side representation, complex business sales, government contractors and commercial real estate in Washington State.
-    designation: Business Broker & M&A Advisor
+    designation: Business Broker and M&A Advisor
     designation_es: Intermediario en la venta de empresas y asesor de fusiones y adquisiciones
     credentials: Business Broker | M&A Advisor | Washington Real Estate Broker
     brokerage_name: Iconic
@@ -58,14 +57,6 @@ include:
 exclude:
   - es-estudios-de-caso.md
   - hogar-redirect.md
-
-navigation:
-    - /
-    - /sell/
-    - /capital/
-    - /real-estate/
-    - /founder/
-    - /contact/
 
 social:
     github: davidmolina

@@ -1,0 +1,8 @@
+{%- assign professional_review = false -%}
+{%- if jekyll.environment == 'professional_review' -%}
+  {%- assign professional_review = true -%}
+{%- elsif jekyll.environment == 'development' and site.serving -%}
+  {%- if site.host == '127.0.0.1' or site.host == 'localhost' or site.host == '::1' -%}
+    {%- assign professional_review = true -%}
+  {%- endif -%}
+{%- endif -%}

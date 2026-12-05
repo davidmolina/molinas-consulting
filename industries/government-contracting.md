@@ -19,4 +19,4 @@ Build an inventory of contracts, certifications, ownership and control requireme
 
 ## Potential buyers and relevant experience
 
-Potential buyers may include strategic government contractors, independent sponsors, private equity-backed operators and qualified individuals. Relevant operating experience and the ability to maintain contract performance matter alongside financial capacity. [David Molina's background]({{ '/founder/' | relative_url }}) includes government contracting, procurement and construction operations.
+Potential buyers may include strategic government contractors, independent sponsors, private equity-backed operators and qualified individuals. Relevant operating experience and the ability to maintain contract performance matter alongside financial capacity. [David Molina's background]({{ '/about-david/' | relative_url }}) includes government contracting, procurement and construction operations.

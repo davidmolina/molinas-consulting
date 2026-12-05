@@ -1,6 +1,10 @@
 /es/casos-de-estudio/*          /casos-de-estudio/:splat        301
 /meslo-sistema-estimacion/      /es/meslo-sistema-estimacion/     301
-/fundador/                      /es/fundador/                      301
+/fundador/                      /es/sobre-david/                   301!
+/es/fundador/                   /es/sobre-david/                   301!
+/founder/                       /about-david/                      301!
+/about/                         /about-david/                      301!
+/sell/                          /sell-your-business/               301!
 /consultivo/                   /es/asesoria/                    301
 /asesoria/                     /es/asesoria/                    301
 /formulario/                   /es/iniciar/                     301

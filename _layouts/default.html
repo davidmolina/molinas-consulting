@@ -1,5 +1,5 @@
 <!doctype html>
-{% assign professional_review = false %}
+{% include professional-review.html %}
 {% assign website_name = site.title %}
 {% assign language = page.lang | default: 'en' %}
 {% assign ui = site.data.site_text[language] %}
@@ -33,8 +33,7 @@
     {% endif %}
   {% endif %}
 {% endif %}
-{% if jekyll.environment == 'professional_review' %}
-  {% assign professional_review = true %}
+{% if professional_review %}
   {% assign website_name = site.professional_review.site_name %}
   {% assign brokerage_display_name = site.professional_review.licensed_brokerage_name | default: site.professional_review.brokerage_name %}
   {% assign review_designation = site.professional_review.designation %}

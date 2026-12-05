@@ -8,12 +8,12 @@ en:
   alternate_language: Español
   privacy: Privacy Policy
   routes:
-    /sell/: Sell Your Business
+    /: Home
+    /sell-your-business/: Sell Your Business
     /capital/: Capital
     /real-estate/: Real Estate
-    /founder/: About David
+    /about-david/: About David
     /contact/: Contact
-    /buyers/: Buy a Business
 es:
   skip: Ir al contenido
   nav: Navegación principal
@@ -24,10 +24,10 @@ es:
   alternate_language: English
   privacy: Política de privacidad
   routes:
-    /sell/: Venda su empresa
+    /: Inicio
+    /sell-your-business/: Venda su empresa
     /capital/: Capital
     /real-estate/: Bienes raíces
-    /founder/: Sobre David
+    /about-david/: Sobre David
     /contact/: Contacto
-    /buyers/: Compre una empresa
   months: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]

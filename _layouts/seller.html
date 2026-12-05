@@ -1,30 +1,41 @@
 ---
 layout: default
 ---
-<article class="seller-page">
-  {% include breadcrumbs.html %}
-  <header class="seller-page-header">
-    <h1>{{ page.h1 | default: page.title | escape }}</h1>
-    {% if page.url == '/es/fundador/' %}
-      <p class="seller-professional-title">
-        {% if jekyll.environment == 'professional_review' %}
-          {{ site.professional_review.credentials_es | escape }}
-        {% else %}
-          {{ site.descriptor_es | escape }}
+{% include professional-review.html %}
+<article class="seller-page seller-page-with-hero{% if page.professional_intro %} seller-page-profile{% endif %}">
+  <header class="seller-page-hero seller-band-dark">
+    <div class="seller-page-inner">
+      {% include breadcrumbs.html %}
+      <div class="seller-page-heading">
+        {% if professional_review %}
+          {% assign privacy_url = '/privacy-policy/' %}
+          {% if page.lang == 'es' %}{% assign privacy_url = site.data.localized_paths[privacy_url] %}{% endif %}
+          {% if page.url == privacy_url %}
+            <img class="seller-policy-logo" src="{{ '/assets/img/iconic-wordmark.png' | relative_url }}" width="1276" height="440" alt="Iconic">
+          {% endif %}
         {% endif %}
-      </p>
-    {% elsif page.url == '/founder/' %}
-      <p class="seller-professional-title">
-        {% if jekyll.environment == 'professional_review' %}
-          {{ site.professional_review.credentials | escape }}
-        {% else %}
-          {{ site.descriptor | escape }}
+        {% if page.eyebrow %}<p class="seller-eyebrow">{{ page.eyebrow | escape }}</p>{% endif %}
+        <h1>{{ page.h1 | default: page.title | escape }}</h1>
+        {% if page.url == '/es/sobre-david/' %}
+          <p class="seller-professional-title">
+            {% if professional_review %}
+              {{ site.professional_review.credentials_es | escape }}
+            {% else %}
+              {{ site.descriptor_es | escape }}
+            {% endif %}
+          </p>
         {% endif %}
-      </p>
-    {% endif %}
-    {% if page.lead %}<p class="seller-lead">{{ page.lead | escape }}</p>{% endif %}
+        {% if page.professional_intro %}
+          <p class="seller-lead">I'm {{ site.professional_name | escape }}{% if professional_review %}, {{ site.professional_review.designation | escape }}{% endif %}. {{ page.professional_intro | escape }}</p>
+          {% include professional-portrait.html %}
+        {% elsif page.lead %}
+          <p class="seller-lead">{{ page.lead | escape }}</p>
+        {% endif %}
+        {% if page.hero_seller_actions %}{% include seller-actions.html %}{% endif %}
+      </div>
+    </div>
   </header>
-  <div class="seller-page-body">
+  <div class="seller-page-body seller-page-inner">
     {{ content }}
   </div>
 </article>

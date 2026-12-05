@@ -94,14 +94,6 @@ body.seller-site {
   color: var(--seller-white);
 }
 
-.seller-policy-logo {
-  display: block;
-  width: 8.5rem;
-  max-width: 100%;
-  height: auto;
-  background: var(--seller-white);
-}
-
 .seller-brand-name {
   font-size: clamp(1.35rem, 2.5vw, 1.75rem);
   font-weight: 650;
@@ -271,6 +263,17 @@ body.seller-site {
   padding-block: clamp(3rem, 7vw, 6rem);
 }
 
+.seller-hero-portrait {
+  margin: 0;
+}
+
+.seller-hero-portrait figcaption {
+  margin-top: 0.65rem;
+  color: var(--seller-sage);
+  font: 700 0.75rem/1.4 $sans-serif;
+  letter-spacing: 0.07em;
+}
+
 .seller-hero h1 {
   color: var(--seller-white);
   margin-bottom: 0.35em;
@@ -328,6 +331,43 @@ body.seller-site {
 .seller-header :focus-visible,
 .seller-footer :focus-visible {
   outline-color: var(--seller-white);
+}
+
+.seller-home-highlights {
+  background: color-mix(in srgb, var(--seller-sage) 14%, var(--seller-paper));
+  border-bottom: 1px solid var(--seller-line);
+}
+
+.seller-home-highlights .seller-shell {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  margin-block: 0;
+  padding: 0;
+  background: var(--seller-line);
+  list-style: none;
+}
+
+.seller-home-highlights li {
+  display: grid;
+  place-items: center;
+  padding: 0.9rem 0.6rem;
+  color: var(--seller-navy);
+  background: color-mix(in srgb, var(--seller-sage) 18%, var(--seller-paper));
+  font: 700 0.875rem/1.4 $sans-serif;
+  text-align: center;
+}
+
+.seller-home-highlights li:nth-child(2) {
+  background: color-mix(in srgb, var(--seller-sage) 24%, var(--seller-paper));
+}
+
+.seller-home-highlights li:nth-child(3) {
+  background: color-mix(in srgb, var(--seller-sage) 31%, var(--seller-paper));
+}
+
+.seller-home-highlights li:nth-child(4) {
+  background: color-mix(in srgb, var(--seller-sage) 38%, var(--seller-paper));
 }
 
 .seller-home .seller-section {
@@ -443,9 +483,13 @@ body.seller-site {
   border-radius: 0.25rem;
 }
 
-.seller-page {
+.seller-page:not(.seller-page-with-hero),
+.seller-page-inner {
   width: min(100% - 2.5rem, 64rem);
   margin-inline: auto;
+}
+
+.seller-page:not(.seller-page-with-hero) {
   padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(3rem, 6vw, 5rem);
 }
 
@@ -455,14 +499,51 @@ body.seller-site {
   margin-bottom: 2rem;
 }
 
+.seller-policy-logo {
+  display: block;
+  width: 8.5rem;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 0.75rem;
+  background: var(--seller-white);
+}
+
 .seller-page-header h1,
-.seller-page-header .seller-lead {
+.seller-page-header .seller-lead,
+.seller-page-heading h1,
+.seller-page-heading .seller-lead {
   max-width: 46rem;
   margin-bottom: 0.45em;
 }
 
+.seller-page-hero {
+  padding-block: 1.25rem clamp(1.75rem, 4vw, 3rem);
+}
+
+.seller-page-hero .seller-breadcrumbs {
+  margin-bottom: clamp(1.15rem, 3vw, 2rem);
+}
+
+.seller-page-hero h1,
+.seller-page .seller-page-hero a:not(.seller-button) {
+  color: var(--seller-white);
+}
+
+.seller-page .seller-page-hero a:not(.seller-button):hover,
+.seller-page-hero .seller-breadcrumbs li + li::before {
+  color: var(--seller-sage);
+}
+
+.seller-page-heading > :last-child {
+  margin-bottom: 0;
+}
+
 .seller-lead {
   font: 400 clamp(1.15rem, 2.2vw, 1.45rem)/1.5 $serif;
+}
+
+.seller-page-body {
+  padding-block: clamp(1.75rem, 4vw, 3.25rem) clamp(2.5rem, 6vw, 4rem);
 }
 
 .seller-page-body > p,
@@ -481,6 +562,96 @@ body.seller-site {
 
 .seller-page-body li + li {
   margin-top: 0.45rem;
+}
+
+.seller-page-body > h2:not(:first-child) {
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--seller-line);
+}
+
+.seller-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  align-items: start;
+  gap: 0.75rem clamp(1.5rem, 5vw, 4rem);
+}
+
+.seller-detail + .seller-detail,
+.seller-detail + .seller-approach {
+  margin-top: clamp(1.25rem, 3vw, 2rem);
+  padding-top: clamp(1.25rem, 3vw, 2rem);
+  border-top: 1px solid var(--seller-line);
+}
+
+.seller-detail > h2,
+.seller-detail-copy > :last-child,
+.seller-approach-grid > div > :last-child {
+  margin-bottom: 0;
+}
+
+.seller-detail-copy > ul:first-child,
+.seller-detail-copy > ol:first-child {
+  margin-top: 0;
+}
+
+.seller-approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  margin-bottom: 1rem;
+  border: 1px solid var(--seller-line);
+  background: var(--seller-line);
+}
+
+.seller-approach-grid > div {
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  background: var(--seller-white);
+}
+
+.seller-page-profile .seller-page-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(6rem, 20vw, 12rem);
+  grid-template-areas:
+    "eyebrow portrait"
+    "title portrait"
+    "intro portrait";
+  align-items: start;
+  gap: 0.65rem clamp(1rem, 4vw, 3rem);
+}
+
+.seller-page-profile .seller-eyebrow {
+  grid-area: eyebrow;
+  margin: 0;
+}
+
+.seller-page-profile h1 {
+  grid-area: title;
+  margin: 0;
+}
+
+.seller-page-profile .seller-lead {
+  grid-area: intro;
+  margin: 0;
+}
+
+.seller-page-profile .professional-portrait {
+  grid-area: portrait;
+  align-self: center;
+}
+
+.seller-profile-consultation {
+  margin-top: 2rem;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border-inline-start: 3px solid var(--seller-green);
+  background: color-mix(in srgb, var(--seller-sage) 22%, var(--seller-paper));
+}
+
+.seller-profile-consultation p {
+  max-width: 48rem;
+}
+
+.seller-profile-consultation .seller-text-link {
+  margin-top: 0;
 }
 
 .seller-breadcrumbs {
@@ -527,6 +698,10 @@ body.seller-site {
 .seller-bio {
   align-items: start;
   margin-block: 2rem;
+}
+
+.seller-bio-compact {
+  grid-template-columns: minmax(0, 1fr) minmax(7rem, 12rem);
 }
 
 .seller-bio figure,
@@ -681,22 +856,45 @@ body.seller-site {
   .seller-hero .seller-shell,
   .seller-footer .seller-shell,
   .seller-split,
-  .seller-bio {
+  .seller-bio,
+  .seller-detail,
+  .seller-approach-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .seller-grid {
+  .seller-grid,
+  .seller-home-highlights .seller-shell {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .seller-hero .professional-portrait {
+  .seller-hero-portrait {
     max-width: 15rem;
+  }
+
+  .seller-bio-compact .professional-portrait {
+    max-width: 9rem;
+  }
+
+  .seller-page-profile .seller-page-heading {
+    grid-template-areas:
+      "eyebrow eyebrow"
+      "title title"
+      "intro portrait";
+  }
+
+  .seller-page-profile .seller-lead {
+    font-size: 1rem;
+  }
+
+  .seller-page-profile .professional-portrait {
+    align-self: start;
   }
 }
 
 @media (max-width: 32rem) {
   .seller-shell,
-  .seller-page {
+  .seller-page:not(.seller-page-with-hero),
+  .seller-page-inner {
     width: min(100% - 2rem, 74rem);
   }
 

@@ -13,7 +13,7 @@ lang: es
       <p class="subhead">Casos históricos de asistencia técnica y asesoría en estimación, operaciones e infraestructura digital.</p>
       <div class="cta-group">
         <a class="btn btn-primary" href="{{ '/es/estudios-de-caso/' | relative_url }}">Ver casos de estudio</a>
-        <a class="btn btn-secondary" href="{{ '/sell/' | relative_url }}" hreflang="en">Explorar la venta de su empresa (en inglés)</a>
+        <a class="btn btn-secondary" href="{{ '/sell-your-business/' | relative_url }}" hreflang="en">Explorar la venta de su empresa (en inglés)</a>
       </div>
     </div>
   </section>

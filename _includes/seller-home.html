@@ -1,10 +1,8 @@
 {% assign home_locale = page.lang | default: 'en' %}
 {% assign home = site.data.home[home_locale] %}
 {% assign home_paths = nil %}
-{% assign home_descriptor = site.descriptor %}
 {% if home_locale == 'es' %}
   {% assign home_paths = site.data.localized_paths %}
-  {% assign home_descriptor = site.descriptor_es %}
 {% endif %}
 {% assign capital_url = home_paths['/capital/'] | default: '/capital/' %}
 {% assign contact_url = home_paths['/contact/'] | default: '/contact/' %}
@@ -12,7 +10,7 @@
   <section class="seller-hero">
     <div class="seller-shell">
       <div class="seller-hero-copy">
-        <p class="seller-eyebrow">{{ home_descriptor | escape }}</p>
+        <p class="seller-eyebrow">{{ site.professional_name | upcase | escape }} · SEATTLE</p>
         <h1>{{ home.hero_headline_first | escape }}<br> {{ home.hero_headline_second | escape }}</h1>
         <p class="seller-hero-lead">{{ home.hero_lead | escape }}</p>
         <p>{{ home.hero_scope | escape }}</p>
@@ -21,9 +19,20 @@
           <a class="seller-button seller-button-outline" href="{{ capital_url | relative_url }}">{{ home.hero_capital | escape }}</a>
         </div>
       </div>
-      {% include professional-portrait.html %}
+      <figure class="seller-hero-portrait">
+        {% include professional-portrait.html %}
+        <figcaption>{{ home.hero_portrait_caption | escape }}</figcaption>
+      </figure>
     </div>
   </section>
+
+  <div class="seller-home-highlights">
+    <ul class="seller-shell" role="list">
+      {% for highlight in home.highlights %}
+        <li>{{ highlight | escape }}</li>
+      {% endfor %}
+    </ul>
+  </div>
 
   <section class="seller-section seller-shell" aria-labelledby="pathways-heading">
     <h2 id="pathways-heading">{{ home.pathways_heading | escape }}</h2>
@@ -45,7 +54,7 @@
         <p>{{ home.founder_intro | escape }} <cite>{{ site.book_title | escape }}</cite>.</p>
         <p>{{ home.founder_perspective | escape }}</p>
         <div class="seller-actions">
-          <a class="seller-text-link" href="{{ home_paths['/founder/'] | default: '/founder/' | relative_url }}">{{ home.about_founder | escape }}</a>
+          <a class="seller-text-link" href="{{ home_paths['/about-david/'] | default: '/about-david/' | relative_url }}">{{ home.about_founder | escape }}</a>
         </div>
       </div>
     </div>

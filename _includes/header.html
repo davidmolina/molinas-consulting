@@ -1,10 +1,6 @@
 <header class="seller-header">
   <div class="seller-shell">
     <a class="seller-brand" href="{{ home_url_local | relative_url }}">
-      {% assign privacy_url = local_paths['/privacy-policy/'] | default: '/privacy-policy/' %}
-      {% if professional_review and page.url == privacy_url %}
-        <img class="seller-policy-logo" src="{{ '/assets/img/iconic-wordmark.png' | relative_url }}" width="1276" height="440" alt="Iconic">
-      {% endif %}
       <span class="seller-brand-name">{{ site.professional_name | escape }}</span>
       <span class="seller-brand-description">
         {% if professional_review %}
@@ -17,10 +13,11 @@
     <div class="seller-header-links">
       <nav aria-label="{{ ui.nav | escape }}">
         <ul>
-          {% for route in site.navigation %}
+          {% for item in ui.routes %}
+            {% assign route = item[0] %}
             {% assign nav_url = local_paths[route] | default: route %}
             {% assign prefix = page.url | slice: 0, nav_url.size %}
-            <li><a href="{{ nav_url | relative_url }}"{% if page.url == nav_url %} aria-current="page"{% elsif route != '/' and prefix == nav_url %} class="active"{% endif %}>{{ ui.routes[route] | default: ui.home | escape }}</a></li>
+            <li><a href="{{ nav_url | relative_url }}"{% if page.url == nav_url %} aria-current="page"{% elsif route != '/' and prefix == nav_url %} class="active"{% endif %}>{{ item[1] | escape }}</a></li>
           {% endfor %}
         </ul>
       </nav>

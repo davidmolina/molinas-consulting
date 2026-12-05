@@ -20,4 +20,4 @@ Haga un inventario de contratos, certificaciones, requisitos de propiedad y cont
 
 ## Compradores potenciales y experiencia pertinente
 
-Entre los posibles compradores están los contratistas estratégicos, patrocinadores independientes, operadores respaldados por capital privado y particulares calificados. Además de los recursos financieros, importan la experiencia operativa y la capacidad de mantener el cumplimiento contractual. La [trayectoria de David Molina]({{ '/es/fundador/' | relative_url }}) incluye contratación pública, compras y construcción.
+Entre los posibles compradores están los contratistas estratégicos, patrocinadores independientes, operadores respaldados por capital privado y particulares calificados. Además de los recursos financieros, importan la experiencia operativa y la capacidad de mantener el cumplimiento contractual. La [trayectoria de David Molina]({{ '/es/sobre-david/' | relative_url }}) incluye contratación pública, compras y construcción.

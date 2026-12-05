@@ -1,5 +1,6 @@
 {% assign home_url = '/' | absolute_url %}
-{% assign person_id = '/founder/' | absolute_url | append: '#david-molina' %}
+{% assign person_url = '/about-david/' | absolute_url %}
+{% assign person_id = person_url | append: '#david-molina' %}
 {% assign website_id = home_url | append: '#website' %}
 {% assign webpage_id = canonical | append: '#webpage' %}
 {% assign breadcrumb_id = canonical | append: '#breadcrumb' %}
@@ -16,7 +17,7 @@
       "@type": "Person",
       "@id": {{ person_id | jsonify }},
       "name": {{ site.professional_name | jsonify }},
-      "url": {{ '/founder/' | absolute_url | jsonify }},
+      "url": {{ person_url | jsonify }},
       "image": {{ site.data.professional.portrait.filename | prepend: '/assets/img/' | absolute_url | jsonify }},
       "sameAs": [{{ site.cta.founder | jsonify }}]{% if professional_review %},
       "jobTitle": {{ site.professional_review.designation | jsonify }},
@@ -42,7 +43,7 @@
       "name": {{ page_title | jsonify }},
       "description": {{ description | jsonify }},
       "inLanguage": {{ language | jsonify }},
-      "isPartOf": { "@id": {{ website_id | jsonify }} }{% if page.url == home_url_local or page.url == '/founder/' or page.url == '/es/fundador/' %},
+      "isPartOf": { "@id": {{ website_id | jsonify }} }{% if page.url == home_url_local or page.url == '/about-david/' or page.url == '/es/sobre-david/' %},
       "mainEntity": { "@id": {{ person_id | jsonify }} }{% endif %}{% if has_breadcrumb %},
       "breadcrumb": { "@id": {{ breadcrumb_id | jsonify }} }{% endif %}
     }{% if has_breadcrumb %},

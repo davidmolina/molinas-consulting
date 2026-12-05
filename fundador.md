@@ -1,12 +1,13 @@
 ---
 layout: seller
 title: David Molina
-permalink: /es/fundador/
+tab_title: Sobre David Molina
+permalink: /es/sobre-david/
 lang: es
 description: David Molina aporta experiencia en contratación pública, construcción y liderazgo a la evaluación de empresas privadas que consideran un cambio de propiedad.
 ---
 
-<div class="seller-bio">
+<div class="seller-bio seller-bio-compact">
   <div>
     <p>David Molina aporta experiencia en contratación pública, construcción, liderazgo militar y asesoría empresarial a la evaluación de empresas privadas que consideran un cambio de propiedad.</p>
     <p>Su trabajo con equipos operativos le permite entender los factores financieros, contractuales y operativos que influyen en el valor de una empresa, en especial en sectores con un uso intensivo de activos.</p>
@@ -15,27 +16,42 @@ description: David Molina aporta experiencia en contratación pública, construc
   {% include professional-portrait.html %}
 </div>
 
+<section class="seller-detail" markdown="1">
 ## Experiencia sectorial y operativa
 
+<div class="seller-detail-copy" markdown="1">
 - Contratación pública y compras
 - Construcción, infraestructura y operaciones de campo
 - Estimación y controles financieros
 - Sistemas empresariales y flujos de trabajo
 - Operaciones ligadas a bienes raíces comerciales
 - Documentación, indicadores e informes
+</div>
+</section>
 
+<section class="seller-detail" markdown="1">
 ## Perspectiva sobre los cambios de propiedad
 
+<div class="seller-detail-copy" markdown="1">
 Su experiencia dentro de las empresas le ayuda a evaluar la dependencia del fundador, la calidad de los ingresos y la capacidad de los equipos directivos, registros y sistemas para sostener el traspaso. Los [casos de estudio operativos]({{ '/es/estudios-de-caso/' | relative_url }}) ilustran el papel de la documentación y de las responsabilidades bien definidas.
+</div>
+</section>
 
-## Trayectoria
+<section class="seller-detail" markdown="1">
+## Trayectoria profesional
+{: #trayectoria}
 
-La experiencia de David incluye servicio militar, operaciones en el sector público y trabajo en construcción y pequeñas empresas. Ha liderado iniciativas de operaciones e infraestructura con equipos distribuidos.
+<div class="seller-detail-copy" markdown="1">
+La experiencia profesional de David abarca la intermediación en la compraventa de empresas, los bienes raíces comerciales, la contratación pública, la construcción, las operaciones empresariales y el liderazgo organizacional.
+
+Es excapitán del Ejército de los Estados Unidos y empresario con experiencia en la gestión de empresas. Esa trayectoria le permite aportar una perspectiva operativa al análisis del valor empresarial, las transiciones de propiedad y las transacciones estratégicas.
 
 ### Oficina patrimonial familiar (family office)
 
-David dirigió la implementación de una plataforma de gestión inmobiliaria para una oficina patrimonial familiar con una cartera de viviendas multifamiliares valorada entre 600 y 800 millones de dólares, distribuida en tres estados del oeste de Estados Unidos y con más de 50 empleados. Coordinó a los equipos de operaciones, finanzas, arrendamiento y mantenimiento, así como a los proveedores, para modernizar los sistemas de gestión y estandarizar los flujos de trabajo. Estableció normas de documentación y definió responsabilidades para facilitar el seguimiento de los compromisos de servicio y aplicar procedimientos uniformes en toda la cartera.
+David dirigió la modernización de los sistemas de gestión inmobiliaria de una oficina patrimonial familiar con una cartera de viviendas multifamiliares valorada entre 600 y 800 millones de dólares, distribuida en tres estados del oeste de Estados Unidos y con más de 50 empleados.
 
-Estandarizó la supervisión de más de 79 proveedores, formalizó los procedimientos de mantenimiento e introdujo paneles para que la dirección pudiera consultar previsiones de costos, tiempos de respuesta y desempeño de los proveedores. Estos cambios redujeron el trabajo administrativo entre 12 y 16 horas semanales, dieron a la dirección una visión más clara de las operaciones y liberaron tiempo del personal para apoyar nuevas adquisiciones.
+Su trabajo incluyó estandarizar la supervisión de más de 79 proveedores, mejorar los flujos de trabajo e implementar sistemas de informes para la dirección. Estas medidas redujeron el trabajo administrativo entre 12 y 16 horas semanales y contribuyeron a los objetivos de adquisición de la organización.
 
 Conozca más sobre su [trayectoria profesional y sus publicaciones]({{ site.cta.founder }}) (en inglés).
+</div>
+</section>

@@ -2,5 +2,5 @@
 layout: redirect
 title: About
 permalink: /about/
-redirect_to: /founder/
+redirect_to: /about-david/
 ---

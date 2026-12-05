@@ -11,14 +11,23 @@
   {% assign seo_title = page_title | append: ' | ' | append: website_name %}
   {% assign description = 'Historical English- and Spanish-language articles and operational case studies from David Molina.' %}
 {% elsif professional_review and page.url == '/' %}
-  {% assign seo_title = site.professional_review.homepage_title %}
+  {% assign seo_title = site.professional_name | append: ' | ' | append: review_designation %}
   {% assign description = site.professional_review.homepage_description %}
+{% endif %}
+{% assign tab_title = seo_title %}
+{% if page.tab_title or page.seo_title == nil %}
+  {% assign tab_label = page.tab_title | default: page_title %}
+  {% assign tab_suffix = website_name %}
+  {% if professional_review %}
+    {% assign tab_suffix = review_designation %}
+  {% endif %}
+  {% assign tab_title = tab_label | append: ' | ' | append: tab_suffix %}
 {% endif %}
 {% assign social_image = page.image | default: site.data.professional.portrait.filename | prepend: '/assets/img/' | absolute_url %}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ seo_title | escape }}</title>
+  <title>{{ tab_title | escape }}</title>
   <meta name="description" content="{{ description | escape }}">
   <link rel="canonical" href="{{ canonical }}">
   {% if alternate_url %}
@@ -35,7 +44,7 @@
   <meta property="og:image" content="{{ social_image }}">
   {% if page.collection == 'posts' %}
     <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
-    <meta property="article:author" content="{{ '/founder/' | absolute_url }}">
+    <meta property="article:author" content="{{ '/about-david/' | absolute_url }}">
   {% endif %}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@{{ site.social.twitter }}">

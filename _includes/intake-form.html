@@ -17,7 +17,7 @@
       <div><label for="email">{{ form_text.email | escape }}</label><input id="email" name="Email" type="email" autocomplete="email" required></div>
       <div><label for="phone-number">{{ form_text.phone | escape }}</label><input id="phone-number" name="Phone Number" type="tel" autocomplete="tel"></div>
       <div><label for="company-name">{{ form_text.company | escape }}</label><input id="company-name" name="Company Name" autocomplete="organization" required></div>
-      <div><label for="company-website">{{ form_text.website | escape }}</label><input id="company-website" name="company-website" type="url" autocomplete="url" placeholder="https://example.com"></div>
+      <div><label for="company-website">{{ form_text.website | escape }}</label><input id="company-website" name="company-website" type="text" inputmode="url" autocomplete="url" placeholder="example.com"></div>
       <div><label for="city-state">{{ form_text.location | escape }}</label><input id="city-state" name="city-state"></div>
     </div>
   </fieldset>

@@ -1,16 +1,22 @@
 en:
+  hero_portrait_caption: PERSONAL GUIDANCE. A PRACTICAL PROCESS.
   hero_headline_first: Complex Businesses.
   hero_headline_second: Strategic Exits.
   hero_lead: You've spent years building your business. Preparing for its next chapter deserves the same discipline, attention and commitment.
   hero_scope: I help business owners understand what their company is worth, plan an ownership transition and connect with appropriate buyers. When a transaction calls for capital, I can discuss a potential introduction subject to applicable authorization and agreements.
   hero_seller: I'm Thinking About Selling
   hero_capital: Explore Capital Solutions
+  highlights:
+    - Business Brokerage
+    - Seller Representation
+    - Acquisition Guidance
+    - Seattle, Washington
   pathways_heading: How I Can Help
   pathways:
     - title: Business Sales & Ownership Transitions
       text: I start with what you want a sale to accomplish. I then look at valuation, timing and which buyers could carry forward the people, customer relationships and assets that matter most to you.
       link: Explore Selling Your Business
-      url: /sell/
+      url: /sell-your-business/
     - title: Capital & Growth
       text: I can discuss introductions to appropriate financing providers for acquisitions, equipment, expansion or commercial real estate, subject to applicable authorization and agreements.
       link: Explore Capital Solutions
@@ -45,7 +51,7 @@ en:
       text: Coordinate diligence, milestones, and the practical work of transferring ownership.
   process_link: See the Detailed Sale Process
   consultation_eyebrow: Let’s Talk About What’s Next
-  consultation_heading_first: A clear first step.
+  consultation_heading_first: A clear strategy.
   consultation_heading_second: A personal conversation.
   consultation_text: You don’t need every answer before we talk. Bring your questions, your priorities, and your timeline.
   consultation_cta: Book a confidential seller consultation
@@ -62,18 +68,24 @@ en:
       - question: How long will a sale take?
         answer: Timing depends on the business, buyer interest, financing, diligence, and the terms of the deal. We’ll discuss those factors and your priorities before setting expectations.
 es:
+  hero_portrait_caption: ORIENTACIÓN PERSONAL. UN PROCESO PRÁCTICO.
   hero_headline_first: Empresas complejas.
   hero_headline_second: Ventas estratégicas.
   hero_lead: Ha dedicado años a construir su empresa. Preparar su próxima etapa merece la misma disciplina, atención y compromiso.
   hero_scope: Ayudo a propietarios a entender cuánto vale su empresa, planificar el cambio de propiedad y conectar con compradores adecuados. Si una operación necesita capital, puedo conversar sobre una posible presentación a un proveedor, sujeta a las autorizaciones y los acuerdos aplicables.
   hero_seller: Estoy considerando vender
   hero_capital: Explore opciones de capital
+  highlights:
+    - Intermediación empresarial
+    - Representación de vendedores
+    - Orientación para adquisiciones
+    - Seattle, Washington
   pathways_heading: Cómo puedo ayudarle
   pathways:
     - title: Venta de empresas y cambios de propiedad
       text: Empiezo por entender qué quiere lograr con la venta. A partir de ahí, podemos evaluar el valor, el momento adecuado y qué compradores podrían dar continuidad al equipo, las relaciones con clientes y los activos que más le importan.
       link: Explore la venta de su empresa
-      url: /sell/
+      url: /sell-your-business/
     - title: Capital y crecimiento
       text: Puedo conversar sobre presentaciones a proveedores de financiamiento adecuados para adquisiciones, equipos, expansión o bienes raíces comerciales, sujetas a las autorizaciones y los acuerdos aplicables.
       link: Explore opciones de capital
@@ -108,7 +120,7 @@ es:
       text: Coordine la debida diligencia, los hitos y las tareas necesarias para transferir la propiedad.
   process_link: Vea el proceso de venta en detalle
   consultation_eyebrow: Hablemos de lo que viene
-  consultation_heading_first: Un primer paso claro.
+  consultation_heading_first: Una estrategia clara.
   consultation_heading_second: Una conversación personal.
   consultation_text: No necesita tener todas las respuestas antes de hablar. Cuénteme sus preguntas, sus prioridades y los plazos que tiene en mente.
   consultation_cta: Agende una consulta confidencial sobre la venta
