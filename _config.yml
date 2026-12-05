@@ -8,7 +8,7 @@ book_title: "The Principles of MESLO: The Art & Science of an Estimate"
 
 # Professional branding for review and, after designated broker approval, publication.
 professional_review:
-    branding_approved: false
+    branding_approved: true
     site_name: David Molina – M&A & Business Brokerage
     designation: Business Broker and M&A Advisor
     designation_es: Intermediario en la venta de empresas y asesor de fusiones y adquisiciones
@@ -25,7 +25,7 @@ professional_review:
     disclosures:
     disclosures_es:
     # Enable public seller-page copy only after designated broker approval.
-    seller_introductions_approved: false
+    seller_introductions_approved: true
     credentials_es: Intermediario en la venta de empresas | Asesor de fusiones y adquisiciones | Corredor inmobiliario del estado de Washington
 
 cta:
