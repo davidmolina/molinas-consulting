@@ -867,7 +867,8 @@ body.seller-site {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .seller-hero-portrait {
+  .seller-hero-portrait,
+  .seller-page-profile .professional-portrait {
     max-width: 15rem;
   }
 
@@ -876,18 +877,16 @@ body.seller-site {
   }
 
   .seller-page-profile .seller-page-heading {
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
-      "eyebrow eyebrow"
-      "title title"
-      "intro portrait";
+      "eyebrow"
+      "title"
+      "intro"
+      "portrait";
   }
 
   .seller-page-profile .seller-lead {
     font-size: 1rem;
-  }
-
-  .seller-page-profile .professional-portrait {
-    align-self: start;
   }
 }
 
