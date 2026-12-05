@@ -24,4 +24,6 @@ Empiece por la [valoración]({{ '/es/valoracion/' | relative_url }}) y la [prepa
 
 Al evaluar a un comprador, importan sus criterios de adquisición, capacidad financiera, experiencia operativa y capacidad de cerrar. Consulte un [proceso de venta ilustrativo]({{ '/es/proceso/' | relative_url }}) o explore las [opciones de sucesión]({{ '/es/sucesion/' | relative_url }}).
 
+Consulte los [recursos para vendedores]({{ '/es/recursos/' | relative_url }}) sobre valoración, preparación para la venta y riesgos de la operación.
+
 {% include seller-actions.html %}

@@ -1,0 +1,15 @@
+{% if page.lang == 'es' %}
+  <h2>Experiencia de campo</h2>
+{% else %}
+  <h2>Field Experience</h2>
+{% endif %}
+<div class="seller-bio">
+  <figure>
+    <img src="{{ '/assets/img/founder-david-molina-cat-mini.jpeg' | relative_url }}" alt="{% if page.lang == 'es' %}David Molina en obra con una miniexcavadora CAT{% else %}David Molina onsite with a CAT mini excavator{% endif %}" loading="lazy">
+    <figcaption>{% if page.lang == 'es' %}Operaciones en campo, donde a diario se toman decisiones sobre producción, logística y márgenes.{% else %}Field operations at scale, where production, logistics and margin are decided daily.{% endif %}</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/founder-david-molina-field.jpeg' | relative_url }}" alt="{% if page.lang == 'es' %}David Molina en campo junto al vehículo de un equipo contratista{% else %}David Molina onsite beside a contractor team vehicle{% endif %}" loading="lazy">
+    <figcaption>{% if page.lang == 'es' %}Visitas con equipos de obra para revisar la ejecución, la producción y el control de costos.{% else %}Field visits with contractor teams to review execution, production and cost control.{% endif %}</figcaption>
+  </figure>
+</div>

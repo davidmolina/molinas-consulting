@@ -3,6 +3,8 @@
 {% assign website_name = site.title %}
 {% assign language = page.lang | default: 'en' %}
 {% assign ui = site.data.site_text[language] %}
+{% assign professional_descriptor = site.descriptor %}
+{% if language == 'es' %}{% assign professional_descriptor = site.descriptor_es %}{% endif %}
 {% assign translated_paths = site.data.localized_paths %}
 {% assign alternate_url = nil %}
 {% assign local_paths = nil %}
@@ -19,13 +21,24 @@
     {% endif %}
   {% endfor %}
   {% assign language_switch_url = alternate_url | default: '/' %}
+  {% if alternate_url == nil and page.collection == 'posts' %}
+    {% assign language_switch_url = '/articles/' %}
+  {% endif %}
 {% else %}
   {% assign alternate_url = translated_paths[page.url] %}
   {% assign language_switch_url = alternate_url | default: '/es/' %}
+  {% if alternate_url == nil %}
+    {% if page.collection == 'posts' or paginator.page > 1 %}
+      {% assign language_switch_url = translated_paths['/articles/'] %}
+    {% endif %}
+  {% endif %}
 {% endif %}
 {% if jekyll.environment == 'professional_review' %}
   {% assign professional_review = true %}
   {% assign website_name = site.professional_review.site_name %}
+  {% assign brokerage_display_name = site.professional_review.licensed_brokerage_name | default: site.professional_review.brokerage_name %}
+  {% assign review_designation = site.professional_review.designation %}
+  {% if language == 'es' %}{% assign review_designation = site.professional_review.designation_es %}{% endif %}
 {% endif %}
 <html lang="{{ language }}">
   {% include head.html %}

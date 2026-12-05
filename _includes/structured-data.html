@@ -17,12 +17,12 @@
       "@id": {{ person_id | jsonify }},
       "name": {{ site.professional_name | jsonify }},
       "url": {{ '/founder/' | absolute_url | jsonify }},
-      "image": {{ '/assets/img/founder-david-molina-cat-mini.jpeg' | absolute_url | jsonify }},
+      "image": {{ site.data.professional.portrait.filename | prepend: '/assets/img/' | absolute_url | jsonify }},
       "sameAs": [{{ site.cta.founder | jsonify }}]{% if professional_review %},
       "jobTitle": {{ site.professional_review.designation | jsonify }},
       "affiliation": {
         "@type": "Organization",
-        "name": {{ site.professional_review.brokerage_name | jsonify }},
+        "name": {{ brokerage_display_name | jsonify }},
         "url": {{ site.professional_review.brokerage_url | jsonify }}
       }{% endif %}
     },

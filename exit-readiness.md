@@ -9,7 +9,8 @@ description: Prepare financial, management, customer, asset and operating record
 lead: Exit readiness means assembling the evidence a qualified buyer will need and addressing gaps while you still control the timeline.
 ---
 
-## Human — Management & People
+## Humans — Management & People
+{: #human--management--people}
 
 Identify who makes daily decisions, holds key credentials and maintains critical relationships. Document management responsibilities and succession plans. Show how the business could operate during an ownership handoff and what support the founder might still provide.
 

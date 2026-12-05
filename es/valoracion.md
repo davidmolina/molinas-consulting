@@ -16,6 +16,8 @@ El historial financiero sirve de punto de partida. Las ganancias normalizadas ay
 
 ## Operaciones y necesidades de capital
 
+El balance puede dejar fuera parte de lo que valora un comprador, como el conocimiento acumulado, las relaciones con clientes y la propiedad intelectual que sostiene el trabajo. Documente dónde reside ese valor y qué podría transferirse.
+
 Los compradores pueden considerar la capacidad directiva, la dependencia del dueño, el capital de trabajo, el estado de los equipos y las futuras inversiones. La propiedad inmobiliaria, los alquileres y el costo de ocupación pueden influir en las ganancias y en los activos incluidos. Considere [evaluar por separado el inmueble y la empresa operativa]({{ '/es/bienes-raices/' | relative_url }}).
 
 ## Crecimiento y riesgo

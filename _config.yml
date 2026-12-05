@@ -16,11 +16,16 @@ professional_review:
     credentials: Business Broker | M&A Advisor | Washington Real Estate Broker
     brokerage_name: Iconic
     brokerage_url: https://iconic.co/
-    affiliation: Affiliated with Iconic.
-    focus: Focused on sell-side representation, complex privately held businesses, founder succession and commercial real estate transactions.
+    licensed_brokerage_name: "Iconic Business Technologies, Inc."
+    location: "Seattle, WA"
+    license_identification: "WA #23024617"
+    telephone: "(253) 319-1101"
+    telephone_href: "+12533191101"
+    email: david.molina@iconic.co
+    # Fill in only after designated broker approval.
+    disclosures:
+    disclosures_es:
     credentials_es: Intermediario en la venta de empresas | Asesor de fusiones y adquisiciones | Corredor inmobiliario del estado de Washington
-    affiliation_es: Afiliado a Iconic.
-    focus_es: Especializado en representar a vendedores de empresas privadas complejas, en la sucesión de fundadores y en operaciones de bienes raíces comerciales.
 
 cta:
     seller: https://app.iconic.co/signup/seller?ref=david.molina
@@ -55,16 +60,12 @@ exclude:
   - hogar-redirect.md
 
 navigation:
-    - title: Sell Your Business
-      url: /sell/
-    - title: Industries
-      url: /industries/
-    - title: Real Estate
-      url: /real-estate/
-    - title: Insights
-      url: /insights/
-    - title: About
-      url: /founder/
+    - /
+    - /sell/
+    - /capital/
+    - /real-estate/
+    - /founder/
+    - /contact/
 
 social:
     github: davidmolina

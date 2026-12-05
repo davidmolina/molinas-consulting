@@ -14,7 +14,7 @@
   {% assign seo_title = site.professional_review.homepage_title %}
   {% assign description = site.professional_review.homepage_description %}
 {% endif %}
-{% assign social_image = page.image | default: 'founder-david-molina-cat-mini.jpeg' | prepend: '/assets/img/' | absolute_url %}
+{% assign social_image = page.image | default: site.data.professional.portrait.filename | prepend: '/assets/img/' | absolute_url %}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -43,10 +43,10 @@
   <meta name="twitter:description" content="{{ description | escape }}">
   <meta name="twitter:image" content="{{ social_image }}">
 
-  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon-m.svg' | relative_url }}">
-  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | relative_url }}">
-  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon-32x32.png' | relative_url }}">
-  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/img/favicon-16x16.png' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon-m.svg' | relative_url }}?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | relative_url }}?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon-32x32.png' | relative_url }}?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/img/favicon-16x16.png' | relative_url }}?v=2">
   <link rel="alternate" type="application/rss+xml" title="{{ website_name | escape }}" href="{{ '/feed.xml' | absolute_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 

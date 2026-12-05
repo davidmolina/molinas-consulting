@@ -12,6 +12,8 @@ lead: El precio de compra es solo el comienzo.
 
 Los compradores evalúan qué puede sostener la empresa tras el traspaso. Identifique qué puede afectar la continuidad, qué registros explican el riesgo y qué temas requieren una revisión especializada.
 
+Si un problema importante se detecta tarde, puede afectar la valoración o las condiciones, prolongar la negociación o impedir el cierre. Identificarlo temprano le da tiempo para documentar los hechos y prepararse para las preguntas del comprador.
+
 ## Contratos, elegibilidad e ingresos
 
 - **Transferencia y novación de contratos públicos.** Haga un inventario de contratos principales y subcontratos e identifique avisos, aprobaciones y posibles novaciones. Consulte el [marco federal de novación](https://www.acquisition.gov/far/42.1204) con sus asesores.

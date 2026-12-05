@@ -16,3 +16,5 @@ lead: Proyectos históricos que ilustran cómo las finanzas, las operaciones y l
 {% include article-list.html posts=archive exclude=featured %}
 
 <p>Explore los <a href="{{ '/es/resultados/' | relative_url }}">resultados documentados</a> o el <a href="{{ '/es/articulos/' | relative_url }}">archivo de artículos en español</a>.</p>
+
+{% include field-experience.html %}

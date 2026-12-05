@@ -2,7 +2,6 @@
 layout: seller
 title: Operational Case Studies
 permalink: /case-studies/
-lang_alt_url: /es/estudios-de-caso/
 description: Historical operational engagements in dispatch, estimating, reporting, documentation and management continuity.
 lead: Historical engagements demonstrating the operational, financial and organizational considerations that influence business performance, enterprise value and eventual transaction readiness.
 ---
@@ -16,3 +15,5 @@ lead: Historical engagements demonstrating the operational, financial and organi
 {% include article-list.html posts=archive exclude=featured %}
 
 <p><a href="{{ '/results/' | relative_url }}">Explore documented outcomes</a> or browse the <a href="{{ '/articles/' | relative_url }}">complete article archive</a>.</p>
+
+{% include field-experience.html %}

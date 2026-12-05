@@ -23,4 +23,6 @@ Start with [valuation considerations]({{ '/valuation/' | relative_url }}) and [e
 
 As a process advances, qualification may consider a buyer's acquisition criteria, financial capacity, relevant operating experience and ability to complete the proposed transaction. Learn how that fits into an [illustrative sale process]({{ '/process/' | relative_url }}) or explore [succession options]({{ '/succession/' | relative_url }}).
 
+Find more on valuation, exit readiness and transaction risks in the [seller resources]({{ '/insights/' | relative_url }}).
+
 {% include seller-actions.html %}

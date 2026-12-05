@@ -1,5 +1,6 @@
 /: /es/
 /sell/: /es/vender/
+/capital/: /es/capital/
 /valuation/: /es/valoracion/
 /exit-readiness/: /es/preparacion/
 /succession/: /es/sucesion/
@@ -15,6 +16,7 @@
 /founder/: /es/fundador/
 /contact/: /es/contacto/
 /contact/thanks/: /es/contacto/gracias/
+/privacy-policy/: /es/politica-de-privacidad/
 /buyers/: /es/compradores/
 /buyers/thanks/: /es/compradores/gracias/
 /case-studies/: /es/estudios-de-caso/

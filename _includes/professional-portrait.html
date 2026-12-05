@@ -1,0 +1,2 @@
+{% assign portrait = site.data.professional.portrait %}
+<img class="professional-portrait" src="{{ portrait.filename | prepend: '/assets/img/' | relative_url }}" width="{{ portrait.width }}" height="{{ portrait.height }}" alt="{{ site.professional_name | escape }}">

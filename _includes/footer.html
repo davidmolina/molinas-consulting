@@ -1,63 +1,35 @@
-{% assign founder_url = local_paths['/founder/'] | default: '/founder/' %}
-{% assign contact_url = local_paths['/contact/'] | default: '/contact/' %}
 {% assign review_copy = site.professional_review %}
-<footer class="seller-footer">
+<footer class="seller-footer" id="footer">
   <div class="seller-shell">
-    <div class="seller-footer-grid">
-      <div class="seller-footer-brand">
-        <a href="{{ founder_url | relative_url }}">{{ site.professional_name | escape }}</a>
-        {% if professional_review %}
-          {% if language == 'es' %}
-            <p>{{ review_copy.credentials_es | escape }}</p>
-            <p>{{ review_copy.affiliation_es | escape }}</p>
-            <p>{{ review_copy.focus_es | escape }}</p>
-          {% else %}
-            <p>{{ review_copy.credentials | escape }}</p>
-            <p>{{ review_copy.affiliation | escape }}</p>
-            <p>{{ review_copy.focus | escape }}</p>
-          {% endif %}
-        {% else %}
-          <p>{% if language == 'es' %}{{ site.descriptor_es | escape }}{% else %}{{ site.descriptor | escape }}{% endif %}</p>
-          <p>{{ ui.focus | escape }}</p>
+    <div class="seller-footer-identity">
+      <p>
+        <a href="{{ local_paths['/founder/'] | default: '/founder/' | relative_url }}">{{ site.professional_name | escape }}</a>
+        · {{ review_designation | default: professional_descriptor | escape }}
+      </p>
+      {% if professional_review %}
+        <p>{{ brokerage_display_name | escape }} · {{ review_copy.location | escape }}</p>
+        {% if review_copy.license_identification %}<p>{{ review_copy.license_identification | escape }}</p>{% endif %}
+        {% if language == 'es' and review_copy.disclosures_es %}
+          <p>{{ review_copy.disclosures_es | escape }}</p>
+        {% elsif review_copy.disclosures %}
+          <p lang="en">{{ review_copy.disclosures | escape }}</p>
         {% endif %}
-      </div>
-      <nav aria-label="{{ ui.owners | escape }}">
-        <h2>{{ ui.owners | escape }}</h2>
-        <ul>
-          {% assign owner_routes = '/sell/|/valuation/|/exit-readiness/|/succession/|/process/' | split: '|' %}
-          {% for route in owner_routes %}
-            <li><a href="{{ local_paths[route] | default: route | relative_url }}">{{ ui.routes[route] | escape }}</a></li>
-          {% endfor %}
-        </ul>
-      </nav>
-      <nav aria-label="{{ ui.specializations | escape }}">
-        <h2>{{ ui.specializations | escape }}</h2>
-        <ul>
-          {% for industry in site.data.industries %}
-            <li><a href="{{ local_paths[industry.url] | default: industry.url | relative_url }}">{% if language == 'es' %}{{ industry.name_es | escape }}{% else %}{{ industry.name | escape }}{% endif %}</a></li>
-          {% endfor %}
-          <li><a href="{{ local_paths['/real-estate/'] | default: '/real-estate/' | relative_url }}">{{ ui.commercial_real_estate | escape }}</a></li>
-        </ul>
-      </nav>
-      <nav aria-label="{{ ui.resources | escape }}">
-        <h2>{{ ui.resources | escape }}</h2>
-        <ul>
-          {% assign resource_routes = '/insights/|/case-studies/|/results/' | split: '|' %}
-          {% for route in resource_routes %}
-            <li><a href="{{ local_paths[route] | default: route | relative_url }}">{{ ui.routes[route] | escape }}</a></li>
-          {% endfor %}
-          <li><a href="{{ founder_url | relative_url }}">{{ ui.bio | escape }}</a></li>
-          <li><a href="{{ contact_url | relative_url }}">{{ ui.routes['/contact/'] | escape }}</a></li>
-        </ul>
-      </nav>
-      <nav aria-label="{{ ui.buyers | escape }}">
-        <h2>{{ ui.buyers | escape }}</h2>
-        <ul><li><a href="{{ local_paths['/buyers/'] | default: '/buyers/' | relative_url }}">{{ ui.routes['/buyers/'] | escape }}</a></li></ul>
-      </nav>
+      {% endif %}
     </div>
-    <div class="seller-footer-bottom">
-      <p>© {{ 'now' | date: '%Y' }} molinas.consulting. {{ ui.rights | escape }}</p>
-      <a href="{{ contact_url | relative_url }}#privacy">{{ ui.privacy | escape }}</a>
+    <div class="seller-footer-links">
+      {% if professional_review %}
+        {% if review_copy.telephone_href or review_copy.email %}
+          <address class="seller-footer-contact">
+            {% if review_copy.telephone_href %}
+              <p><a href="tel:{{ review_copy.telephone_href | escape }}">{{ review_copy.telephone | default: review_copy.telephone_href | escape }}</a></p>
+            {% endif %}
+            {% if review_copy.email %}
+              <p><a href="mailto:{{ review_copy.email | escape }}">{{ review_copy.email | escape }}</a></p>
+            {% endif %}
+          </address>
+        {% endif %}
+      {% endif %}
+      <p><a href="{{ local_paths['/privacy-policy/'] | default: '/privacy-policy/' | relative_url }}">{{ ui.privacy | escape }}</a></p>
     </div>
   </div>
 </footer>

@@ -3,7 +3,6 @@ layout: seller
 title: Documented Outcomes
 h1: Operational Experience & Documented Outcomes
 permalink: /results/
-lang_alt_url: /es/resultados/
 description: Historical operational advisory outcomes in estimating, dispatch, workflow improvements and organizational maturity.
 lead: The following examples reflect historical operational advisory engagements involving estimating, business systems, workflow improvements and organizational maturity.
 ---

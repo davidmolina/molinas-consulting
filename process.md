@@ -9,16 +9,27 @@ description: Follow an illustrative sell-side process from confidential qualific
 lead: A sale progresses through defined decisions about what gets shared, who sees it and when to move forward.
 ---
 
-1. **Confidential introductory conversation.** Discuss the business and your reasons for considering a transition.
-2. **Ownership objectives and preliminary qualification.** Identify ownership, timing, expectations and the likely scope of a transaction.
-3. **Enterprise value and transaction readiness.** Review available information, earnings and diligence priorities.
-4. **Formal sell-side engagement.** Confirm scope, roles and applicable brokerage requirements before formal work begins.
-5. **Preparation of approved marketing materials.** Review any business description and determine how to protect sensitive information.
-6. **Qualified buyer outreach.** Identify prospective buyers whose criteria fit the business and the owner's objectives.
-7. **Buyer qualification and confidentiality agreements.** Evaluate fit and agree on confidentiality before sharing sensitive information.
-8. **Offers and letters of intent.** Compare proposed price, structure, contingencies and the owner's continuing role.
-9. **Due diligence.** Coordinate review of financial, operational and legal matters with the parties and their advisors.
-10. **Negotiation, closing and ownership transition.** Resolve remaining terms and approvals, then put the agreed handoff into effect if the transaction closes.
+## 01 / Value
+
+- **Confidential introductory conversation.** Discuss the business and your reasons for considering a transition.
+- **Ownership objectives and preliminary qualification.** Identify ownership, timing, expectations and the likely scope of a transaction.
+- **Enterprise value and transaction readiness.** Review available information, earnings and diligence priorities. See the [four signals of exit readiness]({{ '/exit-readiness/' | relative_url }}).
+
+## 02 / Market
+
+- **Formal sell-side engagement.** Confirm scope, roles and applicable brokerage requirements before formal work begins.
+- **Preparation of approved marketing materials.** Review any business description and determine how to protect sensitive information.
+- **Qualified buyer outreach.** Identify prospective buyers whose criteria fit the business and the owner's objectives.
+- **Buyer qualification and confidentiality agreements.** Evaluate fit and agree on confidentiality before sharing sensitive information.
+
+## 03 / Negotiate
+
+- **Offers and letters of intent.** Compare proposed price, structure, contingencies and the owner's continuing role. Work through proposed terms with the parties and their advisors.
+
+## 04 / Close
+
+- **Due diligence.** Coordinate review of financial, operational and legal matters with the parties and their advisors.
+- **Closing and ownership transition.** Resolve remaining terms and approvals, then put the agreed handoff into effect if the transaction closes.
 
 The sequence and scope depend on the business, the proposed transaction and applicable brokerage requirements.
 

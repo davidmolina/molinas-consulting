@@ -11,6 +11,8 @@ lead: The purchase price is only the beginning.
 
 Sophisticated buyers evaluate what the business can deliver under new ownership. Start by identifying what could affect continuity, what records explain the exposure and which questions need specialist review.
 
+Material issues discovered late can change the valuation or terms, prolong negotiations or prevent closing. Raising them early gives owners time to document the facts and prepare for buyer questions.
+
 ## Contracts, eligibility and revenue
 
 - **Government contract transferability and novation.** Inventory prime contracts and subcontracts and flag notices, approvals and possible novation early. The contracting documents and proposed transaction structure matter. Review the [federal novation framework](https://www.acquisition.gov/far/42.1204) and bring contract-specific questions to your advisors.

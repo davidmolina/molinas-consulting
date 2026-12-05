@@ -1,150 +1,126 @@
 en:
-  hero_headline_first: "Complex Businesses."
-  hero_headline_second: "Strategic Exits."
-  hero_lead: "You've spent years building your business. Preparing for its next chapter deserves the same discipline, attention and commitment."
-  hero_clients: "I work with founders, owner-operators and privately held business owners seeking to sell their enterprises, realize the value they have built and transition to their next chapter."
-  hero_approach: "My approach is grounded in operational experience, enterprise value and an understanding of the complexities that influence business transactions."
-  hero_market: "Focused on lower-middle-market businesses, particularly enterprises generating $1 million to $5 million in annual EBITDA."
-  life_work_heading: "Your Life's Work Deserves More Than a Listing"
-  life_work_decision: "Selling a business is one of the most consequential financial decisions an entrepreneur will make."
-  life_work_assets: "Years of sacrifice, accumulated knowledge, customer relationships, intellectual property, equipment and real estate represent more than what appears on a balance sheet."
-  life_work_value: "Understanding, articulating and communicating that value to qualified buyers is fundamental to a successful ownership transition."
-  next_chapter_heading: "From Founder to the Next Chapter"
-  next_chapter_lead: "Whether you are considering retirement, family succession, a strategic exit or pursuing your next venture, preparing your business for a transition begins well before going to market. I approach that process with discretion, clarity and an appreciation for the complexities of business ownership."
-  retirement_heading: "Retirement"
-  retirement_text: "Prepare for the transition from active business ownership to the next chapter of your life."
-  succession_heading: "Family Succession"
-  succession_text: "Evaluate ownership transition options while preserving the enterprise and its legacy."
-  exit_heading: "Strategic Exit"
-  exit_text: "Position the business for a potential acquisition by a qualified strategic or financial buyer."
-  independence_heading: "Founder Independence"
-  independence_text: "Understand how owner dependence, management depth and operational maturity influence enterprise value."
-  explore_selling: "Explore Selling Your Business"
-  industries_heading: "Specialized Businesses. Sophisticated Buyers."
-  industries_assets: "Some enterprises require more than a traditional brokerage approach. Government contracts, regulatory obligations, specialized equipment, commercial real estate, intellectual property and key personnel can materially influence the value and transferability of a business."
-  industries_focus: "I focus on industries where the details of how a business operates can shape what a buyer can take forward."
-  industries_buyers: "Potential buyers may include family offices, private equity firms, independent sponsors, strategic acquirers and qualified individual buyers, depending on the characteristics of the enterprise."
-  qualification_heading: "Businesses of Interest"
-  qualification_lead: "I focus on established, privately held businesses whose value can carry forward under new ownership. I also consider businesses above and below my target EBITDA range."
-  qualification_contact: "Discuss Your Business Confidentially"
-  qualification_history: "An established operating history"
-  qualification_revenue: "Recurring revenue or meaningful contract backlog"
-  qualification_people: "Experienced management and skilled personnel"
-  qualification_assets: "Specialized equipment, intellectual property or commercial real estate"
-  qualification_owner: "A founder considering retirement, succession or a strategic exit"
-  signals_heading: "Four Signals That Influence Enterprise Value"
-  signals_lead: "A business is easier to understand and evaluate when its people, revenue, operating structure and market presence are clearly documented."
-  human: "Human"
-  management: "Management & People"
-  management_text: "Who runs the business? Where does institutional knowledge reside? How dependent is the enterprise on its founder?"
-  sales: "Sales"
-  revenue: "Revenue Quality"
-  revenue_text: "Where does revenue originate? How repeatable is demand? How concentrated are customer relationships and contracts?"
-  structure: "Structure"
-  maturity: "Operational Maturity"
-  maturity_text: "Are financial records, pricing, reporting, internal controls, workflows and responsibilities sufficiently documented and transferable?"
-  footprint: "Social Footprint"
-  credibility: "Market Credibility"
-  credibility_text: "Can customers, lenders, advisors and prospective buyers independently verify the company's reputation, market presence and operating history?"
-  explore_readiness: "Explore Exit Readiness"
-  diligence_heading: "Reduce Uncertainty Before Due Diligence"
-  diligence_risk: "Material issues discovered late in a transaction can lead to revised valuations, unfavorable deal terms, extended negotiations or a failed closing."
-  diligence_preparation: "Understanding these considerations before going to market helps business owners communicate the value of their enterprises and prepare for informed discussions with prospective buyers."
-  explore_complex: "Explore Complex Transactions"
-  diligence_owner: "Owner dependence"
-  diligence_customers: "Customer concentration"
-  diligence_revenue: "Revenue sustainability"
-  diligence_government: "Government contract transferability"
-  diligence_regulations: "Regulatory and certification requirements"
-  diligence_capital: "Working capital"
-  diligence_investments: "Deferred capital expenditures"
-  diligence_environment: "Environmental exposure"
-  diligence_real_estate: "Commercial real estate obligations"
-  diligence_continuity: "Management continuity"
-  operations_heading: "An Operator's Perspective on Enterprise Value"
-  operations_lead: "My background in estimating, job costing and business systems shapes how I evaluate a company. These projects show how operating records and clearer handoffs can make margins easier to explain and reduce dependence on the owner."
-  operations_historical: "Historical Operational Advisory Engagements"
-  explore_experience: "Explore My Experience"
-  founder_heading: "Experience Beyond the Balance Sheet"
-  founder_photo: "David Molina in the field beside a CAT mini excavator"
-  founder_intro: "is an entrepreneur, former U.S. Army Captain and author of"
-  founder_experience: "His experience spans government contracting, construction operations, procurement, estimating, business systems and organizational leadership."
-  founder_perspective: "Having worked directly with business owners and operating teams, David considers the people, systems, relationships, assets and institutional knowledge that sustain an enterprise and influence what a buyer can carry forward."
-  about_founder: "About David Molina"
-  protect_heading: "Protect What You've Built."
-  protect_text: "Whether you are ready to sell or beginning to consider your options, the first step is a confidential conversation about your business, ownership objectives and potential timeline."
+  hero_headline_first: Complex Businesses.
+  hero_headline_second: Strategic Exits.
+  hero_lead: You've spent years building your business. Preparing for its next chapter deserves the same discipline, attention and commitment.
+  hero_scope: I help business owners understand what their company is worth, plan an ownership transition and connect with appropriate buyers. When a transaction calls for capital, I can discuss a potential introduction subject to applicable authorization and agreements.
+  hero_seller: I'm Thinking About Selling
+  hero_capital: Explore Capital Solutions
+  pathways_heading: How I Can Help
+  pathways:
+    - title: Business Sales & Ownership Transitions
+      text: I start with what you want a sale to accomplish. I then look at valuation, timing and which buyers could carry forward the people, customer relationships and assets that matter most to you.
+      link: Explore Selling Your Business
+      url: /sell/
+    - title: Capital & Growth
+      text: I can discuss introductions to appropriate financing providers for acquisitions, equipment, expansion or commercial real estate, subject to applicable authorization and agreements.
+      link: Explore Capital Solutions
+      url: /capital/
+    - title: Commercial Real Estate
+      text: When a business depends on a property it owns or leases, I help owners consider how the operating company and property fit into a sale or acquisition. That includes whether the property should transfer with the business, stay with the owner or be evaluated separately.
+      link: Explore Commercial Real Estate
+      url: /real-estate/
+  founder_heading: I'm David Molina.
+  founder_intro: I'm an entrepreneur, former U.S. Army Captain and author of
+  founder_perspective: My experience spans government contracting, construction, procurement, business operations and organizational leadership. I look beyond the financial statements at the people, systems, relationships and assets the next owner will depend on. The same earnings can look different to a buyer depending on when cash comes in and who keeps the work moving.
+  about_founder: More About My Experience
+  industries_heading: Businesses of Interest
+  industries_lead: I focus on established, privately held businesses with $1 million to $5 million in annual EBITDA. I also consider opportunities outside that range when the business, the owner's goals and the timing make sense.
+  industries_fit: Recurring revenue, a solid contract backlog, experienced managers and specialized assets can all be reasons to start a conversation. In government contracting and construction, I pay particular attention to who holds key contracts, what may require consent and how work continues after a sale.
+  industries_link: Explore All Industries
+  process_eyebrow: The Four-Phase Process
+  process_heading_first: Good preparation.
+  process_heading_second: Consistent follow-through.
+  steps:
+    - phase: Value
+      title: Know where you stand.
+      text: Look at the financials, the operations, and what makes your business valuable.
+    - phase: Market
+      title: Tell the right story.
+      text: Prepare the opportunity and pursue buyers whose interests fit the business.
+    - phase: Negotiate
+      title: Work through the details.
+      text: Evaluate terms, keep conversations moving, and focus on the outcome that matters to you.
+    - phase: Close
+      title: See it through.
+      text: Coordinate diligence, milestones, and the practical work of transferring ownership.
+  process_link: See the Detailed Sale Process
+  consultation_eyebrow: Let’s Talk About What’s Next
+  consultation_heading_first: A clear first step.
+  consultation_heading_second: A personal conversation.
+  consultation_text: You don’t need every answer before we talk. Bring your questions, your priorities, and your timeline.
+  consultation_cta: Book a confidential seller consultation
+  consultation_contact: Contact David
+  faq:
+    eyebrow: Questions Before You Begin
+    heading_first: A little clarity.
+    heading_second: Before the first step.
+    items:
+      - question: Do I need to be ready to sell?
+        answer: No. An early conversation can help you think through your timing, what you want from a sale, and what preparation may be useful.
+      - question: What should I bring to the first call?
+        answer: Start with an overview of the business, your role, and your goals. We can discuss which financial and operational records would help with a more detailed evaluation.
+      - question: How long will a sale take?
+        answer: Timing depends on the business, buyer interest, financing, diligence, and the terms of the deal. We’ll discuss those factors and your priorities before setting expectations.
 es:
-  hero_headline_first: "Empresas complejas."
-  hero_headline_second: "Ventas estratégicas."
-  hero_lead: "Ha dedicado años a construir su empresa. Preparar su próxima etapa merece la misma disciplina, atención y compromiso."
-  hero_clients: "Trabajo con fundadores y propietarios de empresas privadas que buscan vender su negocio, realizar el valor que han creado y dar el siguiente paso."
-  hero_approach: "Mi enfoque parte de la experiencia operativa, el valor empresarial y el conocimiento de los factores que complican una compraventa."
-  hero_market: "Enfoque en empresas del segmento medio-bajo, especialmente las que generan entre 1 y 5 millones de dólares de EBITDA anual."
-  life_work_heading: "El trabajo de toda una vida merece más que un anuncio"
-  life_work_decision: "Vender una empresa es una de las decisiones financieras más importantes en la vida de un empresario."
-  life_work_assets: "Los años de esfuerzo, el conocimiento acumulado, las relaciones con clientes, la propiedad intelectual, los equipos y los inmuebles representan más de lo que refleja un balance."
-  life_work_value: "Entender ese valor y comunicarlo con claridad a compradores calificados es fundamental para una transición de propiedad exitosa."
-  next_chapter_heading: "Del fundador a la próxima etapa"
-  next_chapter_lead: "Ya sea que esté considerando jubilarse, dejar la empresa en manos de su familia, buscar una salida estratégica o emprender de nuevo, la preparación comienza mucho antes de salir al mercado. Abordo ese proceso con discreción, claridad y respeto por lo que implica ser dueño de una empresa."
-  retirement_heading: "Jubilación"
-  retirement_text: "Prepárese para pasar de la gestión activa de su empresa a la próxima etapa de su vida."
-  succession_heading: "Sucesión familiar"
-  succession_text: "Evalúe las opciones de traspaso de propiedad mientras preserva la empresa y su legado."
-  exit_heading: "Salida estratégica"
-  exit_text: "Prepare la empresa para una posible adquisición por un comprador estratégico o financiero calificado."
-  independence_heading: "Autonomía de la empresa"
-  independence_text: "Entienda cómo la dependencia del propietario, la capacidad del equipo directivo y la madurez operativa influyen en el valor empresarial."
-  explore_selling: "Explore la venta de su empresa"
-  industries_heading: "Empresas especializadas. Compradores experimentados."
-  industries_assets: "Algunas empresas requieren un enfoque que va más allá de la intermediación tradicional. Los contratos públicos, las obligaciones regulatorias, los equipos especializados, los inmuebles comerciales, la propiedad intelectual y el personal clave pueden influir de manera significativa en el valor y la transferibilidad de un negocio."
-  industries_focus: "Me concentro en sectores donde la forma de operar de la empresa determina qué puede mantener el comprador después de la adquisición."
-  industries_buyers: "Según las características de la empresa, los compradores potenciales pueden incluir oficinas patrimoniales familiares, fondos de capital privado, patrocinadores independientes, compradores estratégicos y particulares calificados."
-  qualification_heading: "Empresas de interés"
-  qualification_lead: "Me concentro en empresas privadas consolidadas cuyo valor pueda mantenerse bajo una nueva propiedad. También considero empresas por encima y por debajo de mi rango objetivo de EBITDA."
-  qualification_contact: "Hablemos de su empresa en confianza"
-  qualification_history: "Una trayectoria operativa consolidada"
-  qualification_revenue: "Ingresos recurrentes o una cartera significativa de contratos pendientes de ejecución"
-  qualification_people: "Un equipo directivo con experiencia y personal especializado"
-  qualification_assets: "Equipos especializados, propiedad intelectual o bienes raíces comerciales"
-  qualification_owner: "Un fundador que considera jubilarse, planificar la sucesión o buscar una salida estratégica"
-  signals_heading: "Cuatro señales que influyen en el valor empresarial"
-  signals_lead: "Es más fácil entender y evaluar una empresa cuando su equipo, ingresos, estructura operativa y presencia en el mercado están bien documentados."
-  human: "Personas"
-  management: "Dirección y equipo"
-  management_text: "¿Quién dirige el negocio? ¿Quién posee el conocimiento institucional? ¿Cuánto depende la empresa de su fundador?"
-  sales: "Ventas"
-  revenue: "Calidad de los ingresos"
-  revenue_text: "¿De dónde provienen los ingresos? ¿Con qué regularidad se repite la demanda? ¿Qué grado de concentración existe en clientes y contratos?"
-  structure: "Estructura"
-  maturity: "Madurez operativa"
-  maturity_text: "¿Están suficientemente documentados los registros financieros, precios, informes, controles internos, procesos y responsabilidades? ¿Se pueden transferir?"
-  footprint: "Presencia"
-  credibility: "Credibilidad en el mercado"
-  credibility_text: "¿Pueden clientes, prestamistas, asesores y compradores potenciales verificar por su cuenta la reputación, la presencia en el mercado y la trayectoria de la empresa?"
-  explore_readiness: "Explore la preparación para vender"
-  diligence_heading: "Reduzca la incertidumbre antes de la debida diligencia"
-  diligence_risk: "Detectar problemas importantes en una etapa avanzada puede dar lugar a ajustes de valoración, condiciones desfavorables, negociaciones prolongadas o una operación que no llegue a cerrarse."
-  diligence_preparation: "Entender estos aspectos antes de salir al mercado ayuda a explicar el valor de la empresa y a prepararse para conversar con compradores potenciales."
-  explore_complex: "Explore las operaciones complejas"
-  diligence_owner: "Dependencia del propietario"
-  diligence_customers: "Concentración de clientes"
-  diligence_revenue: "Sostenibilidad de los ingresos"
-  diligence_government: "Transferibilidad de contratos públicos"
-  diligence_regulations: "Requisitos regulatorios y de certificación"
-  diligence_capital: "Capital de trabajo"
-  diligence_investments: "Inversiones de capital aplazadas"
-  diligence_environment: "Riesgos ambientales"
-  diligence_real_estate: "Obligaciones ligadas a inmuebles comerciales"
-  diligence_continuity: "Continuidad directiva"
-  operations_heading: "El valor empresarial desde la experiencia operativa"
-  operations_lead: "Mi trayectoria en estimación, costos por proyecto y sistemas empresariales orienta mi evaluación de una empresa. Estos casos muestran cómo los registros operativos y un traspaso claro de responsabilidades permiten explicar mejor los márgenes y reducir la dependencia del propietario."
-  operations_historical: "Proyectos históricos de asesoría operativa"
-  explore_experience: "Explore mi experiencia"
-  founder_heading: "Experiencia más allá del balance"
-  founder_photo: "David Molina en obra junto a una miniexcavadora CAT"
-  founder_intro: "es empresario, excapitán del Ejército de los Estados Unidos y autor de"
-  founder_experience: "Su experiencia abarca contratación pública, operaciones de construcción, compras, estimación, sistemas empresariales y liderazgo organizacional."
-  founder_perspective: "Tras trabajar directamente con propietarios y equipos operativos, David considera las personas, los sistemas, las relaciones, los activos y el conocimiento que sostienen la empresa y que el comprador podrá aprovechar."
-  about_founder: "Sobre David Molina"
-  protect_heading: "Proteja lo que ha construido."
-  protect_text: "Si ya está listo para vender o apenas empieza a considerar sus opciones, el primer paso es una conversación confidencial sobre su empresa, sus objetivos y los plazos que contempla."
+  hero_headline_first: Empresas complejas.
+  hero_headline_second: Ventas estratégicas.
+  hero_lead: Ha dedicado años a construir su empresa. Preparar su próxima etapa merece la misma disciplina, atención y compromiso.
+  hero_scope: Ayudo a propietarios a entender cuánto vale su empresa, planificar el cambio de propiedad y conectar con compradores adecuados. Si una operación necesita capital, puedo conversar sobre una posible presentación a un proveedor, sujeta a las autorizaciones y los acuerdos aplicables.
+  hero_seller: Estoy considerando vender
+  hero_capital: Explore opciones de capital
+  pathways_heading: Cómo puedo ayudarle
+  pathways:
+    - title: Venta de empresas y cambios de propiedad
+      text: Empiezo por entender qué quiere lograr con la venta. A partir de ahí, podemos evaluar el valor, el momento adecuado y qué compradores podrían dar continuidad al equipo, las relaciones con clientes y los activos que más le importan.
+      link: Explore la venta de su empresa
+      url: /sell/
+    - title: Capital y crecimiento
+      text: Puedo conversar sobre presentaciones a proveedores de financiamiento adecuados para adquisiciones, equipos, expansión o bienes raíces comerciales, sujetas a las autorizaciones y los acuerdos aplicables.
+      link: Explore opciones de capital
+      url: /capital/
+    - title: Bienes raíces comerciales
+      text: Cuando la empresa depende de un inmueble propio o arrendado, ayudo al propietario a evaluar el papel de la operación y del inmueble en una venta o adquisición. Eso incluye decidir si el inmueble se transfiere con la empresa, queda en manos del propietario o se evalúa por separado.
+      link: Explore los bienes raíces comerciales
+      url: /real-estate/
+  founder_heading: Soy David Molina.
+  founder_intro: Soy empresario, excapitán del Ejército de los Estados Unidos y autor de
+  founder_perspective: Mi experiencia abarca contratación pública, construcción, compras, operaciones empresariales y liderazgo de equipos. Además de los estados financieros, considero las personas, los sistemas, las relaciones y los activos que necesitará el próximo propietario. Las mismas ganancias pueden verse de forma distinta según cuándo entra el efectivo y quién se encarga de mantener la operación en marcha.
+  about_founder: Conozca mi trayectoria
+  industries_heading: Empresas de interés
+  industries_lead: Me concentro en empresas privadas consolidadas que generan entre 1 y 5 millones de dólares de EBITDA anual. También considero oportunidades fuera de ese rango según la empresa, los objetivos del propietario y el momento de la operación.
+  industries_fit: Los ingresos recurrentes, una cartera sólida de contratos pendientes, un equipo directivo con experiencia o los activos especializados pueden dar pie a una conversación. En contratación pública y construcción, me fijo en quién mantiene los contratos clave, qué obligaciones requieren consentimiento y cómo seguirá el trabajo después de la venta.
+  industries_link: Explore todos los sectores
+  process_eyebrow: El proceso en cuatro fases
+  process_heading_first: Buena preparación.
+  process_heading_second: Seguimiento constante.
+  steps:
+    - phase: Valoración
+      title: Sepa de dónde parte.
+      text: Revise las finanzas, las operaciones y los factores que dan valor a su empresa.
+    - phase: Comercialización
+      title: Presente bien su empresa.
+      text: Prepare la oportunidad y busque compradores cuyos intereses encajen con la empresa.
+    - phase: Negociación
+      title: Aclare los detalles.
+      text: Evalúe las condiciones, mantenga el diálogo y tenga presente el resultado que más le importa.
+    - phase: Cierre
+      title: Llegue hasta el final.
+      text: Coordine la debida diligencia, los hitos y las tareas necesarias para transferir la propiedad.
+  process_link: Vea el proceso de venta en detalle
+  consultation_eyebrow: Hablemos de lo que viene
+  consultation_heading_first: Un primer paso claro.
+  consultation_heading_second: Una conversación personal.
+  consultation_text: No necesita tener todas las respuestas antes de hablar. Cuénteme sus preguntas, sus prioridades y los plazos que tiene en mente.
+  consultation_cta: Agende una consulta confidencial sobre la venta
+  consultation_contact: Contacte a David
+  faq:
+    eyebrow: Preguntas antes de empezar
+    heading_first: Un poco de claridad.
+    heading_second: Antes de dar el primer paso.
+    items:
+      - question: ¿Debo estar listo para vender?
+        answer: No. Una conversación temprana puede ayudarle a pensar en sus plazos, en lo que espera de una venta y en cómo podría prepararse.
+      - question: ¿Qué debo tener a mano para la primera llamada?
+        answer: Empiece con un resumen de la empresa, su papel en ella y sus objetivos. Podemos ver qué registros financieros y operativos ayudarían a hacer una evaluación más detallada.
+      - question: ¿Cuánto tarda una venta?
+        answer: El plazo depende de la empresa, el interés de los compradores, el financiamiento, la debida diligencia y las condiciones de la operación. Antes de establecer expectativas, hablaremos de esos factores y de sus prioridades.

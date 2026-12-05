@@ -6,7 +6,7 @@ COLOR VARIABLES
 // Cool
 $aqua:  #7FDBFF;
 $blue:  #0074D9;
-$navy:  #001F3F;
+$navy:  #14283F;
 $teal:  #39CCCC;
 $green: #2ECC40;
 $olive: #3D9970;
@@ -19,23 +19,30 @@ $fuchsia: #F012BE;
 $purple:  #B10DC9;
 $maroon:  #85144B;
 // Gray Scale
-$white:  #fff;
+$white:  #FFFFFF;
 $silver: #ddd;
 $grey:   #aaa;
 $black:  #111;
 
-// Color variables
-$primary-color: seagreen;
-$secondary-color: #233E5B;
-$tertiary-color: #aaa;
+// Professional palette and functional neutrals
+$heritage-green: #45634F;
+$sage: #A8B4A5;
+$warm-off-white: #F7F6F2;
+$charcoal: #252B32;
+$brand-muted: #535F58;
+$brand-divider: #D3D7CD;
+
+$primary-color: $heritage-green;
+$secondary-color: $navy;
+$tertiary-color: $charcoal;
 $link-color: $primary-color;
-$background-color: $primary-color;
+$background-color: $navy;
 
 $bad-color: $red; // Bad color for errors, validation etc.
-$good-color: $green; // Good color for success etc.
+$good-color: $heritage-green; // Good color for success etc.
 $info-color: $blue; // Good color for success etc.
 $warning-color: $orange; // Good color for success etc.
-$subtle-color: $grey; // Subtle color for subtle text
+$subtle-color: $brand-muted; // Subtle color for subtle text
 
 
 /***************
