@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Dispatch Automation for Contractor Network
+description: A historical project showing how automated routing and documented workflows helped a distributed contractor network improve dispatch.
 permalink: /testimonials/dispatch-automation/
 ---
 

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Experiencia operativa de David Molina
+description: Explore la trayectoria operativa de David Molina a través de casos de estimación, automatización del despacho e infraestructura digital.
 permalink: /hogar/
 lang: es
 ---

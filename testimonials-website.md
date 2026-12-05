@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Website Upgrade for Nonprofit Lead Generation
+description: A historical website project that clarified how donors and volunteers contact a nonprofit and connected its forms to follow-up workflows.
 permalink: /testimonials/website-upgrade-nonprofit/
 ---
 

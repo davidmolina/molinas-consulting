@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Ingreso MESLO
+description: Describa su proceso de estimación y sus prioridades operativas para identificar qué tipo de apoyo podría ser adecuado para su empresa.
 permalink: /es/iniciar/
 lang: es
 ---

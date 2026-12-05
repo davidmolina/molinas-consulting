@@ -3,9 +3,11 @@ layout: seller
 title: David Molina
 tab_title: Sobre David Molina
 tab_title_with_designation: true
+profile_page: true
 permalink: /es/sobre-david/
 lang: es
-description: David Molina aporta experiencia en contratación pública, construcción y liderazgo a la evaluación de empresas privadas que consideran un cambio de propiedad.
+description: Conozca a David Molina, empresario de Seattle y excapitán del Ejército de EE. UU. con experiencia en contratación pública, construcción y operaciones empresariales.
+professional_description: Conozca a David Molina, intermediario en la venta de empresas y asesor de fusiones y adquisiciones en Seattle, con trayectoria en contratación pública y construcción.
 ---
 
 <div class="seller-bio seller-bio-compact">

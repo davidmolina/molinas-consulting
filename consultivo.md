@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Asesoría operativa histórica
+description: Archivo del trabajo de David Molina con contratistas en control de costos, estimación y mejora de flujos de trabajo.
 permalink: /es/asesoria/
 lang: es
 ---

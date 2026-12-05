@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Marco MESLO
+description: Conozca el marco MESLO para estimar materiales, mano de obra, equipos y gastos generales en un mismo modelo de costos.
 permalink: /es/meslo-sistema-estimacion/
 lang: es
 ---

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Formulario Recibido
+description: Confirmación de recepción del formulario MESLO y próximos pasos para la revisión de su sistema de estimación.
 permalink: /formulario/gracias/
 lang: es
 lang_alt_url: /intake/thanks/

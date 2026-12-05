@@ -6,14 +6,14 @@ professional_name: David Molina
 logo: /assets/img/molinas_logo.jpeg
 book_title: "The Principles of MESLO: The Art & Science of an Estimate"
 
-# Proposed advertising copy for localhost and the professional_review build.
+# Professional branding for review and, after designated broker approval, publication.
 professional_review:
+    branding_approved: false
     site_name: David Molina – M&A & Business Brokerage
-    homepage_description: David Molina is a business broker and M&A advisor focused on sell-side representation, complex business sales, government contractors and commercial real estate in Washington State.
     designation: Business Broker and M&A Advisor
     designation_es: Intermediario en la venta de empresas y asesor de fusiones y adquisiciones
     credentials: Business Broker | M&A Advisor | Washington Real Estate Broker
-    brokerage_name: Iconic
+    brokerage_name: ICONIC
     brokerage_url: https://iconic.co/
     licensed_brokerage_name: "Iconic Business Technologies, Inc."
     location: "Seattle, WA"

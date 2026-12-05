@@ -6,7 +6,7 @@
         <a href="{{ local_paths['/about-david/'] | default: '/about-david/' | relative_url }}">{{ site.professional_name | escape }}</a>
         · {{ review_designation | default: professional_descriptor | escape }}
       </p>
-      {% if professional_review %}
+      {% if professional_branding %}
         <p>{{ brokerage_display_name | escape }} · {{ review_copy.location | escape }}</p>
         {% if review_copy.license_identification %}<p>{{ review_copy.license_identification | escape }}</p>{% endif %}
         {% if language == 'es' and review_copy.disclosures_es %}
@@ -17,7 +17,7 @@
       {% endif %}
     </div>
     <div class="seller-footer-links">
-      {% if professional_review %}
+      {% if professional_branding %}
         {% if review_copy.telephone_href or review_copy.email %}
           <address class="seller-footer-contact">
             {% if review_copy.telephone_href %}

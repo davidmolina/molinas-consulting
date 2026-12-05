@@ -3,7 +3,7 @@
     <a class="seller-brand" href="{{ home_url_local | relative_url }}">
       <span class="seller-brand-name">{{ site.professional_name | escape }}</span>
       <span class="seller-brand-description">
-        {% if professional_review %}
+        {% if professional_branding %}
           <strong>{{ site.professional_review.brokerage_name | escape }}</strong> · {{ review_designation | escape }}
         {% else %}
           {{ professional_descriptor | escape }}

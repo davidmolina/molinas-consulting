@@ -20,13 +20,15 @@ layout: default
           <p class="seller-professional-title">
             {% if professional_review %}
               {{ site.professional_review.credentials_es | escape }}
+            {% elsif professional_branding %}
+              {{ site.professional_review.designation_es | escape }}
             {% else %}
               {{ site.descriptor_es | escape }}
             {% endif %}
           </p>
         {% endif %}
         {% if page.professional_intro %}
-          <p class="seller-lead">I'm {{ site.professional_name | escape }}{% if professional_review %}, {{ site.professional_review.designation | escape }}{% endif %}. {{ page.professional_intro | escape }}</p>
+          <p class="seller-lead">I'm {{ site.professional_name | escape }}{% if professional_branding %}, {{ site.professional_review.designation | escape }}{% endif %}. {{ page.professional_intro | escape }}</p>
           {% include professional-portrait.html %}
         {% elsif page.lead %}
           <p class="seller-lead">{{ page.lead | escape }}</p>

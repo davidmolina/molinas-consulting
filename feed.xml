@@ -5,7 +5,7 @@ layout: null
 {% include professional-review.html %}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>{% if professional_review %}{{ site.professional_review.site_name | xml_escape }}{% else %}{{ site.title | xml_escape }}{% endif %}</title>
+    <title>{% if professional_branding %}{{ site.professional_review.site_name | xml_escape }}{% else %}{{ site.title | xml_escape }}{% endif %}</title>
     <description>{{ site.description | xml_escape }}</description>
     <link>{{ site.url }}/</link>
     <atom:link href="{{ "/feed.xml" |  prepend: site.url }}" rel="self" type="application/rss+xml"/>

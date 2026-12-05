@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Formulario
+description: Comparta cómo estima sus proyectos y qué dificultades operativas enfrenta mediante el formulario MESLO.
 permalink: /formulario/
 lang: es
 lang_alt_url: /intake/

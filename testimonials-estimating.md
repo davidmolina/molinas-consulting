@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Estimating System Improvement for Residential Contractor
+description: A historical project on organizing estimating documents, training a residential contractor's team and making bid preparation more consistent.
 permalink: /testimonials/estimating-system-improvement/
 ---
 

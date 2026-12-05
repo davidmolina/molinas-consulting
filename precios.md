@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Servicios históricos de MESLO
+description: Consulte el archivo de servicios y precios de MESLO para estimación, operaciones y automatización.
 permalink: /es/precios/
 lang: es
 ---

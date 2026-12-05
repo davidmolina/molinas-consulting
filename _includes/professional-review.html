@@ -6,3 +6,7 @@
     {%- assign professional_review = true -%}
   {%- endif -%}
 {%- endif -%}
+{%- assign professional_branding = false -%}
+{%- if professional_review or site.professional_review.branding_approved == true -%}
+  {%- assign professional_branding = true -%}
+{%- endif -%}
