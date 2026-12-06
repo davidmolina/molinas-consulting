@@ -11,8 +11,6 @@
 /case-studies/hvac-dispatch-system/ /case-studies/hvac-dispatch-automation/ 301!
 /consultivo/                   /es/asesoria/                    301
 /asesoria/                     /es/asesoria/                    301
-/formulario/                   /es/iniciar/                     301
-/formulario/gracias/           /contact/thanks/                 301
 /start-intake/                 /contact/                        301
 /start-intake/thanks/          /contact/thanks/                 301
 /resultados/                   /es/resultados/                  301!
@@ -28,6 +26,17 @@
 /precios/                      /es/meslo-sistema-estimacion/    301!
 /precios.html                  /es/meslo-sistema-estimacion/    301!
 /precios/index.html            /es/meslo-sistema-estimacion/    301!
+
+# Retired Spanish MESLO intake and confirmation.
+/es/iniciar/                   /es/meslo-sistema-estimacion/    301!
+/es/iniciar.html               /es/meslo-sistema-estimacion/    301!
+/es/iniciar/index.html         /es/meslo-sistema-estimacion/    301!
+/formulario/                   /es/meslo-sistema-estimacion/    301!
+/formulario.html               /es/meslo-sistema-estimacion/    301!
+/formulario/index.html         /es/meslo-sistema-estimacion/    301!
+/formulario/gracias/           /es/meslo-sistema-estimacion/    301!
+/formulario/gracias.html       /es/meslo-sistema-estimacion/    301!
+/formulario/gracias/index.html /es/meslo-sistema-estimacion/    301!
 
 # Fallback all unknown paths to the custom 404 page
 /*                             /404.html                        404

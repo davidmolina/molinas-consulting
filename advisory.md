@@ -34,14 +34,14 @@ description: Historical operational advisory work in estimating, workflows and b
 
 <section class="advisory-services">
   <div class="container">
-    <h2>Service Tracks</h2>
+    <h2>Areas of Past Work</h2>
 
     <div class="service-grid">
 
       <div class="service-card">
         <h3>Estimating Systems</h3>
         <p>
-          Build or refine pricing, overhead, and takeoff so bids are faster and margin-aware.
+          I helped contractors build or refine their pricing, overhead calculations and takeoffs so they could prepare bids faster and see how costs affected margins.
         </p>
         <a href="/blog/building-back-office-estimating-for-small-general-contractor/" class="text-link">Explore Estimating</a>
       </div>
@@ -49,7 +49,7 @@ description: Historical operational advisory work in estimating, workflows and b
       <div class="service-card">
         <h3>Website & Digital Infrastructure</h3>
         <p>
-          Upgrade site, domains, hosting, and email so capture and routing are reliable.
+          I helped businesses improve websites, domains, hosting and email so inquiries reached the right people reliably.
         </p>
         <a href="/blog/securing-url-domain-business-email/" class="text-link">Explore Digital Infrastructure</a>
       </div>
@@ -57,7 +57,7 @@ description: Historical operational advisory work in estimating, workflows and b
       <div class="service-card">
         <h3>Workflow & Automation</h3>
         <p>
-          Automate dispatch, handoffs, and reporting with structured workflows and light AI.
+          Past projects used structured workflows, automation and, where appropriate, AI tools to streamline dispatch, handoffs and reporting.
         </p>
         <a href="/blog/automating-dispatch-services-for-residential-contractor/" class="text-link">Explore Automation</a>
       </div>
@@ -65,7 +65,7 @@ description: Historical operational advisory work in estimating, workflows and b
       <div class="service-card">
         <h3>Operations & Reporting</h3>
         <p>
-          Clarify roles, metrics, and rhythms so field and office stay aligned.
+          I helped teams define roles, set up performance measures and establish reporting routines that connected field and office operations.
         </p>
         <a href="/blog/building-out-backoffice/" class="text-link">Explore Operations</a>
       </div>
@@ -102,7 +102,7 @@ description: Historical operational advisory work in estimating, workflows and b
         <span class="process-step__icon">1</span>
         <div>
           <h3>Assess</h3>
-          <p>Identify gaps, friction, and highest-impact opportunities.</p>
+          <p>We identified gaps and prioritized changes that would have the greatest operational impact.</p>
         </div>
       </div>
 
@@ -110,7 +110,7 @@ description: Historical operational advisory work in estimating, workflows and b
         <span class="process-step__icon">2</span>
         <div>
           <h3>Implement</h3>
-          <p>Build systems, workflows, and documentation alongside your team.</p>
+          <p>We worked with operating teams to build systems, document procedures and put new workflows into practice.</p>
         </div>
       </div>
 
@@ -118,7 +118,7 @@ description: Historical operational advisory work in estimating, workflows and b
         <span class="process-step__icon">3</span>
         <div>
           <h3>Stabilize</h3>
-          <p>Improve reporting, accountability, and repeatable execution.</p>
+          <p>We established reporting routines and clarified responsibilities so teams could repeat the work consistently.</p>
         </div>
       </div>
     </div>
@@ -133,6 +133,6 @@ description: Historical operational advisory work in estimating, workflows and b
       into a single system that is easier to manage, measure, and improve.
     </p>
 
-    <a href="{{ '/meslo/' | relative_url }}" class="text-link">Explore the MESLO Framework</a>
+    <a href="{{ site.cta.book }}" class="text-link">Explore MESLO educational resources</a>
   </div>
 </section>

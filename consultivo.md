@@ -22,18 +22,18 @@ lang: es
     <li>Herramientas, equipos y decisiones desconectadas</li>
   </ul>
 
-  <h2>Áreas de trabajo</h2>
+  <h2>Áreas de trabajo anteriores</h2>
   <h3>Sistemas de estimación</h3>
-  <p>Construye o mejora precios, overhead y takeoffs para cotizar más rápido y con control de márgenes.<br>→ <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Explorar estimación</a></p>
+  <p>Ayudé a contratistas a mejorar sus precios, el cálculo de gastos generales y la medición de cantidades para preparar cotizaciones con mayor rapidez y controlar los márgenes.<br>→ <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Explorar estimación</a></p>
 
   <h3>Sitio web e infraestructura digital</h3>
-  <p>Mejora sitio, dominios, hosting y correo para asegurar captación y enrutamiento confiable.<br>→ <a href="{{ '/casos-de-estudio/sistema-nube-inmobiliaria/' | relative_url }}">Explorar infraestructura digital</a></p>
+  <p>Ayudé a empresas a mejorar sus sitios web, dominios, alojamiento y correo para que las consultas llegaran de forma confiable a las personas responsables.<br>→ <a href="{{ '/casos-de-estudio/sistema-nube-inmobiliaria/' | relative_url }}">Explorar infraestructura digital</a></p>
 
   <h3>Flujo de trabajo y automatización</h3>
-  <p>Automatiza despacho, entregas y reportes con flujos estructurados y uso práctico de IA.<br>→ <a href="{{ '/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Explorar automatización</a></p>
+  <p>En proyectos anteriores usamos procesos estructurados, automatización y, cuando era pertinente, herramientas de IA para agilizar el despacho, los traspasos de tareas y los reportes.<br>→ <a href="{{ '/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Explorar automatización</a></p>
 
   <h3>Operaciones y reportes</h3>
-  <p>Define roles, métricas y ritmos para mantener alineados campo y oficina.<br>→ <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Explorar operaciones</a></p>
+  <p>Ayudé a equipos a definir responsabilidades, establecer indicadores y adoptar rutinas de seguimiento para coordinar el trabajo de campo con el de oficina.<br>→ <a href="{{ '/casos-de-estudio/sistema-estimacion/' | relative_url }}">Explorar operaciones</a></p>
 
   <h2>Resultados seleccionados</h2>
   <ul>
@@ -45,17 +45,17 @@ lang: es
 
   <h2>Cómo se desarrollaba el trabajo</h2>
   <p>
-    Los proyectos inician con un diagnóstico enfocado para identificar fugas de margen, fricción operativa y brechas en reportes. A partir de ahí, definimos prioridades de alto impacto e implementamos sistemas junto con tu equipo.
+    Los proyectos comenzaban con un diagnóstico para detectar pérdidas de margen, trabas en la operación y deficiencias en los reportes. El diagnóstico ayudaba a fijar prioridades y a implementar sistemas junto con los equipos responsables.
   </p>
   <ol>
-    <li><strong>Evaluar</strong><br>Identificar brechas, fricción y oportunidades de mayor impacto</li>
-    <li><strong>Implementar</strong><br>Construir sistemas, flujos de trabajo y documentación con tu equipo</li>
-    <li><strong>Estabilizar</strong><br>Mejorar reportes, responsabilidad y ejecución repetible</li>
+    <li><strong>Evaluación</strong><br>Identificábamos brechas y priorizábamos los cambios con mayor impacto operativo.</li>
+    <li><strong>Implementación</strong><br>Desarrollábamos sistemas, documentábamos procedimientos y poníamos en práctica nuevos flujos de trabajo con los equipos.</li>
+    <li><strong>Estabilización</strong><br>Establecíamos rutinas de reporte y aclarábamos responsabilidades para que el trabajo se realizara de manera consistente.</li>
   </ol>
 
   <h2>El Marco MESLO</h2>
   <p>
-    El marco MESLO suele ser el punto de partida. Alinea precios, operaciones y ejecución en un solo sistema más fácil de gestionar, medir y mejorar.
+    El marco MESLO sirvió de punto de partida para este trabajo. Integra precios, operaciones y ejecución en un sistema más fácil de gestionar, medir y mejorar.
   </p>
-  <p><a class="text-link" href="{{ '/es/meslo-sistema-estimacion/' | relative_url }}">Consultar el marco MESLO</a></p>
+  <p><a class="text-link" href="{{ '/es/meslo-sistema-estimacion/' | relative_url }}">Consultar el marco MESLO en español</a> · <a class="text-link" href="{{ site.cta.book }}">Explorar los recursos educativos de MESLO</a></p>
 </article>

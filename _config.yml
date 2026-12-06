@@ -55,10 +55,10 @@ paginate: 5
 include:
   - "_redirects"
 
-# These legacy redirect sources share destinations with the published content pages.
 exclude:
   - es-estudios-de-caso.md
   - hogar-redirect.md
+  - meslo-index-automation.md
 
 social:
     github: davidmolina
