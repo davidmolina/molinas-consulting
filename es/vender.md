@@ -4,7 +4,7 @@ lang: es
 title: Venda su empresa
 h1: Usted construyó la empresa. Preparemos lo que viene.
 permalink: /es/vender/
-description: Explore una venta confidencial, la jubilación, la sucesión familiar o una desinversión estratégica.
+description: Explore con David Molina la venta de su empresa. Converse sobre valoración, promoción, negociación y cierre en una consulta confidencial para vendedores.
 lead: Un cambio de propiedad empieza por sus objetivos, las necesidades del negocio y lo que quiere preservar después del cierre.
 hero_seller_actions: true
 ---

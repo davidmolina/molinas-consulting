@@ -9,7 +9,7 @@ eyebrow: About David
 professional_intro: I help business owners understand the value of what they've built, explore their options and prepare for their next chapter.
 permalink: /about-david/
 description: Meet David Molina, a Seattle-based entrepreneur and former U.S. Army captain with experience in government contracting, construction and business operations.
-professional_description: Meet David Molina, a Seattle business broker and M&A advisor whose experience in government contracting, construction and operations informs his work with business owners.
+professional_description: I'm David Molina, a Seattle-based Business Broker and M&A Advisor. I've been in the trenches building businesses from scratch.
 ---
 
 <section class="seller-detail" markdown="1">

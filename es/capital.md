@@ -3,7 +3,7 @@ layout: seller
 lang: es
 title: Capital Empresarial
 permalink: /es/capital-empresarial/
-description: Converse sobre el financiamiento de una transacción y posibles presentaciones a proveedores adecuados, sujetas a autorización y acuerdos.
+description: Explore opciones de financiamiento para adquirir o ampliar una empresa o facilitar un cambio de propietario. Conversemos sobre su negocio y sus objetivos de financiamiento.
 lead: Empiezo por entender la empresa, la operación propuesta y qué necesita lograr con el capital.
 ---
 

@@ -5,7 +5,7 @@ title: Bienes raíces comerciales
 tab_title: Bienes raíces | David Molina
 h1: Cuando la empresa y el inmueble forman parte de la misma decisión.
 permalink: /es/bienes-raices/
-description: Evalúe inmuebles comerciales vinculados a la venta de una empresa, como instalaciones industriales y patios de contratistas.
+description: Explore la relación entre la propiedad de una empresa y los inmuebles comerciales, incluidos los factores de valoración y los cambios de titularidad.
 lead: Cuando una empresa privada opera en un inmueble controlado por sus propietarios, puede ser necesario evaluar por separado la operación y el inmueble.
 ---
 

@@ -2,7 +2,7 @@
 layout: seller
 title: Business Capital
 permalink: /business-capital/
-description: Discuss the financing needs of a business transaction and potential introductions to appropriate financing providers, subject to authorization and agreements.
+description: Explore capital solutions for business acquisitions, expansion and ownership transitions. Start with a conversation about your business and financing objectives.
 lead: I start by understanding the business, the proposed transaction and what the capital would need to accomplish.
 ---
 

@@ -4,7 +4,7 @@ title: Commercial Real Estate
 tab_title: Real Estate | David Molina
 h1: Where Business Ownership and Real Estate Intersect.
 permalink: /real-estate/
-description: Evaluate commercial real estate connected to a business sale, including industrial facilities, contractor yards, leases and separately held property.
+description: Explore the relationship between business ownership and commercial real estate, including property valuation considerations and ownership transitions.
 lead: When a privately held business operates from property the owners control, the operating company and the real estate may require separate evaluation.
 ---
 

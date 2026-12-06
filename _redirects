@@ -18,7 +18,16 @@
 /resultados/                   /es/resultados/                  301!
 /resultados/*                  /es/resultados/:splat            301!
 /estudios-de-caso/*            /es/estudios-de-caso/:splat      301
-/precios/*                     /es/precios/:splat               301
+# Retired service pricing. Netlify also matches these paths without a trailing slash.
+/pricing/                      https://principlesofmeslo.com/   301!
+/pricing.html                  https://principlesofmeslo.com/   301!
+/pricing/index.html            https://principlesofmeslo.com/   301!
+/es/precios/                   /es/meslo-sistema-estimacion/    301!
+/es/precios.html               /es/meslo-sistema-estimacion/    301!
+/es/precios/index.html         /es/meslo-sistema-estimacion/    301!
+/precios/                      /es/meslo-sistema-estimacion/    301!
+/precios.html                  /es/meslo-sistema-estimacion/    301!
+/precios/index.html            /es/meslo-sistema-estimacion/    301!
 
 # Fallback all unknown paths to the custom 404 page
 /*                             /404.html                        404

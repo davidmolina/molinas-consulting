@@ -3,7 +3,7 @@ layout: seller
 title: Sell Your Business
 h1: You've Built the Business. Let's Prepare for What's Next.
 permalink: /sell-your-business/
-description: Explore a confidential sale, retirement, family succession or strategic divestiture for your privately held business.
+description: Explore selling your business with David Molina. Discuss valuation, marketing, negotiation and closing through a confidential seller consultation.
 lead: An ownership transition starts with your objectives, the needs of the business and what you want to preserve after closing.
 hero_seller_actions: true
 ---

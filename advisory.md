@@ -133,6 +133,6 @@ description: Historical operational advisory work in estimating, workflows and b
       into a single system that is easier to manage, measure, and improve.
     </p>
 
-    <a href="{{ '/pricing/' | relative_url }}" class="text-link">View Historical Service Options</a>
+    <a href="{{ '/meslo/' | relative_url }}" class="text-link">Explore the MESLO Framework</a>
   </div>
 </section>
