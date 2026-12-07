@@ -1,4 +1,5 @@
 {% assign review_copy = site.professional_review %}
+{% assign footer_portfolio = site.data.portfolio[language] %}
 <footer class="seller-footer" id="footer">
   <div class="seller-shell">
     <div class="seller-footer-identity">
@@ -29,7 +30,11 @@
           </address>
         {% endif %}
       {% endif %}
-      <p><a href="{{ local_paths['/privacy-policy/'] | default: '/privacy-policy/' | relative_url }}">{{ ui.privacy | escape }}</a></p>
+      <nav aria-label="{{ footer_portfolio.footer_navigation | escape }}">
+        <p><a href="{{ local_paths['/case-studies/'] | default: '/case-studies/' | relative_url }}">{{ footer_portfolio.case_studies | escape }}</a></p>
+        <p><a href="{{ local_paths['/results/'] | default: '/results/' | relative_url }}">{{ footer_portfolio.results | escape }}</a></p>
+        <p><a href="{{ local_paths['/privacy-policy/'] | default: '/privacy-policy/' | relative_url }}">{{ ui.privacy | escape }}</a></p>
+      </nav>
     </div>
   </div>
 </footer>

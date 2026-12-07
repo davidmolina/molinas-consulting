@@ -1,45 +1,69 @@
 ---
 layout: default
 ---
+{% assign post_language = page.lang | default: 'en' %}
+{% assign article_text = site.data.site_text[post_language] %}
+{% assign minutes = content | strip_html | number_of_words | divided_by: 180 | at_least: 1 %}
 <article class="post">
-  {%- if page.parent_url -%}
+  {% if page.parent_url %}
     {% include breadcrumbs.html %}
-  {%- endif -%}
-  {%- if page.image -%}
+  {% endif %}
+  {% if page.image %}
     <div class="featuredImage">
-        <img src="{{ '/assets/img/' | append: page.image | relative_url }}" alt="" />
-      </div>
-  {%- endif -%}
+      <img src="{{ '/assets/img/' | append: page.image | relative_url }}" alt="">
+    </div>
+  {% endif %}
   <header>
-    <h1 class="postTitle">{{ page.h1 | default: page.title }}</h1>
+    <h1 class="postTitle">{{ page.h1 | default: page.title | escape }}</h1>
     <p class="meta">
-      {% include article-date.html date=page.date language=page.lang %} |
-      <span class="time">{{ page.content | number_of_words | divided_by:180 }}</span>
-      {% if page.lang == 'es' %}min de lectura{% else %}Minute Read{% endif %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{% include article-date.html date=page.date language=post_language %}</time> |
+      <span class="time">{{ minutes }}</span>
+      {{ article_text.reading_time | escape }}
     </p>
   </header>
 
   {{ content }}
+  {% if page.enterprise_value %}
+    <section aria-labelledby="enterprise-value">
+      <h2 id="enterprise-value">{{ article_text.enterprise_value | escape }}</h2>
+      <p>{{ page.enterprise_value | escape }}</p>
+    </section>
+  {% endif %}
 
-  <!-- POST NAVIGATION -->
-  <footer class="postNav clearfix">
-    {%- if page.previous.url -%}
-      <a class="prev{% if page.previous.image %} image{% endif %}" href="{{ page.previous.url | relative_url }}" lang="{{ page.previous.lang | default: 'en' }}" hreflang="{{ page.previous.lang | default: 'en' }}"><span>&laquo;&nbsp;{{ page.previous.title }}</span>
-      {%- if page.previous.image -%}
-        <img src="{{ '/assets/img/' |  append: page.previous.image | relative_url }}" alt="">
-      {%- endif -%}
-    </a>
-    {%- endif -%}
-    {%- if page.next.url -%}
-      <a class="next{% if page.next.image %} image{% endif %}" href="{{ page.next.url | relative_url }}" lang="{{ page.next.lang | default: 'en' }}" hreflang="{{ page.next.lang | default: 'en' }}"><span>{{ page.next.title }}&nbsp;&raquo;</span>
-      {%- if page.next.image -%}
-        <img src="{{ '/assets/img/' | append: page.next.image | relative_url }}" alt="">
-      {%- endif -%}
-      </a>
-    {%- endif -%}
-  </footer>
+  {% assign previous_post = nil %}
+  {% assign next_post = nil %}
+  {% assign current_found = false %}
+  {% for article in site.posts %}
+    {% assign candidate_language = article.lang | default: 'en' %}
+    {% if candidate_language == post_language %}
+      {% if current_found %}
+        {% assign previous_post = article %}
+        {% break %}
+      {% elsif article.url == page.url %}
+        {% assign current_found = true %}
+      {% else %}
+        {% assign next_post = article %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  {% if previous_post or next_post %}
+    <nav class="postNav clearfix" aria-label="{{ article_text.article_navigation | escape }}">
+      {% if previous_post %}
+        <a class="prev{% if previous_post.image %} image{% endif %}" href="{{ previous_post.url | relative_url }}" rel="prev">
+          <span>&laquo;&nbsp;{{ previous_post.h1 | default: previous_post.title | escape }}</span>
+          {% if previous_post.image %}<img src="{{ '/assets/img/' | append: previous_post.image | relative_url }}" alt="">{% endif %}
+        </a>
+      {% endif %}
+      {% if next_post %}
+        <a class="next{% if next_post.image %} image{% endif %}" href="{{ next_post.url | relative_url }}" rel="next">
+          <span>{{ next_post.h1 | default: next_post.title | escape }}&nbsp;&raquo;</span>
+          {% if next_post.image %}<img src="{{ '/assets/img/' | append: next_post.image | relative_url }}" alt="">{% endif %}
+        </a>
+      {% endif %}
+    </nav>
+  {% endif %}
 </article>
 
-{%- if site.disqus.shortname -%}
-  {%- include disqus_comments.html -%}
-{%- endif -%}
+{% if site.disqus.shortname %}
+  {% include disqus_comments.html %}
+{% endif %}

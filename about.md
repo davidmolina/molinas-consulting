@@ -29,6 +29,14 @@ These experiences shape how I approach business valuation, ownership transitions
 </section>
 
 <section class="seller-detail" markdown="1">
+## Experience backed by results
+
+<div class="seller-detail-copy" markdown="1">
+My past work with operating teams included documenting processes, improving visibility into costs and clarifying who was responsible for each step. The [case studies]({{ '/case-studies/' | relative_url }}) and [documented results]({{ '/results/' | relative_url }}) show how that work changed day-to-day operations.
+</div>
+</section>
+
+<section class="seller-detail" markdown="1">
 ## More than the balance sheet.
 
 <div class="seller-detail-copy" markdown="1">

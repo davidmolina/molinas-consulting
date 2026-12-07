@@ -38,5 +38,11 @@
 /formulario/gracias.html       /es/meslo-sistema-estimacion/    301!
 /formulario/gracias/index.html /es/meslo-sistema-estimacion/    301!
 
-# Fallback all unknown paths to the custom 404 page
+/es/politica-de-privacidad/           /es/aviso-de-privacidad/    301!
+/es/politica-de-privacidad.html       /es/aviso-de-privacidad/    301!
+/es/politica-de-privacidad/index.html /es/aviso-de-privacidad/    301!
+
+# Unforced fallbacks preserve files and run after the permanent redirects.
+/es/*                          /es/404.html                     404
+/casos-de-estudio/*            /es/404.html                     404
 /*                             /404.html                        404

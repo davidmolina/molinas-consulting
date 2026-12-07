@@ -6,7 +6,7 @@ layout: none
 <head>
   <meta charset="utf-8">
   <meta http-equiv="refresh" content="0; url={{ page.redirect_to | default: '/' }}">
-  <title>Redirecting…</title>
+  <title>{% if page.lang == 'es' %}Redirigiendo…{% else %}Redirecting…{% endif %}</title>
   {% if page.use_target_description %}
     {% include professional-review.html %}
     {% assign target_page = site.pages | where: 'url', page.redirect_to | first %}
@@ -19,6 +19,6 @@ layout: none
   <link rel="canonical" href="{{ page.redirect_to | default: '/' | absolute_url }}">
 </head>
 <body>
-  <p>Redirecting to <a href="{{ page.redirect_to | default: '/' }}">{{ page.redirect_to | default: '/' }}</a></p>
+  <p>{% if page.lang == 'es' %}Redirigiendo a{% else %}Redirecting to{% endif %} <a href="{{ page.redirect_to | default: '/' }}">{{ page.redirect_to | default: '/' }}</a></p>
 </body>
 </html>

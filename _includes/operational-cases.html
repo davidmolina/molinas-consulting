@@ -1,13 +1,13 @@
+{% assign case_language = page.lang | default: 'en' %}
+{% assign case_paths = nil %}
+{% if case_language == 'es' %}{% assign case_paths = site.data.localized_paths %}{% endif %}
 <div class="seller-grid">
   {% for case in site.data.operational_cases %}
+    {% assign case_url = case_paths[case.url] | default: case.url %}
+    {% assign case_copy = case[case_language] %}
     <article>
-      {% if page.lang == 'es' %}
-        <h3><a href="{{ site.data.localized_paths[case.url] | relative_url }}">{{ case.title_es | escape }}</a></h3>
-        <p>{{ case.summary_es | escape }}</p>
-      {% else %}
-        <h3><a href="{{ case.url | relative_url }}">{{ case.title | escape }}</a></h3>
-        <p>{{ case.summary | escape }}</p>
-      {% endif %}
+      <h3><a href="{{ case_url | relative_url }}">{{ case_copy.title | escape }}</a></h3>
+      <p>{{ case_copy.outcome | escape }}</p>
     </article>
   {% endfor %}
 </div>

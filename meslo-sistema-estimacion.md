@@ -14,7 +14,7 @@ lang: es
     mejorar el control de costos, la claridad en la ejecución y la estabilidad de los márgenes.
   </p>
   <div class="meslo-cta-row" style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;">
-    <a class="button button-primary" href="{{ '/estudios-de-caso/' | relative_url }}">Ver casos de estudio</a>
+    <a class="button button-primary" href="{{ '/es/estudios-de-caso/' | relative_url }}">Ver estudios de caso</a>
     <a class="button button-secondary" href="{{ site.cta.book }}">Recursos educativos de MESLO</a>
   </div>
 
@@ -78,10 +78,10 @@ lang: es
 
   <h2>Aplica el marco a tu operación.</h2>
   <p>
-    Explora casos de estudio y recursos educativos sobre estimación, operaciones y reportes.
+    Explora estudios de caso y recursos educativos sobre estimación, operaciones y reportes.
   </p>
   <div class="meslo-cta-row" style="display:flex; gap:12px; flex-wrap:wrap; margin-top:8px;">
-    <a class="button button-primary" href="{{ '/estudios-de-caso/' | relative_url }}">Ver casos de estudio</a>
+    <a class="button button-primary" href="{{ '/es/estudios-de-caso/' | relative_url }}">Ver estudios de caso</a>
     <a class="button button-secondary" href="{{ site.cta.book }}">Recursos educativos de MESLO</a>
   </div>
 </div>

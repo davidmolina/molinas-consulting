@@ -24,12 +24,12 @@ lead: Estos ejemplos provienen de proyectos históricos de asesoría operativa e
     <figcaption>Gerente de oficina, construcción</figcaption>
   </figure>
   <figure>
-    <blockquote><p>Más leads + mejor coordinación interna en HVAC → sitio optimizado, despacho automatizado, SOPs claros → flujo constante de clientes y equipo alineado.</p></blockquote>
-    <figcaption>Propietario/Operador, HVAC · <a href="{{ '/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Ver caso</a></figcaption>
+    <blockquote><p>Las mejoras en el sitio web, la automatización del despacho y los procedimientos claros dieron lugar a un flujo constante de consultas y mejoraron la coordinación interna.</p></blockquote>
+    <figcaption>Propietario y operador, empresa de climatización · <a href="{{ '/casos-de-estudio/automatizacion-despacho-hvac/' | relative_url }}">Ver caso</a></figcaption>
   </figure>
   <figure>
     <blockquote><p>Operación desordenada → configuramos sistema en horas → ahora tienen claridad y plan para ejecutar.</p></blockquote>
-    <figcaption>Propietario, landscaping</figcaption>
+    <figcaption>Propietario, empresa de jardinería</figcaption>
   </figure>
   <figure>
     <blockquote><p>Equipo sin métricas → implementamos medición → todos alineados en objetivos y resultados.</p></blockquote>

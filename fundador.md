@@ -36,7 +36,15 @@ professional_description: Soy David Molina, intermediario en la compraventa de e
 ## Perspectiva sobre los cambios de propiedad
 
 <div class="seller-detail-copy" markdown="1">
-Su experiencia dentro de las empresas le ayuda a evaluar la dependencia del fundador, la calidad de los ingresos y la capacidad de los equipos directivos, registros y sistemas para sostener el traspaso. Los [casos de estudio operativos]({{ '/es/estudios-de-caso/' | relative_url }}) ilustran el papel de la documentación y de las responsabilidades bien definidas.
+Su experiencia dentro de las empresas le ayuda a evaluar la dependencia del fundador, la calidad de los ingresos y la capacidad de los equipos directivos, registros y sistemas para sostener el traspaso.
+</div>
+</section>
+
+<section class="seller-detail" markdown="1">
+## Experiencia respaldada por resultados
+
+<div class="seller-detail-copy" markdown="1">
+En proyectos anteriores, David trabajó con equipos operativos para documentar procesos, entender mejor los costos y aclarar las responsabilidades de cada persona. Los [estudios de caso]({{ '/es/estudios-de-caso/' | relative_url }}) y los [resultados documentados]({{ '/es/resultados/' | relative_url }}) muestran cómo ese trabajo mejoró la operación diaria.
 </div>
 </section>
 

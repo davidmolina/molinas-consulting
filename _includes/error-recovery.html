@@ -1,0 +1,19 @@
+{% assign recovery_language = page.lang | default: 'en' %}
+{% assign recovery = site.data.site_text[recovery_language].not_found %}
+{% assign recovery_paths = nil %}
+{% if recovery_language == 'es' %}{% assign recovery_paths = site.data.localized_paths %}{% endif %}
+<div class="seller-actions">
+  <a class="seller-button" href="{{ recovery_paths['/'] | default: '/' | relative_url }}">{{ recovery.home | escape }}</a>
+  <a class="seller-button seller-button-outline" href="{{ recovery_paths['/contact/'] | default: '/contact/' | relative_url }}">{{ recovery.contact | escape }}</a>
+</div>
+
+<nav class="seller-section" aria-labelledby="recovery-heading">
+  <h2 id="recovery-heading">{{ recovery.heading | escape }}</h2>
+  <ul class="seller-grid industry-list error-recovery-links" role="list">
+    {% for link in recovery.links %}
+      {% assign recovery_route = link[0] %}
+      <li><a href="{{ recovery_paths[recovery_route] | default: recovery_route | relative_url }}">{{ link[1] | escape }}</a></li>
+    {% endfor %}
+    <li><a href="{{ site.cta.book }}">{{ recovery.book | escape }}</a></li>
+  </ul>
+</nav>

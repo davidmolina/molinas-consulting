@@ -13,7 +13,7 @@ lang: es
       <h1>Experiencia operativa</h1>
       <p class="subhead">Casos históricos de asistencia técnica y asesoría en estimación, operaciones e infraestructura digital.</p>
       <div class="cta-group">
-        <a class="btn btn-primary" href="{{ '/es/estudios-de-caso/' | relative_url }}">Ver casos de estudio</a>
+        <a class="btn btn-primary" href="{{ '/es/estudios-de-caso/' | relative_url }}">Ver estudios de caso</a>
         <a class="btn btn-secondary" href="{{ '/sell-your-business/' | relative_url }}" hreflang="en">Explorar la venta de su empresa (en inglés)</a>
       </div>
     </div>
@@ -23,7 +23,7 @@ lang: es
     <div class="container">
       <div class="section-header">
         <p class="section-kicker">Sistemas Probados en Campo</p>
-        <h2>Casos de Estudio Seleccionados</h2>
+        <h2>Estudios de caso seleccionados</h2>
         <p class="section-intro">
           Algunos ejemplos de cómo la estimación estructurada, la infraestructura digital y el diseño de flujos de trabajo
           han mejorado la claridad, velocidad y control operativo en pequeñas empresas.
@@ -78,7 +78,7 @@ lang: es
       </div>
 
       <div class="case-cta">
-        <a class="btn btn-primary" href="{{ '/es/estudios-de-caso/' | relative_url }}">Explorar todos los casos de estudio</a>
+        <a class="btn btn-primary" href="{{ '/es/estudios-de-caso/' | relative_url }}">Explorar todos los estudios de caso</a>
       </div>
     </div>
   </section>

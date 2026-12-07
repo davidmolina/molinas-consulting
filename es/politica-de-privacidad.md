@@ -1,9 +1,8 @@
 ---
 layout: seller
 lang: es
-title: Política de privacidad
-h1: POLÍTICA DE PRIVACIDAD
-permalink: /es/politica-de-privacidad/
+title: Aviso de Privacidad
+permalink: /es/aviso-de-privacidad/
 description: Cómo se recopila, utiliza y protege la información personal en molinas.consulting.
 ---
 

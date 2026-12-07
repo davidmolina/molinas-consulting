@@ -1,0 +1,84 @@
+{% assign portfolio_language = page.lang | default: 'en' %}
+{% assign portfolio = site.data.portfolio[portfolio_language] %}
+{% assign portfolio_paths = nil %}
+{% if portfolio_language == 'es' %}{% assign portfolio_paths = site.data.localized_paths %}{% endif %}
+{% assign cases = site.data.operational_cases %}
+{% assign archive = site.posts | where_exp: 'post', "post.editorial != 'insight'" %}
+{% for case in cases %}
+  {% assign case_url = portfolio_paths[case.url] | default: case.url %}
+  {% assign archive = archive | where_exp: 'post', "post.url != case_url" %}
+{% endfor %}
+{% if portfolio_language == 'es' %}
+  {% assign archive = archive | where: 'lang', 'es' %}
+{% else %}
+  {% assign archive = archive | where_exp: 'post', "post.lang == nil or post.lang == 'en'" %}
+{% endif %}
+
+<div class="portfolio">
+  <section aria-labelledby="portfolio-featured">
+    <h2 id="portfolio-featured">{{ portfolio.featured | escape }}</h2>
+    <div class="seller-grid portfolio-featured">
+      {% for case in cases %}
+        {% assign case_url = portfolio_paths[case.url] | default: case.url %}
+        {% assign capability = site.data.portfolio.capabilities[case.capability] %}
+        {% assign copy = case[portfolio_language] %}
+        <article>
+          <p class="portfolio-capability">{{ capability[portfolio_language] | escape }}</p>
+          <h3><a href="{{ case_url | relative_url }}">{{ copy.title | escape }}</a></h3>
+          <p><strong>{{ portfolio.challenge | escape }}</strong> {{ copy.challenge | escape }}</p>
+          <p><strong>{{ portfolio.outcome | escape }}</strong> {{ copy.outcome | escape }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section aria-labelledby="portfolio-results">
+    <h2 id="portfolio-results">{{ portfolio.selected_results | escape }}</h2>
+    <ul class="portfolio-results">
+      {% for case in cases %}
+        {% assign case_url = portfolio_paths[case.url] | default: case.url %}
+        {% assign copy = case[portfolio_language] %}
+        <li><a href="{{ case_url | relative_url }}">{{ copy.result | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section aria-labelledby="portfolio-field">
+    <h2 id="portfolio-field">{{ portfolio.field | escape }}</h2>
+    {% include field-experience.html %}
+  </section>
+
+  <section aria-labelledby="portfolio-archive">
+    <h2 id="portfolio-archive">{{ portfolio.archive | escape }}</h2>
+    <div class="portfolio-archive">
+      {% for category in site.data.portfolio.capabilities %}
+        {% assign category_id = category[0] %}
+        {% assign category_titles = category[1] %}
+        {% assign category_posts = archive | where: 'capability', category_id %}
+        {% if category_id == 'business-operations' %}
+          {% assign uncategorized = archive | where_exp: 'post', "post.capability == nil" %}
+          {% assign category_posts = category_posts | concat: uncategorized | sort: 'date' | reverse %}
+        {% endif %}
+        {% if category_posts.size > 0 %}
+          <div class="portfolio-category">
+            <h3>{{ category_titles[portfolio_language] | escape }}</h3>
+            {% include article-list.html posts=category_posts heading='h4' %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <section aria-labelledby="portfolio-resources">
+    <h2 id="portfolio-resources">{{ portfolio.resources | escape }}</h2>
+    <div class="seller-actions">
+      <a class="seller-text-link" href="{{ portfolio_paths['/results/'] | default: '/results/' | relative_url }}">{{ portfolio.results | escape }}</a>
+      <a class="seller-text-link" href="{{ portfolio_paths['/articles/'] | default: '/articles/' | relative_url }}">{{ portfolio.articles | escape }}</a>
+    </div>
+  </section>
+
+  <section class="portfolio-consultation seller-band-dark" aria-labelledby="portfolio-consultation">
+    <h2 id="portfolio-consultation">{{ portfolio.consultation_heading | escape }}</h2>
+    <a class="seller-button" href="{{ portfolio_paths['/contact/'] | default: '/contact/' | relative_url }}">{{ portfolio.consultation | escape }}</a>
+  </section>
+</div>

@@ -7,16 +7,21 @@ permalink: /testimonials/estimating-system-improvement/
 
 <article class="post">
   <h1 class="pageTitle">Estimating System Improvement for Residential Contractor</h1>
+  <h2>Challenge</h2>
   <p class="intro">
-    Problem → Estimating was slow, inconsistent, and documents were scattered.
+    Estimating was slow, inconsistent, and documents were scattered.
   </p>
+  <h2>Solution</h2>
   <p>
-    Action → We implemented a structured estimating workflow, organized project documents, and trained the team on repeatable bid practices.
+    We implemented a structured estimating workflow, organized project documents, and trained the team on repeatable bid practices.
   </p>
+  <h2>Results</h2>
   <p>
-    Outcome → Faster, more accurate estimates with less rework; clearer handoffs and fewer document mistakes.
+    Faster, more accurate estimates with less rework; clearer handoffs and fewer document mistakes.
   </p>
+  <h2>Relevance to enterprise value</h2>
+  <p>A documented estimating process, organized records and team training make it easier for another employee to prepare or review a bid and maintain continuity when responsibilities change.</p>
   <p>
-    Linked service: <a href="{{ '/advisory/' | relative_url }}">Advisory / MESLO framework</a>
+    Related historical work: <a href="{{ '/advisory/' | relative_url }}">Advisory / MESLO framework</a>
   </p>
 </article>

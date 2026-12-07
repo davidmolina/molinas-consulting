@@ -1,10 +1,11 @@
 <ul class="article-list">
+  {% assign article_heading = include.heading | default: 'h3' %}
   {% for post in include.posts %}
     {% unless include.exclude contains post.url %}
     <li lang="{{ post.lang | default: 'en' }}">
       <time datetime="{{ post.date | date_to_xmlschema }}">{% include article-date.html date=post.date language=post.lang %}</time>
-      <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-      <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 205 | escape }}</p>
+      <{{ article_heading }}><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></{{ article_heading }}>
+      <p>{{ post.archive_summary | default: post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 205 | escape }}</p>
     </li>
     {% endunless %}
   {% endfor %}

@@ -1,15 +1,36 @@
-- title: Automating Dispatch Response for HVAC Contractor
-  title_es: Automatización del despacho para un contratista de climatización
-  url: /case-studies/hvac-dispatch-automation/
-  summary: Documented intake and dispatch reduced response times from hours to minutes and made handoffs easier to transfer.
-  summary_es: Documentar la recepción y asignación de solicitudes redujo de horas a minutos los tiempos de respuesta y facilitó el traspaso de tareas.
-- title: Estimating Framework for Residential Contractor
-  title_es: Sistema de estimación para un contratista residencial
-  url: /case-studies/estimating-framework/
-  summary: Repeatable takeoffs and organized bid records improved margin visibility and gave the team a consistent estimating process.
-  summary_es: Estandarizar las mediciones y organizar las cotizaciones permitió ver mejor los márgenes y dio al equipo un proceso de estimación uniforme.
-- title: "Real Estate Firm: Cloud Ops & Reporting"
-  title_es: Operaciones e informes en la nube para una firma inmobiliaria
-  url: /case-studies/real-estate-cloud-ops/
-  summary: Centralized records, defined roles and shared reporting improved follow-up and management visibility.
-  summary_es: Centralizar los registros, definir funciones y compartir informes mejoró el seguimiento y dio al equipo directivo más visibilidad.
+- url: /case-studies/hvac-dispatch-automation/
+  capability: technology-automation
+  en:
+    title: Dispatch automation for an HVAC contractor
+    challenge: Manual intake and dispatch depended on the owner to route requests.
+    outcome: Documented intake and dispatch reduced response times from hours to minutes and made handoffs easier to transfer.
+    result: The field team received assignments directly through the dispatch workflow.
+  es:
+    title: Automatización del despacho para un contratista de climatización
+    challenge: La recepción y asignación manual de solicitudes dependía del propietario.
+    outcome: Documentar la recepción y asignación de solicitudes redujo de horas a minutos los tiempos de respuesta y facilitó el traspaso de tareas.
+    result: El equipo de campo recibió las asignaciones directamente mediante el sistema de despacho.
+- url: /case-studies/estimating-framework/
+  capability: financial-controls
+  en:
+    title: Estimating framework for a residential contractor
+    challenge: Inconsistent estimates and scattered bid records created rework and margin risk.
+    outcome: Repeatable takeoffs and organized bid records improved margin visibility and gave the team a consistent estimating process.
+    result: The team prepared more consistent estimates with fewer revisions.
+  es:
+    title: Sistema de estimación para un contratista residencial
+    challenge: Las estimaciones inconsistentes y los documentos dispersos generaban trabajo adicional y ponían en riesgo los márgenes.
+    outcome: Estandarizar las mediciones y organizar las cotizaciones permitió ver mejor los márgenes y dio al equipo un proceso de estimación uniforme.
+    result: El equipo preparó estimaciones más consistentes y con menos revisiones.
+- url: /case-studies/real-estate-cloud-ops/
+  capability: commercial-real-estate
+  en:
+    title: Cloud operations and reporting for a real estate firm
+    challenge: Scattered records and disconnected tools made it harder to follow up and track responsibilities.
+    outcome: Centralized records, defined roles and shared reporting improved follow-up and management visibility.
+    result: Shared reporting gave leadership visibility into progress and bottlenecks.
+  es:
+    title: Operaciones e informes en la nube para una firma inmobiliaria
+    challenge: Los archivos dispersos y el acceso desigual dificultaban la coordinación y el control de los documentos.
+    outcome: El equipo obtuvo acceso seguro y ordenado a los archivos, con mejor control de versiones y permisos.
+    result: El acceso compartido a los documentos facilitó la continuidad durante ausencias o cambios de personal.

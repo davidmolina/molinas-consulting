@@ -1,16 +1,32 @@
 ---
-layout: default
-title: "404"
+layout: seller
+title: Page not found
+h1: "Let's get you back on the right path."
 permalink: /404.html
+description: Find your way back to the molinas.consulting homepage or contact David Molina.
+lead: "We couldn't find that page. It may have moved, or the address may be incorrect."
+noindex: true
 ---
 
-<section class="seller-page">
-  <header class="seller-page-header">
-    <h1>Page not found</h1>
-    <p class="seller-lead">The page may have moved or the address may be incorrect.</p>
-  </header>
-  <div class="seller-actions">
-    <a href="{{ '/' | relative_url }}" class="seller-button">Return Home</a>
-    <a href="{{ '/es/' | relative_url }}" class="seller-button seller-button-outline" lang="es" hreflang="es">Inicio en español</a>
-  </div>
-</section>
+{% include error-recovery.html %}
+
+{% if jekyll.environment == 'development' and site.serving %}
+<script>
+  // Jekyll's preview server uses the root 404 for every path.
+  if (location.pathname.startsWith({{ '/es/' | relative_url | jsonify }}) ||
+      location.pathname.startsWith({{ '/casos-de-estudio/' | relative_url | jsonify }})) {
+    document.addEventListener('DOMContentLoaded', async () => {
+      try {
+        const response = await fetch({{ '/es/404.html' | relative_url | jsonify }});
+        if (!response.ok) return;
+        const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+        if (page.documentElement.lang === 'es') {
+          document.documentElement.replaceWith(page.documentElement);
+        }
+      } catch (_error) {
+        // Keep the rendered recovery links if the localized page is unavailable.
+      }
+    });
+  }
+</script>
+{% endif %}

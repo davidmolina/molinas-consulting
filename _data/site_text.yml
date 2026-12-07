@@ -7,6 +7,21 @@ en:
   consultation: Confidential Consultation
   alternate_language: Español
   privacy: Privacy Policy
+  reading_time: min read
+  enterprise_value: Relevance to enterprise value
+  article_navigation: Article navigation
+  not_found:
+    home: Back to Home
+    contact: Contact David
+    heading: Explore the site
+    book: The Principles of MESLO
+    links:
+      /sell-your-business/: Sell Your Business
+      /business-capital/: Business Capital
+      /real-estate/: Commercial Real Estate
+      /about-david/: About David
+      /case-studies/: Case Studies
+      /results/: Results
   routes:
     /: Home
     /sell-your-business/: Sell Your Business
@@ -22,7 +37,22 @@ es:
   prepare: Prepárese para vender
   consultation: Consulta confidencial
   alternate_language: English
-  privacy: Política de privacidad
+  privacy: Aviso de Privacidad
+  reading_time: min de lectura
+  enterprise_value: Relevancia para el valor empresarial
+  article_navigation: Navegación de artículos
+  not_found:
+    home: Volver al inicio
+    contact: Contacte a David
+    heading: Explore el sitio
+    book: The Principles of MESLO
+    links:
+      /sell-your-business/: Venda su empresa
+      /business-capital/: Capital empresarial
+      /real-estate/: Bienes raíces comerciales
+      /about-david/: Sobre David
+      /case-studies/: Estudios de caso
+      /results/: Resultados
   routes:
     /: Inicio
     /sell-your-business/: Venda su empresa

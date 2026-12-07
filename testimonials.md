@@ -14,25 +14,25 @@ lead: The following examples reflect historical operational advisory engagements
 
 <h2>Client Feedback</h2>
 <div class="seller-quotes">
-  <figure lang="es">
-    <blockquote><p>Estimados lentos y desorden documental → implantamos gestión y organización de obra → ahora estima más rápido y con menos errores.</p></blockquote>
-    <figcaption>Propietario, construcción residencial</figcaption>
+  <figure>
+    <blockquote><p>Estimates were slow and documents were disorganized. We improved how jobs and records were managed, and estimates now take less time and have fewer errors.</p></blockquote>
+    <figcaption>Owner, residential construction company</figcaption>
   </figure>
-  <figure lang="es">
-    <blockquote><p>Sin misión, métricas ni estructura → definimos los tres → proyectos y comunicación fluyen y el crecimiento está claro.</p></blockquote>
-    <figcaption>Gerente de oficina, construcción residencial</figcaption>
+  <figure>
+    <blockquote><p>We had no clear mission, metrics, or structure. Once we defined all three, projects and communication ran more smoothly and the path to growth became clearer.</p></blockquote>
+    <figcaption>Office manager, residential construction company</figcaption>
   </figure>
   <figure>
     <blockquote><p>Improved lead generation and internal coordination for an HVAC company through website optimization, dispatch workflow setup, and SOP development—resulting in consistent inbound leads and a more aligned team.</p></blockquote>
     <figcaption>Owner/Operator, HVAC services company</figcaption>
   </figure>
-  <figure lang="es">
-    <blockquote><p>Operación desorganizada → configuramos el stack y plan en horas → salió con claridad y un plan accionable para operar ordenado.</p></blockquote>
-    <figcaption>Propietario, servicio de landscaping</figcaption>
+  <figure>
+    <blockquote><p>Operations were disorganized. Within hours, we set up the tools and outlined a practical plan to get the work organized.</p></blockquote>
+    <figcaption>Owner, landscaping company</figcaption>
   </figure>
-  <figure lang="es">
-    <blockquote><p>Equipo disperso y sin métricas → facilitamos sesiones y medición → todos alineados en objetivos y cómo medirlos.</p></blockquote>
-    <figcaption>Propietario, empresa de servicios de limpieza</figcaption>
+  <figure>
+    <blockquote><p>The team was scattered and had no metrics. We held working sessions and set up a way to track progress, so everyone agreed on the goals and how to measure them.</p></blockquote>
+    <figcaption>Owner, cleaning services company</figcaption>
   </figure>
 </div>
 

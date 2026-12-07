@@ -1,0 +1,50 @@
+capabilities:
+  financial-controls:
+    en: Financial Controls & Estimating
+    es: Control financiero y estimación
+  business-operations:
+    en: Business Operations
+    es: Operaciones empresariales
+  technology-automation:
+    en: Technology & Automation
+    es: Tecnología y automatización
+  government-contracting:
+    en: Government Contracting
+    es: Contratación pública
+  commercial-real-estate:
+    en: Commercial Real Estate
+    es: Bienes raíces comerciales
+  digital-infrastructure:
+    en: Digital Infrastructure
+    es: Infraestructura digital
+  organizational-development:
+    en: Organizational Development
+    es: Desarrollo organizacional
+en:
+  footer_navigation: Footer navigation
+  case_studies: Case Studies
+  results: Documented Results
+  featured: Featured case studies
+  challenge: Challenge
+  outcome: Outcome
+  selected_results: Selected documented results
+  field: Experience beyond the office
+  archive: Historical case studies by capability
+  articles: Historical articles
+  resources: More from the portfolio
+  consultation_heading: Considering a sale or ownership transition?
+  consultation: Request a confidential brokerage consultation
+es:
+  footer_navigation: Navegación del pie de página
+  case_studies: Estudios de caso
+  results: Resultados documentados
+  featured: Estudios de caso destacados
+  challenge: Desafío
+  outcome: Resultado
+  selected_results: Resultados documentados seleccionados
+  field: Experiencia más allá de la oficina
+  archive: Estudios de caso históricos por área de trabajo
+  articles: Artículos históricos
+  resources: Más sobre esta trayectoria
+  consultation_heading: ¿Está considerando vender su empresa o planificar un cambio de propiedad?
+  consultation: Solicite una consulta confidencial sobre la venta de su empresa

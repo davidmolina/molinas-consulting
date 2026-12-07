@@ -6,6 +6,7 @@
 {% endif %}
 {% assign capital_url = home_paths['/business-capital/'] | default: '/business-capital/' %}
 {% assign contact_url = home_paths['/contact/'] | default: '/contact/' %}
+{% assign home_portfolio = site.data.portfolio[home_locale] %}
 <div class="seller-home">
   <section class="seller-hero">
     <div class="seller-shell">
@@ -55,6 +56,8 @@
         <p>{{ home.founder_perspective | escape }}</p>
         <div class="seller-actions">
           <a class="seller-text-link" href="{{ home_paths['/about-david/'] | default: '/about-david/' | relative_url }}">{{ home.about_founder | escape }}</a>
+          <a class="seller-text-link" href="{{ home_paths['/case-studies/'] | default: '/case-studies/' | relative_url }}">{{ home_portfolio.case_studies | escape }}</a>
+          <a class="seller-text-link" href="{{ home_paths['/results/'] | default: '/results/' | relative_url }}">{{ home_portfolio.results | escape }}</a>
         </div>
       </div>
     </div>

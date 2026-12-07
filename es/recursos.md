@@ -26,6 +26,6 @@ lead: Información para propietarios que evalúan una venta, se preparan para la
 
 ## Artículos históricos y experiencia operativa
 
-Explore el [archivo en español]({{ '/es/articulos/' | relative_url }}), los [casos de estudio operativos]({{ '/es/estudios-de-caso/' | relative_url }}) y los [resultados documentados]({{ '/es/resultados/' | relative_url }}) sobre estimación, controles financieros, flujos de trabajo y estructura organizacional.
+Explore el [archivo en español]({{ '/es/articulos/' | relative_url }}), los [estudios de caso operativos]({{ '/es/estudios-de-caso/' | relative_url }}) y los [resultados documentados]({{ '/es/resultados/' | relative_url }}) sobre estimación, controles financieros, flujos de trabajo y estructura organizacional.
 
 Consulte el [directorio de sectores]({{ '/es/sectores/' | relative_url }}) para ver las consideraciones de cada industria o siga el [proceso de venta]({{ '/es/proceso/' | relative_url }}) desde la primera conversación hasta el cierre.

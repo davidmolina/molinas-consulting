@@ -1,6 +1,6 @@
 ---
 layout: redirect
-title: Estudios de Caso Redirect
+title: Estudios de caso Redirect
 permalink: /estudios-de-caso/
 redirect_to: /es/estudios-de-caso/
 ---

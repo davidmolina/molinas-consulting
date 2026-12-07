@@ -41,7 +41,7 @@ lang: es
     <li>~33% de mejora promedio en utilidad en más de 150 contratistas</li>
     <li>Sistemas de despacho y enrutamiento que reducen la programación manual en ~90%</li>
   </ul>
-  <p><a href="{{ '/es/resultados/' | relative_url }}">Ver resultados</a> · <a href="{{ '/es/estudios-de-caso/' | relative_url }}">Explorar casos de estudio</a></p>
+  <p><a href="{{ '/es/resultados/' | relative_url }}">Ver resultados</a> · <a href="{{ '/es/estudios-de-caso/' | relative_url }}">Explorar estudios de caso</a></p>
 
   <h2>Cómo se desarrollaba el trabajo</h2>
   <p>
